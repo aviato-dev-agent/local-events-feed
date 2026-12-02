@@ -11,7 +11,7 @@ BEGIN:VEVENT
 SUMMARY:[ATH] Lunar New Year Teacup: Lucky Goats & Plum Blossoms
 DTSTART;TZID=America/Los_Angeles:20270130T153000
 DTEND;TZID=America/Los_Angeles:20270130T163000
-DTSTAMP:20261201T033509Z
+DTSTAMP:20261202T113542Z
 UID:smcl-6aef6fb4ebad2200454b0e64@local-events
 DESCRIPTION:Learn simple Chinese painting techniques to create adorable lu
  cky goats and plum blossoms\, then bring your artwork to life on a traditi
@@ -20,31 +20,16 @@ DESCRIPTION:Learn simple Chinese painting techniques to create adorable lu
  ration of art\, culture\, and good fortune.\n\nSpace is limited\, and regi
  stration is required. Registration will open on Saturday\, January 9 at 6:
  00 PM.\n\nAges: 12-18\nRegistration: required\nSource: https://smcl.biblio
- commons.com/events/6aef6fb4ebad2200454b0e64\nLast synced: 2026-11-30 19:35
+ commons.com/events/6aef6fb4ebad2200454b0e64\nLast synced: 2026-12-02 03:35
   PST
 LOCATION:Atherton Library\, 2 Dinkelspiel Station Ln\, Atherton\, CA 94027
 URL:https://smcl.bibliocommons.com/events/6aef6fb4ebad2200454b0e64
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[ATH] Crafternoon: Mini Yarn Hats
-DTSTART;TZID=America/Los_Angeles:20261201T160000
-DTEND;TZID=America/Los_Angeles:20261201T170000
-DTSTAMP:20261201T033509Z
-UID:smcl-6ae8d9148389bd86bfa43a36@local-events
-DESCRIPTION:Join us as we use our imagination and creativity to make art! 
- Today\, we’ll be crafting miniature yarn hats—while they may be too sm
- all for your own head\, they're the perfect size to keep your toys warm an
- d are cute to boot! No registration required\, as supplies last.\n\nAges: 
- 6-11\, 12-18\nRegistration: required\nSource: https://smcl.bibliocommons.c
- om/events/6ae8d9148389bd86bfa43a36\nLast synced: 2026-11-30 19:35 PST
-LOCATION:Atherton Library\, 2 Dinkelspiel Station Ln\, Atherton\, CA 94027
-URL:https://smcl.bibliocommons.com/events/6ae8d9148389bd86bfa43a36
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:[ATH] Hot Cocoa Study Break
 DTSTART;TZID=America/Los_Angeles:20261207T170000
 DTEND;TZID=America/Los_Angeles:20261207T180000
-DTSTAMP:20261201T033509Z
+DTSTAMP:20261202T113542Z
 UID:smcl-6b0de6cbc3c08a003368888c@local-events
 DESCRIPTION:Take a quick break while you're studying for finals or finishi
  ng end-of-semester schoolwork! Choose your packet and join us by the Maker
@@ -52,7 +37,7 @@ DESCRIPTION:Take a quick break while you're studying for finals or finishi
  y while you study. Learn about our free online tutoring and writing lab\,
   HelpNow! 1 drink per student.\n\nAges: 12-18\nRegistration: none\nSource:
   https://smcl.bibliocommons.com/events/6b0de6cbc3c08a003368888c\nLast sync
- ed: 2026-11-30 19:35 PST
+ ed: 2026-12-02 03:35 PST
 LOCATION:Atherton Library\, 2 Dinkelspiel Station Ln\, Atherton\, CA 94027
 URL:https://smcl.bibliocommons.com/events/6b0de6cbc3c08a003368888c
 END:VEVENT
@@ -60,7 +45,7 @@ BEGIN:VEVENT
 SUMMARY:[ATH] STEAM Team: Calming Bracelets
 DTSTART;TZID=America/Los_Angeles:20261228T160000
 DTEND;TZID=America/Los_Angeles:20261228T170000
-DTSTAMP:20261201T033509Z
+DTSTAMP:20261202T113542Z
 UID:smcl-6afcd591e5605400508cfb22@local-events
 DESCRIPTION:Today\, we'll be scientists\, engineers\, and beyond! Join us 
  at the library on the fourth Monday of every month for a new STEAM activit
@@ -69,7 +54,7 @@ DESCRIPTION:Today\, we'll be scientists\, engineers\, and beyond! Join us
  bes impact on your mood! No registration\; supplies are available while su
  pplies last.\n\nAges: 6-11\, 12-18\nRegistration: required\nSource: https:
  //smcl.bibliocommons.com/events/6afcd591e5605400508cfb22\nLast synced: 202
- 6-11-30 19:35 PST
+ 6-12-02 03:35 PST
 LOCATION:Atherton Library\, 2 Dinkelspiel Station Ln\, Atherton\, CA 94027
 URL:https://smcl.bibliocommons.com/events/6afcd591e5605400508cfb22
 END:VEVENT
@@ -77,14 +62,14 @@ BEGIN:VEVENT
 SUMMARY:[ATH] Lego Club
 DTSTART;TZID=America/Los_Angeles:20261223T160000
 DTEND;TZID=America/Los_Angeles:20261223T170000
-DTSTAMP:20261201T033509Z
+DTSTAMP:20261202T113542Z
 UID:smcl-6afcd4fce14c170074ff4e43@local-events
 DESCRIPTION:Join us for LEGO Club! Relax for the afternoon and flex your c
  reativity and architectural skills by building with LEGOs. Play on your ow
  n terms or try out one of our building challenges and see what you can cre
  ate in an hour!\n\nAges: 6-11\, 12-18\nRegistration: none\nSource: https:/
  /smcl.bibliocommons.com/events/6afcd4fce14c170074ff4e43\nLast synced: 2026
- -11-30 19:35 PST
+ -12-02 03:35 PST
 LOCATION:Atherton Library\, 2 Dinkelspiel Station Ln\, Atherton\, CA 94027
 URL:https://smcl.bibliocommons.com/events/6afcd4fce14c170074ff4e43
 END:VEVENT
@@ -92,7 +77,7 @@ BEGIN:VEVENT
 SUMMARY:[ATH] Intro to Robotics and Circuitry With Team 5940 BREAD
 DTSTART;TZID=America/Los_Angeles:20270213T143000
 DTEND;TZID=America/Los_Angeles:20270213T160000
-DTSTAMP:20261201T033509Z
+DTSTAMP:20261202T113542Z
 UID:smcl-6b008170d164f314d93cff25@local-events
 DESCRIPTION:Join award-winning high school and robotics group Team 5940 BR
  EAD as they demonstrate the foundations of robotics and circuitry. This ha
@@ -100,21 +85,21 @@ DESCRIPTION:Join award-winning high school and robotics group Team 5940 BR
  circuits. \n\n\nThis program is limited to the first 15 participants. Onli
  ne Registration is required.\n\nAges: 6-11\, 12-18\nRegistration: required
  \nSource: https://smcl.bibliocommons.com/events/6b008170d164f314d93cff25\n
- Last synced: 2026-11-30 19:35 PST
+ Last synced: 2026-12-02 03:35 PST
 LOCATION:Atherton Library\, 2 Dinkelspiel Station Ln\, Atherton\, CA 94027
 URL:https://smcl.bibliocommons.com/events/6b008170d164f314d93cff25
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[ATH] The Taproot Collective: Why Can't I Just Do It?  - The Scien
  ce of Follow-Through
-DTSTART;TZID=America/Los_Angeles:20261210T140000
-DTEND;TZID=America/Los_Angeles:20261210T150000
-DTSTAMP:20261201T033509Z
+DTSTART;TZID=America/Los_Angeles:20270119T130000
+DTEND;TZID=America/Los_Angeles:20270119T140000
+DTSTAMP:20261202T113542Z
 UID:smcl-6af359b19b955d531f7e77c6@local-events
 DESCRIPTION:A brain-based look at procrastination and motivation\, with pr
  actical strategies for getting started and following through.\n\nAges: 12-
  18\nRegistration: required\nSource: https://smcl.bibliocommons.com/events/
- 6af359b19b955d531f7e77c6\nLast synced: 2026-11-30 19:35 PST
+ 6af359b19b955d531f7e77c6\nLast synced: 2026-12-02 03:35 PST
 LOCATION:Atherton Library\, 2 Dinkelspiel Station Ln\, Atherton\, CA 94027
 URL:https://smcl.bibliocommons.com/events/6af359b19b955d531f7e77c6
 END:VEVENT
@@ -122,13 +107,13 @@ BEGIN:VEVENT
 SUMMARY:[ATH] Corky Friends
 DTSTART;TZID=America/Los_Angeles:20261229T160000
 DTEND;TZID=America/Los_Angeles:20261229T170000
-DTSTAMP:20261201T033509Z
+DTSTAMP:20261202T113542Z
 UID:smcl-6b0744f20eac0c00dc335032@local-events
 DESCRIPTION:Join us in the Atherton Makerspace and stretch your imaginatio
  n with a fun craft! This week\, we’ll be using upcycling corks to make s
  ome cute and corky friends. No registration required\, as supplies last.\n
  \nAges: 6-11\, 12-18\nRegistration: none\nSource: https://smcl.bibliocommo
- ns.com/events/6b0744f20eac0c00dc335032\nLast synced: 2026-11-30 19:35 PST
+ ns.com/events/6b0744f20eac0c00dc335032\nLast synced: 2026-12-02 03:35 PST
 LOCATION:Atherton Library\, 2 Dinkelspiel Station Ln\, Atherton\, CA 94027
 URL:https://smcl.bibliocommons.com/events/6b0744f20eac0c00dc335032
 END:VEVENT
@@ -136,14 +121,14 @@ BEGIN:VEVENT
 SUMMARY:[ATH] “Gingerbread” Houses
 DTSTART;TZID=America/Los_Angeles:20261222T040000
 DTEND;TZID=America/Los_Angeles:20261222T170000
-DTSTAMP:20261201T033509Z
+DTSTAMP:20261202T113542Z
 UID:smcl-6b0744d30eac0c00dc33502c@local-events
 DESCRIPTION:Join us in the Atherton Makerspace\, for some fun paper crafti
  ng! This week\, we’ll be building and decorating our own mini paper ging
  erbread houses as inspired by Hansel and Gretel.\n\n No registration requi
  red\, as supplies last.\n\nAges: 6-11\, 12-18\nRegistration: none\nSource:
   https://smcl.bibliocommons.com/events/6b0744d30eac0c00dc33502c\nLast sync
- ed: 2026-11-30 19:35 PST
+ ed: 2026-12-02 03:35 PST
 LOCATION:Atherton Library\, 2 Dinkelspiel Station Ln\, Atherton\, CA 94027
 URL:https://smcl.bibliocommons.com/events/6b0744d30eac0c00dc33502c
 END:VEVENT
@@ -151,7 +136,7 @@ BEGIN:VEVENT
 SUMMARY:[ATH] Cheyenne and Mexica Shields
 DTSTART;TZID=America/Los_Angeles:20261202T160000
 DTEND;TZID=America/Los_Angeles:20261202T170000
-DTSTAMP:20261201T033509Z
+DTSTAMP:20261202T113542Z
 UID:smcl-6ac6984ee06996003a81fcd8@local-events
 DESCRIPTION:Create your own shield\, or Chimalli\, while learning about th
  e Native American tribe of the Cheyenne and the Mexica indigenous people o
@@ -161,7 +146,7 @@ DESCRIPTION:Create your own shield\, or Chimalli\, while learning about th
  or children ages 6-11.  Supplies are limited to the first 25 participants.
   No registration required\, as supplies last.\n\nAges: 6-11\nRegistration:
   none\nSource: https://smcl.bibliocommons.com/events/6ac6984ee06996003a81f
- cd8\nLast synced: 2026-11-30 19:35 PST
+ cd8\nLast synced: 2026-12-02 03:35 PST
 LOCATION:Atherton Library\, 2 Dinkelspiel Station Ln\, Atherton\, CA 94027
 URL:https://smcl.bibliocommons.com/events/6ac6984ee06996003a81fcd8
 END:VEVENT
@@ -169,7 +154,7 @@ BEGIN:VEVENT
 SUMMARY:[ATH] Art Nook: Felt Bound Notebooks
 DTSTART;TZID=America/Los_Angeles:20261221T160000
 DTEND;TZID=America/Los_Angeles:20261221T170000
-DTSTAMP:20261201T033509Z
+DTSTAMP:20261202T113542Z
 UID:smcl-6b000c2b6aae8314dad98ad3@local-events
 DESCRIPTION:Join us as we create notebooks together from scratch! Make you
  r book any shape you want\, whether it's a traditional square\, a circle\,
@@ -177,7 +162,7 @@ DESCRIPTION:Join us as we create notebooks together from scratch! Make you
  your drawings\, sketches\, and notes as you go about your adventurous days
  . No registration required\, as supplies last.\n\nAges: 6-11\nRegistration
  : none\nSource: https://smcl.bibliocommons.com/events/6b000c2b6aae8314dad9
- 8ad3\nLast synced: 2026-11-30 19:35 PST
+ 8ad3\nLast synced: 2026-12-02 03:35 PST
 LOCATION:Atherton Library\, 2 Dinkelspiel Station Ln\, Atherton\, CA 94027
 URL:https://smcl.bibliocommons.com/events/6b000c2b6aae8314dad98ad3
 END:VEVENT
@@ -185,7 +170,7 @@ BEGIN:VEVENT
 SUMMARY:[ATH] Art Nook: Pitter-Patter Rain Sticks
 DTSTART;TZID=America/Los_Angeles:20261207T160000
 DTEND;TZID=America/Los_Angeles:20261207T170000
-DTSTAMP:20261201T033509Z
+DTSTAMP:20261202T113542Z
 UID:smcl-6b0008a4d164f314d93cedd3@local-events
 DESCRIPTION:Join us as we make rain sticks and explore their sounds! These
   homemade instruments combine science\, art\, and music all in one craft. 
@@ -194,7 +179,7 @@ DESCRIPTION:Join us as we make rain sticks and explore their sounds! These
   as they take cover or splash and play in your rainstorm. No registration 
  required\, as supplies last.\n\nAges: 6-11\nRegistration: none\nSource: ht
  tps://smcl.bibliocommons.com/events/6b0008a4d164f314d93cedd3\nLast synced:
-  2026-11-30 19:35 PST
+  2026-12-02 03:35 PST
 LOCATION:Atherton Library\, 2 Dinkelspiel Station Ln\, Atherton\, CA 94027
 URL:https://smcl.bibliocommons.com/events/6b0008a4d164f314d93cedd3
 END:VEVENT
@@ -202,7 +187,7 @@ BEGIN:VEVENT
 SUMMARY:[ATH] Hot Cocoa Study Break
 DTSTART;TZID=America/Los_Angeles:20261208T170000
 DTEND;TZID=America/Los_Angeles:20261208T180000
-DTSTAMP:20261201T033509Z
+DTSTAMP:20261202T113542Z
 UID:smcl-6b0de6cbc3c08a003368888d@local-events
 DESCRIPTION:Take a quick break while you're studying for finals or finishi
  ng end-of-semester schoolwork! Choose your packet and join us by the Maker
@@ -210,7 +195,7 @@ DESCRIPTION:Take a quick break while you're studying for finals or finishi
  y while you study. Learn about our free online tutoring and writing lab\,
   HelpNow! 1 drink per student.\n\nAges: 12-18\nRegistration: none\nSource:
   https://smcl.bibliocommons.com/events/6b0de6cbc3c08a003368888d\nLast sync
- ed: 2026-11-30 19:35 PST
+ ed: 2026-12-02 03:35 PST
 LOCATION:Atherton Library\, 2 Dinkelspiel Station Ln\, Atherton\, CA 94027
 URL:https://smcl.bibliocommons.com/events/6b0de6cbc3c08a003368888d
 END:VEVENT
@@ -218,7 +203,7 @@ BEGIN:VEVENT
 SUMMARY:[ATH] Hot Cocoa Study Break
 DTSTART;TZID=America/Los_Angeles:20261209T170000
 DTEND;TZID=America/Los_Angeles:20261209T180000
-DTSTAMP:20261201T033509Z
+DTSTAMP:20261202T113542Z
 UID:smcl-6b0de6cbc3c08a003368888e@local-events
 DESCRIPTION:Take a quick break while you're studying for finals or finishi
  ng end-of-semester schoolwork! Choose your packet and join us by the Maker
@@ -226,7 +211,7 @@ DESCRIPTION:Take a quick break while you're studying for finals or finishi
  y while you study. Learn about our free online tutoring and writing lab\,
   HelpNow! 1 drink per student.\n\nAges: 12-18\nRegistration: none\nSource:
   https://smcl.bibliocommons.com/events/6b0de6cbc3c08a003368888e\nLast sync
- ed: 2026-11-30 19:35 PST
+ ed: 2026-12-02 03:35 PST
 LOCATION:Atherton Library\, 2 Dinkelspiel Station Ln\, Atherton\, CA 94027
 URL:https://smcl.bibliocommons.com/events/6b0de6cbc3c08a003368888e
 END:VEVENT
@@ -234,7 +219,7 @@ BEGIN:VEVENT
 SUMMARY:[ATH] Teen Hangout: Mini Embroidered Monograms
 DTSTART;TZID=America/Los_Angeles:20261207T180000
 DTEND;TZID=America/Los_Angeles:20261207T190000
-DTSTAMP:20261201T033509Z
+DTSTAMP:20261202T113542Z
 UID:smcl-6b04917132ce6d08d54d0779@local-events
 DESCRIPTION:Held on the first open Monday of every month\, each Teen Hango
  ut session features a new theme with art projects\, music\, snacks\, and c
@@ -244,7 +229,7 @@ DESCRIPTION:Held on the first open Monday of every month\, each Teen Hango
  ct project to make as a gift or add some personalization to your space.\nN
  o registration required\, as supplies last.\n\nAges: 12-18\nRegistration: 
  none\nSource: https://smcl.bibliocommons.com/events/6b04917132ce6d08d54d07
- 79\nLast synced: 2026-11-30 19:35 PST
+ 79\nLast synced: 2026-12-02 03:35 PST
 LOCATION:Atherton Library\, 2 Dinkelspiel Station Ln\, Atherton\, CA 94027
 URL:https://smcl.bibliocommons.com/events/6b04917132ce6d08d54d0779
 END:VEVENT
@@ -252,7 +237,7 @@ BEGIN:VEVENT
 SUMMARY:[ATH] Family Movie Night: K-Pop Demon Hunters
 DTSTART;TZID=America/Los_Angeles:20261216T160000
 DTEND;TZID=America/Los_Angeles:20261216T180000
-DTSTAMP:20261201T033509Z
+DTSTAMP:20261202T113542Z
 UID:smcl-6afcd31c92dc1500457c2d94@local-events
 DESCRIPTION:Come enjoy a family movie night at the library! Join us early 
  at 4 PM to make your own Shrinky Dinks keychains of your favorite K-Pop De
@@ -268,7 +253,7 @@ DESCRIPTION:Come enjoy a family movie night at the library! Join us early
  phenomenon has inspired millions of fans with its message of friendship an
  d self-acceptance.” (1 hr 35 min)\n\nAges: 6-11\nRegistration: none\nSou
  rce: https://smcl.bibliocommons.com/events/6afcd31c92dc1500457c2d94\nLast 
- synced: 2026-11-30 19:35 PST
+ synced: 2026-12-02 03:35 PST
 LOCATION:Atherton Library\, 2 Dinkelspiel Station Ln\, Atherton\, CA 94027
 URL:https://smcl.bibliocommons.com/events/6afcd31c92dc1500457c2d94
 END:VEVENT
@@ -276,7 +261,7 @@ BEGIN:VEVENT
 SUMMARY:[ATH] Pokémon Club
 DTSTART;TZID=America/Los_Angeles:20261208T160000
 DTEND;TZID=America/Los_Angeles:20261208T170000
-DTSTAMP:20261201T033509Z
+DTSTAMP:20261202T113542Z
 UID:smcl-6af2269e9b955d531f7e410c@local-events
 DESCRIPTION:Gotta catch 'em all! Join us in the Atherton Makerspace for ou
  r very first Pokémon Club session. Come hang out with other Pokémon ent
@@ -286,7 +271,7 @@ DESCRIPTION:Gotta catch 'em all! Join us in the Atherton Makerspace for ou
  o play the trading card game will be provided by the library. Pokémon Cl
  ub will maintain a no trading policy during club sessions.\n\nAges: 6-11\,
   12-18\nRegistration: none\nSource: https://smcl.bibliocommons.com/events/
- 6af2269e9b955d531f7e410c\nLast synced: 2026-11-30 19:35 PST
+ 6af2269e9b955d531f7e410c\nLast synced: 2026-12-02 03:35 PST
 LOCATION:Atherton Library\, 2 Dinkelspiel Station Ln\, Atherton\, CA 94027
 URL:https://smcl.bibliocommons.com/events/6af2269e9b955d531f7e410c
 END:VEVENT
@@ -294,7 +279,7 @@ BEGIN:VEVENT
 SUMMARY:[ATH] Watercolor Wellness
 DTSTART;TZID=America/Los_Angeles:20261230T160000
 DTEND;TZID=America/Los_Angeles:20261230T170000
-DTSTAMP:20261201T033509Z
+DTSTAMP:20261202T113542Z
 UID:smcl-6afd6214899b6100331478d3@local-events
 DESCRIPTION:Join us for a relaxing watercolor session! We will vary the th
  emes each month\, with different subjects\, and we will even have display 
@@ -302,53 +287,15 @@ DESCRIPTION:Join us for a relaxing watercolor session! We will vary the th
  anquil and therapeutic activity while exercising your creativity. All ages
   are welcome to join this drop-in event.\n\nAges: 6-11\, 12-18\nRegistrati
  on: none\nSource: https://smcl.bibliocommons.com/events/6afd6214899b610033
- 1478d3\nLast synced: 2026-11-30 19:35 PST
+ 1478d3\nLast synced: 2026-12-02 03:35 PST
 LOCATION:Atherton Library\, 2 Dinkelspiel Station Ln\, Atherton\, CA 94027
 URL:https://smcl.bibliocommons.com/events/6afd6214899b6100331478d3
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[ATH] Meet Nina LaCour\, Author of Meet Me in the Garden
-DTSTART;TZID=America/Los_Angeles:20261201T160000
-DTEND;TZID=America/Los_Angeles:20261201T170000
-DTSTAMP:20261201T033509Z
-UID:smcl-6aea2102de685359098d9fdf@local-events
-DESCRIPTION:New Orleans\, 1944. Odette has always been one of the Honore s
- isters\, glamorous and admired in their Creole community. But while Odette
- ’s older sisters are content to be wives and mothers\, Odette has always
-  wanted something else. It is only with her beloved cousin\, Delphine\, th
- at Odette can tell her secret: she is in love with a woman\, and she longs
-  to be an artist. Delphine has a secret lover\, too\, a white man. In the 
- hidden garden they’ve discovered\, Odette and Delphine can dream of futu
- res full of passion and freedom.  \n\nBut five years later\, Odette's 
- life is nothing like what she'd planned. She's a widowed mother\, living i
- n Los Angeles\, and she and Delphine\, who is passing as white\, have spir
- aled away from each other. When Delphine reaches a breaking point\, Odette
-  must make a shattering choice to try to hold her family together.\n\nProf
- ound and expansive\, a story of love and longing\, art and motherhood\, fr
- iendship and desire\, Meet Me in the Garden  is a decades-spanning tour 
- de force\, inspired by the author’s family and tracing the history of th
- e Great Migration.\n\nGiveaway copies of Meet Me in the Garden will be av
- ailable on a first-come first-serve basis at the event while supplies last
- .\n\nNina LaCour is the bestselling\, Michael L. Printz Award and Lambda L
- iterary Award-winning author of picture books\, a chapter book series\, yo
- ung adult novels\, and adult literary fiction. Her novel We Are Okay was n
- amed one of TIME Magazine’s Top 100 YA Novels of All Time. Her two adult
-  literary novels\, Yerba Buena and Meet Me in the Garden were Book of the 
- Month Club selections chosen as Indie Next Picks by independent bookseller
- s around the country. Garnering starred reviews from Kirkus\, Publishers W
- eekly\, BookPage\, Booklist\, and others\, Nina’s books have been transl
- ated into over a dozen languages. She lives in San Francisco with her fami
- ly.\n\nRegistration is encouraged\, but not required.\n\nAges: 12-18\nRegi
- stration: required\nSource: https://smcl.bibliocommons.com/events/6aea2102
- de685359098d9fdf\nLast synced: 2026-11-30 19:35 PST
-LOCATION:Atherton Library\, 2 Dinkelspiel Station Ln\, Atherton\, CA 94027
-URL:https://smcl.bibliocommons.com/events/6aea2102de685359098d9fdf
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[ATH] Jr. Sewing Machine Basics: Curves (Ages 6-18)
 DTSTART;TZID=America/Los_Angeles:20261215T160000
 DTEND;TZID=America/Los_Angeles:20261215T170000
-DTSTAMP:20261201T033509Z
+DTSTAMP:20261202T113542Z
 UID:smcl-6af22718f9d28050ccb25287@local-events
 DESCRIPTION:Are you ready to dive into the wonderful world of sewing? Join
   us in the Atherton Makerspace every third Tuesday of the month for Jr. Se
@@ -361,7 +308,7 @@ DESCRIPTION:Are you ready to dive into the wonderful world of sewing? Join
  terials will be provided. Space is limited\, so be sure to sign up here or
   ask a staff member to assist you with registration.\n\nAges: 6-11\, 12-18
  \nRegistration: required\nSource: https://smcl.bibliocommons.com/events/6a
- f22718f9d28050ccb25287\nLast synced: 2026-11-30 19:35 PST
+ f22718f9d28050ccb25287\nLast synced: 2026-12-02 03:35 PST
 LOCATION:Atherton Library\, 2 Dinkelspiel Station Ln\, Atherton\, CA 94027
 URL:https://smcl.bibliocommons.com/events/6af22718f9d28050ccb25287
 END:VEVENT
@@ -369,7 +316,7 @@ BEGIN:VEVENT
 SUMMARY:[ATH] Paws for Tales
 DTSTART;TZID=America/Los_Angeles:20261203T170000
 DTEND;TZID=America/Los_Angeles:20261203T180000
-DTSTAMP:20261201T033509Z
+DTSTAMP:20261202T113542Z
 UID:smcl-6ac4c5aa9abb62002c6c8f3e@local-events
 DESCRIPTION:Do you have a reluctant reader? Sign your child up for a sessi
  on to practice reading with a therapy dog at the library.\n\nStudies show 
@@ -382,7 +329,7 @@ DESCRIPTION:Do you have a reluctant reader? Sign your child up for a sessi
   your 10-minute slot at smcl.org/pawsfortales! We do our best to accommoda
  te drop-ins whenever possible\, so feel free to stop by!\n\nAges: 6-11\nRe
  gistration: none\nSource: https://smcl.bibliocommons.com/events/6ac4c5aa9a
- bb62002c6c8f3e\nLast synced: 2026-11-30 19:35 PST
+ bb62002c6c8f3e\nLast synced: 2026-12-02 03:35 PST
 LOCATION:Atherton Library\, 2 Dinkelspiel Station Ln\, Atherton\, CA 94027
 URL:https://smcl.bibliocommons.com/events/6ac4c5aa9abb62002c6c8f3e
 END:VEVENT
@@ -390,7 +337,7 @@ BEGIN:VEVENT
 SUMMARY:[ATH] The Great Winter Puzzle Race
 DTSTART;TZID=America/Los_Angeles:20261219T143000
 DTEND;TZID=America/Los_Angeles:20261219T160000
-DTSTAMP:20261201T033509Z
+DTSTAMP:20261202T113542Z
 UID:smcl-6afcd3c0e14c170074ff4ddd@local-events
 DESCRIPTION:The first team to complete their puzzle wins! Gather up a team
   of up to four members and get ready to put your dexterity to the test. Th
@@ -401,7 +348,7 @@ DESCRIPTION:The first team to complete their puzzle wins! Gather up a team
  tion is only needed for 1 person per team\, so if you’re teaming up with
   more than one fellow puzzler\, you only need to register once!\n\nAges: 6
  -11\, 12-18\nRegistration: required\nSource: https://smcl.bibliocommons.co
- m/events/6afcd3c0e14c170074ff4ddd\nLast synced: 2026-11-30 19:35 PST
+ m/events/6afcd3c0e14c170074ff4ddd\nLast synced: 2026-12-02 03:35 PST
 LOCATION:Atherton Library\, 2 Dinkelspiel Station Ln\, Atherton\, CA 94027
 URL:https://smcl.bibliocommons.com/events/6afcd3c0e14c170074ff4ddd
 END:VEVENT
@@ -409,7 +356,7 @@ BEGIN:VEVENT
 SUMMARY:[ATH] Gear Up! Designing for a Purpose
 DTSTART;TZID=America/Los_Angeles:20270117T143000
 DTEND;TZID=America/Los_Angeles:20270117T163000
-DTSTAMP:20261201T033509Z
+DTSTAMP:20261202T113542Z
 UID:smcl-6b0ded03d1d542002cca5be6@local-events
 DESCRIPTION:Join us for a hands-on exploration of robotics and the design 
  thinking process!\n\nWe will be learning how to interview\, brainstorm\, a
@@ -419,8 +366,8 @@ DESCRIPTION:Join us for a hands-on exploration of robotics and the design
  r very own prototype and a newfound excitement for engineering!\n\nProgram
   hosted by members of Gatorbotics\, Castilleja High School 's competitive 
  robotics team.\n\nAges: 6-11\nRegistration: required\nSource: https://smcl
- .bibliocommons.com/events/6b0ded03d1d542002cca5be6\nLast synced: 2026-11-3
- 0 19:35 PST
+ .bibliocommons.com/events/6b0ded03d1d542002cca5be6\nLast synced: 2026-12-0
+ 2 03:35 PST
 LOCATION:Atherton Library\, 2 Dinkelspiel Station Ln\, Atherton\, CA 94027
 URL:https://smcl.bibliocommons.com/events/6b0ded03d1d542002cca5be6
 END:VEVENT
@@ -428,7 +375,7 @@ BEGIN:VEVENT
 SUMMARY:[ATH] Reading Buddies Club: Fairy Tales
 DTSTART;TZID=America/Los_Angeles:20261217T160000
 DTEND;TZID=America/Los_Angeles:20261217T170000
-DTSTAMP:20261201T033509Z
+DTSTAMP:20261202T113542Z
 UID:smcl-6afca9ee08e64c003ab92551@local-events
 DESCRIPTION:Join us for a casual and fun kids' reading club\, where you ca
  n bring the books to us! We'll focus on a new theme each month\, with game
@@ -441,7 +388,7 @@ DESCRIPTION:Join us for a casual and fun kids' reading club\, where you ca
   favorite parts with your fellow reading club friends\, and earn your Read
  ing Buddies Badge! No registration required\, as supplies last for the cra
  ft.\n\nAges: 6-11\nRegistration: none\nSource: https://smcl.bibliocommons.
- com/events/6afca9ee08e64c003ab92551\nLast synced: 2026-11-30 19:35 PST
+ com/events/6afca9ee08e64c003ab92551\nLast synced: 2026-12-02 03:35 PST
 LOCATION:Atherton Library\, 2 Dinkelspiel Station Ln\, Atherton\, CA 94027
 URL:https://smcl.bibliocommons.com/events/6afca9ee08e64c003ab92551
 END:VEVENT
@@ -449,7 +396,7 @@ BEGIN:VEVENT
 SUMMARY:[SM] First Friday Nights
 DTSTART;TZID=America/Los_Angeles:20261204T163000
 DTEND;TZID=America/Los_Angeles:20261204T200000
-DTSTAMP:20261201T033509Z
+DTSTAMP:20261202T113542Z
 UID:curiodyssey-10000735@local-events
 DESCRIPTION:@ 			\n			\n							\n		\n			\n\n\n\n\nOn the first Friday of e
  very month\, from 4:30 pm until 8 pm\, parents and kids celebrate together
@@ -460,7 +407,7 @@ DESCRIPTION:@ 			\n			\n							\n		\n			\n\n\n\n\nOn the first Friday of e
  			\n									\n										Outlook 365									\n								\n															
  \n									\n										Outlook Live\n\nAges: Family / kids\nSource: https:
  //curiodyssey.org/event/first-friday-nights-24/2026-12-04/\nLast synced: 2
- 026-11-30 19:35 PST
+ 026-12-02 03:35 PST
 LOCATION:CuriOdyssey\, 1651 Coyote Point Dr\, San Mateo\, CA 94401
 URL:https://curiodyssey.org/event/first-friday-nights-24/2026-12-04/
 END:VEVENT
@@ -468,7 +415,7 @@ BEGIN:VEVENT
 SUMMARY:[SM] Baby Rave x IlluminOdyssey
 DTSTART;TZID=America/Los_Angeles:20261212T093000
 DTEND;TZID=America/Los_Angeles:20261212T113000
-DTSTAMP:20261201T033509Z
+DTSTAMP:20261202T113542Z
 UID:curiodyssey-41520@local-events
 DESCRIPTION:@ 			\n			\n							\n		\n			\n\n\n\n\nBig beats\, little feet
  \, and a whole lot of glow! That Baby Rave lights up IlluminOdyssey 10 wit
@@ -480,7 +427,7 @@ DESCRIPTION:@ 			\n			\n							\n		\n			\n\n\n\n\nBig beats\, little feet
  \n									\n										iCalendar									\n								\n															\n				
  					\n										Outlook 365									\n								\n															\n								
  	\n										Outlook Live\n\nAges: Family / kids\nSource: https://curiodys
- sey.org/event/baby-rave-x-illuminodyssey/\nLast synced: 2026-11-30 19:35 P
+ sey.org/event/baby-rave-x-illuminodyssey/\nLast synced: 2026-12-02 03:35 P
  ST
 LOCATION:CuriOdyssey\, 1651 Coyote Point Dr\, San Mateo\, CA 94401
 URL:https://curiodyssey.org/event/baby-rave-x-illuminodyssey/
@@ -489,7 +436,7 @@ BEGIN:VEVENT
 SUMMARY:[SM] Sensory Sunday
 DTSTART;TZID=America/Los_Angeles:20261213T133000
 DTEND;TZID=America/Los_Angeles:20261213T163000
-DTSTAMP:20261201T033509Z
+DTSTAMP:20261202T113542Z
 UID:curiodyssey-10000824@local-events
 DESCRIPTION:@ 			\n			\n							\n		\n			\n\n\n\n\nSensory Sunday is an eve
  nt for visitors with sensory sensitivities.\n\nPreregistration is required
@@ -500,7 +447,7 @@ DESCRIPTION:@ 			\n			\n							\n		\n			\n\n\n\n\nSensory Sunday is an eve
  			\n									\n										iCalendar									\n								\n															\n	
  								\n										Outlook 365									\n								\n															\n					
  				\n										Outlook Live\n\nAges: Family / kids\nSource: https://curio
- dyssey.org/event/sensory-sunday-10/2026-12-13/\nLast synced: 2026-11-30 19
+ dyssey.org/event/sensory-sunday-10/2026-12-13/\nLast synced: 2026-12-02 03
  :35 PST
 LOCATION:CuriOdyssey\, 1651 Coyote Point Dr\, San Mateo\, CA 94401
 URL:https://curiodyssey.org/event/sensory-sunday-10/2026-12-13/
@@ -509,7 +456,7 @@ BEGIN:VEVENT
 SUMMARY:[SM] Winter Bird Count Hike
 DTSTART;TZID=America/Los_Angeles:20261218T093000
 DTEND;TZID=America/Los_Angeles:20261218T110000
-DTSTAMP:20261201T033509Z
+DTSTAMP:20261202T113542Z
 UID:curiodyssey-10000827@local-events
 DESCRIPTION:@ 			\n			\n							\n		\n			\n\n\n\n\nBundle up and discover w
  ho’s spending the winter in the baylands right outside our doors. Join C
@@ -523,7 +470,7 @@ DESCRIPTION:@ 			\n			\n							\n		\n			\n\n\n\n\nBundle up and discover w
  \, including the exact meeting location and what to bring\, will be shared
   upon registration.\n\nPlease note that parking is managed by San Mateo Co
  unty Parks\, and…\n\nAges: Family / kids\nSource: https://curiodyssey.or
- g/event/winter-bird-count-hike/2026-12-18/\nLast synced: 2026-11-30 19:35 
+ g/event/winter-bird-count-hike/2026-12-18/\nLast synced: 2026-12-02 03:35 
  PST
 LOCATION:CuriOdyssey\, 1651 Coyote Point Dr\, San Mateo\, CA 94401
 URL:https://curiodyssey.org/event/winter-bird-count-hike/2026-12-18/
@@ -532,7 +479,7 @@ BEGIN:VEVENT
 SUMMARY:[SM] New Year’s Eve General Admission Hours
 DTSTART;TZID=America/Los_Angeles:20261231T093000
 DTEND;TZID=America/Los_Angeles:20261231T150000
-DTSTAMP:20261201T033509Z
+DTSTAMP:20261202T113542Z
 UID:curiodyssey-10000821@local-events
 DESCRIPTION:@ 			\n			\n							\n		\n			\n\n\n\n\n\n\n\n\n		\n\n\n\n\n\n	
  \n		\n	\n\n\n\n\n	\n		\n			\n				\n					\n						\n	\n	\n\n						\n							A
@@ -542,7 +489,7 @@ DESCRIPTION:@ 			\n			\n							\n		\n			\n\n\n\n\n\n\n\n\n		\n\n\n\n\n\n
  			\n										Outlook 365									\n								\n															\n									
  \n										Outlook Live\n\nAges: Family / kids\nSource: https://curiodyss
  ey.org/event/new-years-eve-general-admission-hours/2026-12-31/\nLast synce
- d: 2026-11-30 19:35 PST
+ d: 2026-12-02 03:35 PST
 LOCATION:CuriOdyssey\, 1651 Coyote Point Dr\, San Mateo\, CA 94401
 URL:https://curiodyssey.org/event/new-years-eve-general-admission-hours/20
  26-12-31/
@@ -551,7 +498,7 @@ BEGIN:VEVENT
 SUMMARY:[SM] Winter Bird Count Hike
 DTSTART;TZID=America/Los_Angeles:20270104T143000
 DTEND;TZID=America/Los_Angeles:20270104T160000
-DTSTAMP:20261201T033509Z
+DTSTAMP:20261202T113542Z
 UID:curiodyssey-10000828@local-events
 DESCRIPTION:@ 			\n			\n							\n		\n			\n\n\n\n\nBundle up and discover w
  ho’s spending the winter in the baylands right outside our doors. Join C
@@ -565,7 +512,7 @@ DESCRIPTION:@ 			\n			\n							\n		\n			\n\n\n\n\nBundle up and discover w
  \, including the exact meeting location and what to bring\, will be shared
   upon registration.\n\nPlease note that parking is managed by San Mateo Co
  unty Parks\, and…\n\nAges: Family / kids\nSource: https://curiodyssey.or
- g/event/winter-bird-count-hike/2027-01-04/\nLast synced: 2026-11-30 19:35 
+ g/event/winter-bird-count-hike/2027-01-04/\nLast synced: 2026-12-02 03:35 
  PST
 LOCATION:CuriOdyssey\, 1651 Coyote Point Dr\, San Mateo\, CA 94401
 URL:https://curiodyssey.org/event/winter-bird-count-hike/2027-01-04/
@@ -574,7 +521,7 @@ BEGIN:VEVENT
 SUMMARY:[SM] Sensory Sunday
 DTSTART;TZID=America/Los_Angeles:20270117T140000
 DTEND;TZID=America/Los_Angeles:20270117T170000
-DTSTAMP:20261201T033509Z
+DTSTAMP:20261202T113542Z
 UID:curiodyssey-10000729@local-events
 DESCRIPTION:@ 			\n			\n							\n		\n			\n\n\n\n\nSensory Sunday is an eve
  nt for visitors with sensory sensitivities.\n\nPreregistration is required
@@ -585,7 +532,7 @@ DESCRIPTION:@ 			\n			\n							\n		\n			\n\n\n\n\nSensory Sunday is an eve
  			\n									\n										iCalendar									\n								\n															\n	
  								\n										Outlook 365									\n								\n															\n					
  				\n										Outlook Live\n\nAges: Family / kids\nSource: https://curio
- dyssey.org/event/sensory-sunday-10/2027-01-17/\nLast synced: 2026-11-30 19
+ dyssey.org/event/sensory-sunday-10/2027-01-17/\nLast synced: 2026-12-02 03
  :35 PST
 LOCATION:CuriOdyssey\, 1651 Coyote Point Dr\, San Mateo\, CA 94401
 URL:https://curiodyssey.org/event/sensory-sunday-10/2027-01-17/
@@ -594,7 +541,7 @@ BEGIN:VEVENT
 SUMMARY:[SM] Open Martin Luther King\, Jr. Day
 DTSTART;TZID=America/Los_Angeles:20270118T093000
 DTEND;TZID=America/Los_Angeles:20270118T163000
-DTSTAMP:20261201T033509Z
+DTSTAMP:20261202T113542Z
 UID:curiodyssey-10000795@local-events
 DESCRIPTION:@ 			\n			\n							\n		\n			\n\n\n\n\n\n\n\n\n		\n\n\n\n\n\n	
  \n		\n	\n\n\n\n\n	\n		\n			\n				\n					\n						\n	\n	\n\n						\n							A
@@ -604,7 +551,7 @@ DESCRIPTION:@ 			\n			\n							\n		\n			\n\n\n\n\n\n\n\n\n		\n\n\n\n\n\n
  			\n										Outlook 365									\n								\n															\n									
  \n										Outlook Live\n\nAges: Family / kids\nSource: https://curiodyss
  ey.org/event/open-martin-luther-king-jr-day/2027-01-18/\nLast synced: 2026
- -11-30 19:35 PST
+ -12-02 03:35 PST
 LOCATION:CuriOdyssey\, 1651 Coyote Point Dr\, San Mateo\, CA 94401
 URL:https://curiodyssey.org/event/open-martin-luther-king-jr-day/2027-01-1
  8/
@@ -613,7 +560,7 @@ BEGIN:VEVENT
 SUMMARY:[SM] First Friday Nights
 DTSTART;TZID=America/Los_Angeles:20270205T163000
 DTEND;TZID=America/Los_Angeles:20270205T200000
-DTSTAMP:20261201T033509Z
+DTSTAMP:20261202T113542Z
 UID:curiodyssey-10000736@local-events
 DESCRIPTION:@ 			\n			\n							\n		\n			\n\n\n\n\nOn the first Friday of e
  very month\, from 4:30 pm until 8 pm\, parents and kids celebrate together
@@ -624,7 +571,7 @@ DESCRIPTION:@ 			\n			\n							\n		\n			\n\n\n\n\nOn the first Friday of e
  			\n									\n										Outlook 365									\n								\n															
  \n									\n										Outlook Live\n\nAges: Family / kids\nSource: https:
  //curiodyssey.org/event/first-friday-nights-24/2027-02-05/\nLast synced: 2
- 026-11-30 19:35 PST
+ 026-12-02 03:35 PST
 LOCATION:CuriOdyssey\, 1651 Coyote Point Dr\, San Mateo\, CA 94401
 URL:https://curiodyssey.org/event/first-friday-nights-24/2027-02-05/
 END:VEVENT
@@ -632,7 +579,7 @@ BEGIN:VEVENT
 SUMMARY:[SM] Open Presidents’ Day
 DTSTART;TZID=America/Los_Angeles:20270215T100000
 DTEND;TZID=America/Los_Angeles:20270215T170000
-DTSTAMP:20261201T033509Z
+DTSTAMP:20261202T113542Z
 UID:curiodyssey-10000362@local-events
 DESCRIPTION:@ 			\n			\n							\n		\n			\n\n\n\n\n\n\n\n\n		\n\n\n\n\n\n	
  \n		\n	\n\n\n\n\n	\n		\n			\n				\n					\n						\n	\n	\n\n						\n							A
@@ -641,7 +588,7 @@ DESCRIPTION:@ 			\n			\n							\n		\n			\n\n\n\n\n\n\n\n\n		\n\n\n\n\n\n
  									\n										iCalendar									\n								\n															\n						
  			\n										Outlook 365									\n								\n															\n									
  \n										Outlook Live\n\nAges: Family / kids\nSource: https://curiodyss
- ey.org/event/open-presidents-day/2027-02-15/\nLast synced: 2026-11-30 19:3
+ ey.org/event/open-presidents-day/2027-02-15/\nLast synced: 2026-12-02 03:3
  5 PST
 LOCATION:CuriOdyssey\, 1651 Coyote Point Dr\, San Mateo\, CA 94401
 URL:https://curiodyssey.org/event/open-presidents-day/2027-02-15/
@@ -650,7 +597,7 @@ BEGIN:VEVENT
 SUMMARY:[SM] End of winter hours
 DTSTART;TZID=America/Los_Angeles:20270228T093000
 DTEND;TZID=America/Los_Angeles:20270228T163000
-DTSTAMP:20261201T033509Z
+DTSTAMP:20261202T113542Z
 UID:curiodyssey-41388@local-events
 DESCRIPTION:@ 			\n			\n							\n		\n			\n\n\n\n\n\n\n\n\n		\n\n\n\n\n\n	
  \n		\n	\n\n\n\n\n	\n		\n			\n				\n					\n						\n	\n	\n\n						\n							A
@@ -659,7 +606,7 @@ DESCRIPTION:@ 			\n			\n							\n		\n			\n\n\n\n\n\n\n\n\n		\n\n\n\n\n\n
  									\n										iCalendar									\n								\n															\n						
  			\n										Outlook 365									\n								\n															\n									
  \n										Outlook Live\n\nAges: Family / kids\nSource: https://curiodyss
- ey.org/event/end-of-winter-hours/\nLast synced: 2026-11-30 19:35 PST
+ ey.org/event/end-of-winter-hours/\nLast synced: 2026-12-02 03:35 PST
 LOCATION:CuriOdyssey\, 1651 Coyote Point Dr\, San Mateo\, CA 94401
 URL:https://curiodyssey.org/event/end-of-winter-hours/
 END:VEVENT
@@ -667,7 +614,7 @@ BEGIN:VEVENT
 SUMMARY:[SM] First Friday Nights
 DTSTART;TZID=America/Los_Angeles:20270305T163000
 DTEND;TZID=America/Los_Angeles:20270305T200000
-DTSTAMP:20261201T033509Z
+DTSTAMP:20261202T113542Z
 UID:curiodyssey-10000737@local-events
 DESCRIPTION:@ 			\n			\n							\n		\n			\n\n\n\n\nOn the first Friday of e
  very month\, from 4:30 pm until 8 pm\, parents and kids celebrate together
@@ -678,7 +625,7 @@ DESCRIPTION:@ 			\n			\n							\n		\n			\n\n\n\n\nOn the first Friday of e
  			\n									\n										Outlook 365									\n								\n															
  \n									\n										Outlook Live\n\nAges: Family / kids\nSource: https:
  //curiodyssey.org/event/first-friday-nights-24/2027-03-05/\nLast synced: 2
- 026-11-30 19:35 PST
+ 026-12-02 03:35 PST
 LOCATION:CuriOdyssey\, 1651 Coyote Point Dr\, San Mateo\, CA 94401
 URL:https://curiodyssey.org/event/first-friday-nights-24/2027-03-05/
 END:VEVENT
@@ -686,7 +633,7 @@ BEGIN:VEVENT
 SUMMARY:[SM] First Friday Nights
 DTSTART;TZID=America/Los_Angeles:20270402T163000
 DTEND;TZID=America/Los_Angeles:20270402T200000
-DTSTAMP:20261201T033509Z
+DTSTAMP:20261202T113542Z
 UID:curiodyssey-10000738@local-events
 DESCRIPTION:@ 			\n			\n							\n		\n			\n\n\n\n\nOn the first Friday of e
  very month\, from 4:30 pm until 8 pm\, parents and kids celebrate together
@@ -697,7 +644,7 @@ DESCRIPTION:@ 			\n			\n							\n		\n			\n\n\n\n\nOn the first Friday of e
  			\n									\n										Outlook 365									\n								\n															
  \n									\n										Outlook Live\n\nAges: Family / kids\nSource: https:
  //curiodyssey.org/event/first-friday-nights-24/2027-04-02/\nLast synced: 2
- 026-11-30 19:35 PST
+ 026-12-02 03:35 PST
 LOCATION:CuriOdyssey\, 1651 Coyote Point Dr\, San Mateo\, CA 94401
 URL:https://curiodyssey.org/event/first-friday-nights-24/2027-04-02/
 END:VEVENT
@@ -705,7 +652,7 @@ BEGIN:VEVENT
 SUMMARY:[SM] First Friday Nights
 DTSTART;TZID=America/Los_Angeles:20270507T163000
 DTEND;TZID=America/Los_Angeles:20270507T200000
-DTSTAMP:20261201T033509Z
+DTSTAMP:20261202T113542Z
 UID:curiodyssey-10000739@local-events
 DESCRIPTION:@ 			\n			\n							\n		\n			\n\n\n\n\nOn the first Friday of e
  very month\, from 4:30 pm until 8 pm\, parents and kids celebrate together
@@ -716,7 +663,7 @@ DESCRIPTION:@ 			\n			\n							\n		\n			\n\n\n\n\nOn the first Friday of e
  			\n									\n										Outlook 365									\n								\n															
  \n									\n										Outlook Live\n\nAges: Family / kids\nSource: https:
  //curiodyssey.org/event/first-friday-nights-24/2027-05-07/\nLast synced: 2
- 026-11-30 19:35 PST
+ 026-12-02 03:35 PST
 LOCATION:CuriOdyssey\, 1651 Coyote Point Dr\, San Mateo\, CA 94401
 URL:https://curiodyssey.org/event/first-friday-nights-24/2027-05-07/
 END:VEVENT
@@ -724,7 +671,7 @@ BEGIN:VEVENT
 SUMMARY:[SC] SMCAS Crestview Star Party
 DTSTART;TZID=America/Los_Angeles:20261219T165400
 DTEND;TZID=America/Los_Angeles:20261219T195400
-DTSTAMP:20261201T033509Z
+DTSTAMP:20261202T113542Z
 UID:smcas-crestview-20261219@local-events
 DESCRIPTION:SMCAS hosts a free public star party at Crestview Park in San 
  Carlos. All ages welcome. Members set up telescopes for public viewing of 
@@ -732,7 +679,7 @@ DESCRIPTION:SMCAS hosts a free public star party at Crestview Park in San
  :54)\; observing starts one hour after sunset. Free.\n\nCancels in rain\, 
  clouds\, fog\, or high wind — no official cancellation notice is issued.
  \n\nAges: All ages / family\nRegistration: none\nSource: https://smcas.net
- /events/star-parties/crestview-park/\nLast synced: 2026-11-30 19:35 PST
+ /events/star-parties/crestview-park/\nLast synced: 2026-12-02 03:35 PST
 LOCATION:Crestview Park\, 1000 Crestview Dr\, San Carlos\, CA
 URL:https://smcas.net/events/star-parties/crestview-park/
 END:VEVENT
@@ -740,7 +687,7 @@ BEGIN:VEVENT
 SUMMARY:[SC] SMCAS Crestview Star Party
 DTSTART;TZID=America/Los_Angeles:20261226T165800
 DTEND;TZID=America/Los_Angeles:20261226T195800
-DTSTAMP:20261201T033509Z
+DTSTAMP:20261202T113542Z
 UID:smcas-crestview-20261226@local-events
 DESCRIPTION:SMCAS hosts a free public star party at Crestview Park in San 
  Carlos. All ages welcome. Members set up telescopes for public viewing of 
@@ -748,7 +695,7 @@ DESCRIPTION:SMCAS hosts a free public star party at Crestview Park in San
  :58)\; observing starts one hour after sunset. Free.\n\nCancels in rain\, 
  clouds\, fog\, or high wind — no official cancellation notice is issued.
  \n\nAges: All ages / family\nRegistration: none\nSource: https://smcas.net
- /events/star-parties/crestview-park/\nLast synced: 2026-11-30 19:35 PST
+ /events/star-parties/crestview-park/\nLast synced: 2026-12-02 03:35 PST
 LOCATION:Crestview Park\, 1000 Crestview Dr\, San Carlos\, CA
 URL:https://smcas.net/events/star-parties/crestview-park/
 END:VEVENT
@@ -756,12 +703,12 @@ BEGIN:VEVENT
 SUMMARY:[MP] Teen Tabletop Gaming
 DTSTART;TZID=America/Los_Angeles:20261202T160000
 DTEND;TZID=America/Los_Angeles:20261202T173000
-DTSTAMP:20261201T033509Z
+DTSTAMP:20261202T113542Z
 UID:menlopark-2026-Teen-Tabletop-Gaming@local-events
 DESCRIPTION:Teens: delve into dungeons and go on epic quests with your fri
  ends!\n\nAges: teens\nSource: https://www.menlopark.gov/Government/Departm
  ents/Library-and-Community-Services/Events/Events-for-teens/2026-Teen-Tabl
- etop-Gaming\nLast synced: 2026-11-30 19:35 PST
+ etop-Gaming\nLast synced: 2026-12-02 03:35 PST
 LOCATION:Menlo Park Library\, 800 Alma Street\, Menlo Park\, CA
 URL:https://www.menlopark.gov/Government/Departments/Library-and-Community
  -Services/Events/Events-for-teens/2026-Teen-Tabletop-Gaming
@@ -770,12 +717,12 @@ BEGIN:VEVENT
 SUMMARY:[MP] Storytime
 DTSTART;TZID=America/Los_Angeles:20261203T101500
 DTEND;TZID=America/Los_Angeles:20261203T104500
-DTSTAMP:20261201T033509Z
+DTSTAMP:20261202T113542Z
 UID:menlopark-2026_06-12-Storytime-Alma-Thurs@local-events
 DESCRIPTION:Join us at the library with your little one for stories\, song
  s\, and fun!\n\nAges: children\nSource: https://www.menlopark.gov/Governme
  nt/Departments/Library-and-Community-Services/Events/Events-for-children/2
- 026_06-12-Storytime-Alma-Thurs\nLast synced: 2026-11-30 19:35 PST
+ 026_06-12-Storytime-Alma-Thurs\nLast synced: 2026-12-02 03:35 PST
 LOCATION:Menlo Park Library\, 800 Alma St.\, Menlo Park\, CA 94025
 URL:https://www.menlopark.gov/Government/Departments/Library-and-Community
  -Services/Events/Events-for-children/2026_06-12-Storytime-Alma-Thurs
@@ -784,21 +731,52 @@ BEGIN:VEVENT
 SUMMARY:[MP] Global Language Storytime: Mandarin
 DTSTART;TZID=America/Los_Angeles:20261203T111500
 DTEND;TZID=America/Los_Angeles:20261203T115500
-DTSTAMP:20261201T033509Z
+DTSTAMP:20261202T113542Z
 UID:menlopark-20261203-Global-Mandarin@local-events
 DESCRIPTION:Join us for a fun storytime in Mandarin!\n\nAges: children\nSo
  urce: https://www.menlopark.gov/Government/Departments/Library-and-Communi
  ty-Services/Events/Events-for-children/20261203-Global-Mandarin\nLast sync
- ed: 2026-11-30 19:35 PST
+ ed: 2026-12-02 03:35 PST
 LOCATION:Menlo Park Library\, 800 Alma St.\, Menlo Park\, CA 94025
 URL:https://www.menlopark.gov/Government/Departments/Library-and-Community
  -Services/Events/Events-for-children/20261203-Global-Mandarin
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:[MP] Drop-in Chess Play
+DTSTART;TZID=America/Los_Angeles:20261203T180000
+DTEND;TZID=America/Los_Angeles:20261203T210000
+DTSTAMP:20261202T113542Z
+UID:menlopark-20240912-Drop-in-Chess-Play@local-events
+DESCRIPTION:Whether you're a grandmaster or just learning the basics\, our
+  friendly and welcoming environment is perfect for all levels. Drop in to 
+ play casual games\, learn new strategies\, or simply enjoy the company of 
+ fellow chess enthusiasts.\n\nAges: teens\nSource: https://www.menlopark.go
+ v/Government/Departments/Library-and-Community-Services/Events/Events-for-
+ teens/20240912-Drop-in-Chess-Play\nLast synced: 2026-12-02 03:35 PST
+LOCATION:Oak Room at the Arrillaga Family Recreation Center\, 700 Alma St
+ reet\, Menlo Park\, CA 94025
+URL:https://www.menlopark.gov/Government/Departments/Library-and-Community
+ -Services/Events/Events-for-teens/20240912-Drop-in-Chess-Play
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[MP] Storytime
+DTSTART;TZID=America/Los_Angeles:20261204T101500
+DTEND;TZID=America/Los_Angeles:20261204T104500
+DTSTAMP:20261202T113542Z
+UID:menlopark-202606-202706-Storytime-Alma-Fri@local-events
+DESCRIPTION:Join us at the library with your little one for stories\, song
+ s\, and fun!\n\nAges: children\nSource: https://www.menlopark.gov/Governme
+ nt/Departments/Library-and-Community-Services/Events/Events-for-children/2
+ 02606-202706-Storytime-Alma-Fri\nLast synced: 2026-12-02 03:35 PST
+LOCATION:Menlo Park Library\, 800 Alma St.\, Menlo Park\, CA 94025
+URL:https://www.menlopark.gov/Government/Departments/Library-and-Community
+ -Services/Events/Events-for-children/202606-202706-Storytime-Alma-Fri
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:[HMB] A Christmas Carol
 DTSTART;TZID=America/Los_Angeles:20261204T100000
 DTEND;TZID=America/Los_Angeles:20261204T110000
-DTSTAMP:20261201T033509Z
+DTSTAMP:20261202T113542Z
 UID:bayareakidfun-www-coastalrep-com-20261204@local-events
 DESCRIPTION:Theatre home page showing current show and what's happening at
   the theatre\n\nA Christmas Carol — Half Moon Bay\nDate listing: Decembe
@@ -806,7 +784,7 @@ DESCRIPTION:Theatre home page showing current show and what's happening at
  ck.\nCheck source page for the actual time and details.\n\nSource: https:/
  /www.coastalrep.com/\nAggregator: bayareakidfun.com\n\nAges: Family-friend
  ly (per bayareakidfun.com curation)\nSource: https://www.coastalrep.com/\n
- Last synced: 2026-11-30 19:35 PST
+ Last synced: 2026-12-02 03:35 PST
 LOCATION:Coastal Repertory Theatre\, 1167 Main Street\, Half Moon Bay\, CA
 URL:https://www.coastalrep.com/
 END:VEVENT
@@ -814,7 +792,7 @@ BEGIN:VEVENT
 SUMMARY:[WS] MLK Day Redwoods\, Banana Slugs &amp\; Ocean Rocks
 DTSTART;TZID=America/Los_Angeles:20270118T103000
 DTEND;TZID=America/Los_Angeles:20270118T130000
-DTSTAMP:20261201T033509Z
+DTSTAMP:20261202T113542Z
 UID:bayareakidfun-18-mlk-day-redwood-banana-slugs-peninsula-20270118@local
  -events
 DESCRIPTION:An easy MLK Day hike near Woodside: a 1\,700-year-old redwood
@@ -826,90 +804,728 @@ DESCRIPTION:An easy MLK Day hike near Woodside: a 1\,700-year-old redwood
  s/p/1/18-mlk-day-redwood-banana-slugs-peninsula\nAggregator: bayareakidfun
  .com\n\nAges: Family-friendly (per bayareakidfun.com curation)\nSource: ht
  tps://familyadventuresquad.org/adventures/p/1/18-mlk-day-redwood-banana-sl
- ugs-peninsula\nLast synced: 2026-11-30 19:35 PST
+ ugs-peninsula\nLast synced: 2026-12-02 03:35 PST
 LOCATION:Woodside
 URL:https://familyadventuresquad.org/adventures/p/1/18-mlk-day-redwood-ban
  ana-slugs-peninsula
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[MP] Short Story Contest for Teens
-DTSTART;TZID=America/Los_Angeles:20261201T000000
-DTEND;TZID=America/Los_Angeles:20261201T010000
-DTSTAMP:20261201T033509Z
+DTSTART;TZID=America/Los_Angeles:20261202T000000
+DTEND;TZID=America/Los_Angeles:20261202T010000
+DTSTAMP:20261202T113542Z
 UID:menlopark_city-202612-20271-Teen-Short-Story@local-events
 DESCRIPTION:The Short Story Contest for Teens is back!\n\nAges: teens\nSou
  rce: https://www.menlopark.gov/Government/Departments/Library-and-Communit
  y-Services/Events/Events-for-adults/202612-20271-Teen-Short-Story\nLast sy
- nced: 2026-11-30 19:35 PST
+ nced: 2026-12-02 03:35 PST
 LOCATION:Menlo Park
 URL:https://www.menlopark.gov/Government/Departments/Library-and-Community
  -Services/Events/Events-for-adults/202612-20271-Teen-Short-Story
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[MP] English Conversation Club
-DTSTART;TZID=America/Los_Angeles:20261201T120000
-DTEND;TZID=America/Los_Angeles:20261201T130000
-DTSTAMP:20261201T033509Z
-UID:menlopark_city-202601-12-English-Conversation-Club-Alma@local-events
-DESCRIPTION:Practice your English with people from all over the world!\n\n
- Ages: All ages / family\nSource: https://www.menlopark.gov/Government/Depa
- rtments/Library-and-Community-Services/Events/Events-for-adults/202601-12-
- English-Conversation-Club-Alma\nLast synced: 2026-11-30 19:35 PST
-LOCATION:Menlo Park Library\, 800 Alma St.\, Menlo Park\, CA 94025
-URL:https://www.menlopark.gov/Government/Departments/Library-and-Community
- -Services/Events/Events-for-adults/202601-12-English-Conversation-Club-Alm
- a
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[MP] Author Visit: Cara Black
-DTSTART;TZID=America/Los_Angeles:20261201T180000
-DTEND;TZID=America/Los_Angeles:20261201T190000
-DTSTAMP:20261201T033509Z
-UID:menlopark_city-20261201-Author-Cara-Black@local-events
-DESCRIPTION:Join us at the library to meet award-winning author Cara Black
- !\n\nAges: All ages / family\nSource: https://www.menlopark.gov/Government
- /Departments/Library-and-Community-Services/Events/Events-for-adults/20261
- 201-Author-Cara-Black\nLast synced: 2026-11-30 19:35 PST
-LOCATION:Menlo Park Library\, 800 Alma St.\, Menlo Park\, CA 94025
-URL:https://www.menlopark.gov/Government/Departments/Library-and-Community
- -Services/Events/Events-for-adults/20261201-Author-Cara-Black
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:[MP] Garden Talk: Orchids
 DTSTART;TZID=America/Los_Angeles:20261202T183000
 DTEND;TZID=America/Los_Angeles:20261202T193000
-DTSTAMP:20261201T033509Z
+DTSTAMP:20261202T113542Z
 UID:menlopark_city-20261202-Garden-Talk-Orchids@local-events
 DESCRIPTION:Learn about orchids and their care!\n\nAges: All ages / family
  \nSource: https://www.menlopark.gov/Government/Departments/Library-and-Com
  munity-Services/Events/Events-for-adults/20261202-Garden-Talk-Orchids\nLas
- t synced: 2026-11-30 19:35 PST
+ t synced: 2026-12-02 03:35 PST
 LOCATION:Menlo Park
 URL:https://www.menlopark.gov/Government/Departments/Library-and-Community
  -Services/Events/Events-for-adults/20261202-Garden-Talk-Orchids
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:[MP] Teen Media Friday
+DTSTART;TZID=America/Los_Angeles:20261204T153000
+DTEND;TZID=America/Los_Angeles:20261204T173000
+DTSTAMP:20261202T113542Z
+UID:menlopark_city-202606-12-Teen-Media-Friday-Alma@local-events
+DESCRIPTION:Teens\, join us for movies or video games!\n\nAges: teens\nSou
+ rce: https://www.menlopark.gov/Government/Departments/Library-and-Communit
+ y-Services/Events/Events-for-adults/202606-12-Teen-Media-Friday-Alma\nLast
+  synced: 2026-12-02 03:35 PST
+LOCATION:Menlo Park Library\, 800 Alma St.\, Menlo Park\, CA 94025
+URL:https://www.menlopark.gov/Government/Departments/Library-and-Community
+ -Services/Events/Events-for-adults/202606-12-Teen-Media-Friday-Alma
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:[SC] Week of the Family
 DTSTART;TZID=America/Los_Angeles:20270122T000000
 DTEND;TZID=America/Los_Angeles:20270122T010000
-DTSTAMP:20261201T033509Z
+DTSTAMP:20261202T113542Z
 UID:sancarlos-1099@local-events
 DESCRIPTION:Ages: All ages\nSource: https://www.sancarlosweekofthefamily.o
- rg/\nLast synced: 2026-11-30 19:35 PST
+ rg/\nLast synced: 2026-12-02 03:35 PST
 LOCATION:San Carlos\, CA
 URL:https://www.sancarlosweekofthefamily.org/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[SC] Santa Arrives by Helicopter
+DTSTART;TZID=America/Los_Angeles:20261205T093000
+DTEND;TZID=America/Los_Angeles:20261205T120000
+DTSTAMP:20261202T113542Z
+UID:hiller-279682@local-events
+DESCRIPTION:Santa Arrives by Helicopter!\nRain or Shine!\n\nMove over Rudo
+ lph. Santa is arriving in his personal helicopter!\n\nNo charge for Santa
+ ’s arrival!\n\nSanta arrives at 10:30 am\nJoin us for Christmas Carols b
+ y the West Bay Community Band.\nSanta will be available from 10:30 am-to 1
+ 2 pm to listen to Christmas wishes.\nMuseum doors open at 9:30 a.m.\n\n 
+ \n\nGet your tickets\n\nThis Event is included with museum admission.\nMu
+ seum Members are Free. Just show your membership at the door.\n\nSponsored
+  by:\n\nAges: All ages\nSource: https://www.hiller.org/event/santa-arrives
+ -by-helicopter/\nLast synced: 2026-12-02 03:35 PST
+LOCATION:Hiller Aviation Museum\, 601 Skyway Rd.\, San Carlos
+URL:https://www.hiller.org/event/santa-arrives-by-helicopter/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[SC] Straw Rocket Workshop
+DTSTART;TZID=America/Los_Angeles:20261206T110000
+DTEND;TZID=America/Los_Angeles:20261206T120000
+DTSTAMP:20261202T113542Z
+UID:hiller-10017546@local-events
+DESCRIPTION:Straw Rocket Workshop\n\nExplore the world of rocketry!\nEach 
+ Air Rocket Blastoff features an introduction to rocketry and Newton’s Th
+ ird Law of Motion\, including an exploration of a real JPL rocket on displ
+ ay at the Hiller Aviation Museum. \n\nFollowing a demonstration\, partici
+ pants construct a high-performance straw rocket then launch it across the 
+ museum with a calibrated burst of air.\n\nThis event is included with Muse
+ um admission.\n\nUpcoming Dates\nSunday December 6\, 2026\nSunday January 
+ 24\, 2027\nSunday March 21\, 2027\n\nGet your tickets\n\nThis Event is in
+ cluded with museum admission.\nMuseum Members are Free. Just show your mem
+ bership at the door.\n\nAges: All ages\nSource: https://www.hiller.org/eve
+ nt/straw-rocket-workshop-2/2026-12-06/\nLast synced: 2026-12-02 03:35 PST
+LOCATION:Hiller Aviation Museum\, 601 Skyway Rd.\, San Carlos
+URL:https://www.hiller.org/event/straw-rocket-workshop-2/2026-12-06/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[SC] Members Only: Wings & Winter Wishes
+DTSTART;TZID=America/Los_Angeles:20261212T090000
+DTEND;TZID=America/Los_Angeles:20261212T120000
+DTSTAMP:20261202T113542Z
+UID:hiller-293023@local-events
+DESCRIPTION:Members Only Party\nWings & Winter Wishes\nSaturday\, December
+  12\, 9:00 AM – 12:00 PM\n\nOn December 12th\, the museum opens its door
+ s early just for you\, offering a peaceful\, festive start to the day. Bri
+ ng the whole family and enjoy a calm morning in the gallery. Cozy up with 
+ a warm cup of hot chocolate and settle in at our holiday card making stati
+ on. Craft heartfelt holiday cards for family\, friends\, or anyone who cou
+ ld use a little joy. Our Hiller Aviation Elves will take care of mailing y
+ our cards. As you create\, let cheerful holiday music lift your spirits\, 
+ making the whole morning feel bright\, welcoming\, and wonderfully wintery
+ .\n\nJoin us for a peaceful\, creative start to your day and help spread t
+ he holiday spirit one handmade card at a time.\n\nBecome a member or renew
+  your membership…\n\nAges: Family / kids\nSource: https://www.hiller.org
+ /event/members-only-wings-and-winter-wishes/\nLast synced: 2026-12-02 03:3
+ 5 PST
+LOCATION:Hiller Aviation Museum\, 601 Skyway Rd.\, San Carlos
+URL:https://www.hiller.org/event/members-only-wings-and-winter-wishes/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[SC] Helicopter Adventure
+DTSTART;TZID=America/Los_Angeles:20261213T110000
+DTEND;TZID=America/Los_Angeles:20261213T120000
+DTSTAMP:20261202T113542Z
+UID:hiller-10017533@local-events
+DESCRIPTION:Helicopter Adventure\n\nDiscover the world of vertical flight!
+ \n\nEach Helicopter Adventure starts with an introduction to the developme
+ nt of rotary-wing aircraft and explanation of the parts of the helicopter 
+ using a real Scorpion aircraft.  Then\, participants build and fly their 
+ own paper helicopters and climb aboard the cockpit of the Scorpion for the
+ mselves!\n\nEvent is included with Museum admission.\n\n \n\nUpcoming Dat
+ es\nSunday December 13\, 2026\nSunday February 21\, 2027\n\nGet your ticke
+ ts\n\nThis Event is included with museum admission.\nMuseum Members are F
+ ree. Just show your membership at the door.\n\nAges: All ages\nSource: htt
+ ps://www.hiller.org/event/helicopter-adventure/2026-12-13/\nLast synced: 2
+ 026-12-02 03:35 PST
+LOCATION:Hiller Aviation Museum\, 601 Skyway Rd.\, San Carlos
+URL:https://www.hiller.org/event/helicopter-adventure/2026-12-13/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[SC] Glider Discovery
+DTSTART;TZID=America/Los_Angeles:20261220T110000
+DTEND;TZID=America/Los_Angeles:20261220T120000
+DTSTAMP:20261202T113542Z
+UID:hiller-10017530@local-events
+DESCRIPTION:Glider Discovery\n\nDiscover the world of flight in a special 
+ outdoor family event!\n\nLearn the names of the different parts of the air
+ plane\, then join in the fun to help build a full-size Penguin airplane! 
+  Then\, assemble a balsa wood glider and join a fun festival of flight out
+ doors in the museum’s Courtyard.  Each child receives a glider to take 
+ home!\n\nEvent is included with Museum admission.\n\n \n\nUpcoming Dates
+ \nSunday December 20\, 2026\nSunday January 3\, 2027\nSunday March 7\, 202
+ 7\n\nGet your tickets\n\nThis Event is included with museum admission.\nM
+ useum Members are Free. Just show your membership at the door.\n\nAges: Fa
+ mily / kids\nSource: https://www.hiller.org/event/glider-discovery/2026-12
+ -20/\nLast synced: 2026-12-02 03:35 PST
+LOCATION:Hiller Aviation Museum\, 601 Skyway Rd.\, San Carlos
+URL:https://www.hiller.org/event/glider-discovery/2026-12-20/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[SC] Open Cockpit Day
+DTSTART;TZID=America/Los_Angeles:20261226T100000
+DTEND;TZID=America/Los_Angeles:20261226T120000
+DTSTAMP:20261202T113542Z
+UID:hiller-282988@local-events
+DESCRIPTION:Open Cockpit Day\n\nJoin us for a unique opportunity to gain a
+  pilot’s eye perspective on many of the Hiller Aviation Museum’s aircr
+ aft. The McDonnell Douglas A-4 Skyhawk\, Boeing 747 and Hiller H-12 cockpi
+ ts are always open\, but on Open Cockpit Days the doors and canopies of ma
+ ny additional aircraft in the Museum’s collection swing open to allow vi
+ sitors a special chance to sit inside and explore the controls and instrum
+ ents needed to fly these aircraft.\n\nSit in the cockpits of some of the f
+ ollowing aircraft:\n\nGrumman HU-16 Albatross\nFokker Dr.1 Red Baron\nAero
+  Commander 500U\nBoeing 737-100\nBoeing 747\nCessna 177 Cardinal\nAero L-3
+ 9 Albatross\nBell 47D\nHiller FH-1100\n\nUpcoming Dates\nSaturday December
+  26\, 2026\n\nSponsored by\n\nGet your tickets\n\nThis Event is included 
+ with museum admission.\nMuseum…\n\nAges: All ages\nSource: https://www.h
+ iller.org/event/open-cockpit/\nLast synced: 2026-12-02 03:35 PST
+LOCATION:Hiller Aviation Museum\, 601 Skyway Rd.\, San Carlos
+URL:https://www.hiller.org/event/open-cockpit/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[SC] Robot Roundup
+DTSTART;TZID=America/Los_Angeles:20261227T110000
+DTEND;TZID=America/Los_Angeles:20261227T120000
+DTSTAMP:20261202T113542Z
+UID:hiller-10017540@local-events
+DESCRIPTION:Line Tracing Robots\n\nExplore screen-free coding with line tr
+ acing Ozobot Robots!\n\nWith Ozobot Color Code Magnets\, the magnet pieces
+  lock into place\, enabling students to create and modify their codes effo
+ rtlessly. If they want to test a new idea or adjust their sequence\, they 
+ can simply swap or reposition the magnets without having to start over\, m
+ aking the learning experience feel more effortless and achievable. As they
+  experiment with arranging and adjusting the magnets\, they continue to re
+ fine their fine motor skills in a fun\, low-pressure way.\n\nColor Code Ma
+ gnets give students the tools to learn the basics of sequencing\, pattern 
+ recognition\, and logical reasoning. By arranging the magnets in different
+  sequences\, they create coded tracks that instruct Ozobot how to move\, c
+ hange speed\,…\n\nAges: All ages\nSource: https://www.hiller.org/event/r
+ obot-roundup-2/2026-12-27/\nLast synced: 2026-12-02 03:35 PST
+LOCATION:Hiller Aviation Museum\, 601 Skyway Rd.\, San Carlos
+URL:https://www.hiller.org/event/robot-roundup-2/2026-12-27/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[SC] Air Power Adventure
+DTSTART;TZID=America/Los_Angeles:20261228T110000
+DTEND;TZID=America/Los_Angeles:20261228T113000
+DTSTAMP:20261202T113542Z
+UID:hiller-293800@local-events
+DESCRIPTION:Air Power Adventure\n\nExperience the amazing power of Earth
+ ’s atmosphere in a spectacular science demonstration!\n\nAir may be invi
+ sible\, but it can exert a tremendous force – enough to keep even the la
+ rgest airplanes in the sky!  Explore the science of this invisible force 
+ that is always around us as air power crushes metal\, powers chemical reac
+ tions\, freezes metal and blasts objects skywards in a family-friendly dem
+ onstration.\n\nEvent included with museum admission – no charge for Memb
+ ers.\n\nUpcoming Dates\nSunday November 9\, 2025\nSunday December 7\, 2025
+ \nFriday December 26\, 2025\n\nGet your tickets\n\nThis Event is included
+  with museum admission.\nMuseum Members are Free. Just show your membershi
+ p at the door.\n\nAges: Family / kids\nSource: https://www.hiller.org/even
+ t/air-power-adventure-2-2-3/\nLast synced: 2026-12-02 03:35 PST
+LOCATION:Hiller Aviation Museum\, 601 Skyway Rd.\, San Carlos
+URL:https://www.hiller.org/event/air-power-adventure-2-2-3/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[SC] U-2 & T-38 Pilot
+DTSTART;TZID=America/Los_Angeles:20261229T110000
+DTEND;TZID=America/Los_Angeles:20261229T120000
+DTSTAMP:20261202T113542Z
+UID:hiller-293802@local-events
+DESCRIPTION:U-2 & T-38 Pilot \nJohn “Huggy” Huggins\nPresentation\nTu
+ esday December 29\, 11AM\n\nAfter retiring from active duty in 2014\, Jon 
+ “Huggy” Huggins made history when he became the first civilian instruc
+ tor pilot to fly the iconic U-2 solo.  As a civilian Instructor\, Huggins
+  helped train the next generation of reconnaissance pilots at Beale Air Fo
+ rce Base.  \n\nBeyond his military service\, he is a familiar face throug
+ hout the West Coast aviation community as a talented pilot\, mentor\, and 
+ popular air show announcer\, known for sharing his passion for aviation wi
+ th audiences of all ages.\n\nPresentation is included with Museum admissio
+ n.\n\nAges: Family / kids\nSource: https://www.hiller.org/event/u2-t38-pil
+ ot/\nLast synced: 2026-12-02 03:35 PST
+LOCATION:Hiller Aviation Museum\, 601 Skyway Rd.\, San Carlos
+URL:https://www.hiller.org/event/u2-t38-pilot/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[SC] Happy Birds
+DTSTART;TZID=America/Los_Angeles:20261230T110000
+DTEND;TZID=America/Los_Angeles:20261230T120000
+DTSTAMP:20261202T113542Z
+UID:hiller-291009@local-events
+DESCRIPTION:Happy Birds\n\nThis elite team of parrots\, macaws\, and cocka
+ toos takes wing for a dazzling performance featuring a mix of wild and tra
+ ined behaviors. These talented avian stars have appeared on The Tonight Sh
+ ow\, Pet Star\, and The Ellen Show\, and their repertoire includes animal 
+ impersonations\, opera singing\, crying like a baby\, and even performing 
+ a song called Clementine!\n\nArrive early for the best seating and get rea
+ dy to take flight on the wild side with these popular parrots and their fr
+ iends.\n\nTo join in the fun\, guests are welcome to wear Hawaiian\, flora
+ l\, or tropical-themed attire. Dressing up is completely optional.\n\nShow
+  included with Museum admission. Free for Museum members. 🌺🦜✈️\n
+ \nUpcoming Dates\nWednesday December 30\, 2026 at 11 AM\n\nGet your ticket
+ s\n\nThis Event is included with…\n\nAges: All ages\nSource: https://ww
+ w.hiller.org/event/happy-birds/\nLast synced: 2026-12-02 03:35 PST
+LOCATION:Hiller Aviation Museum\, 601 Skyway Rd.\, San Carlos
+URL:https://www.hiller.org/event/happy-birds/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[SC] Noon Year’s Eve
+DTSTART;TZID=America/Los_Angeles:20261231T100000
+DTEND;TZID=America/Los_Angeles:20261231T130000
+DTSTAMP:20261202T113542Z
+UID:hiller-283207@local-events
+DESCRIPTION:Noon Year’s Eve Celebration!\n\nThursday\, December 31\n10:0
+ 0 am – 1:00 pm\n\nKids and parents\, come celebrate the New Year with mu
+ sic\, activities\, face painting and a countdown to THREE GIANT balloon dr
+ ops at NOON!!!!\n\n \n\nThis event begins at 10 am and ends at 1 pm.  Mu
+ seum will be open to the general public from 1 pm until 5 pm.\n\nThis even
+ t is online advanced purchase only.\nTickets will NOT be sold at the door.
+  This event will sell out\, so get your tickets early.\nAdmission Fees\n$2
+ 6.00  Adult\n$17.00  Seniors (Age 65+)\n$17.00  Youths (4-17)\n\n$13.00
+  Member Adults\n$8.50   Member Seniors (Age 65+)\n$8.50   Member Youth
+  (4 -17)\n\nFREE! Children (3 and under) must have a ticket\n\nMembers\, c
+ lick on the purchase tickets below\, then please log in to your account on
+  the ticket page to see Membership…\n\nAges: Family / kids\nSource: http
+ s://www.hiller.org/event/noon-years-eve-a-fun-event-kids/\nLast synced: 20
+ 26-12-02 03:35 PST
+LOCATION:Hiller Aviation Museum\, 601 Skyway Rd.\, San Carlos
+URL:https://www.hiller.org/event/noon-years-eve-a-fun-event-kids/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[SC] Glider Discovery
+DTSTART;TZID=America/Los_Angeles:20270103T110000
+DTEND;TZID=America/Los_Angeles:20270103T120000
+DTSTAMP:20261202T113542Z
+UID:hiller-10017595@local-events
+DESCRIPTION:Glider Discovery\n\nDiscover the world of flight in a special 
+ outdoor family event!\n\nLearn the names of the different parts of the air
+ plane\, then join in the fun to help build a full-size Penguin airplane! 
+  Then\, assemble a balsa wood glider and join a fun festival of flight out
+ doors in the museum’s Courtyard.  Each child receives a glider to take 
+ home!\n\nEvent is included with Museum admission.\n\n \n\nUpcoming Dates
+ \nSunday December 20\, 2026\nSunday January 3\, 2027\nSunday March 7\, 202
+ 7\n\nGet your tickets\n\nThis Event is included with museum admission.\nM
+ useum Members are Free. Just show your membership at the door.\n\nAges: Fa
+ mily / kids\nSource: https://www.hiller.org/event/glider-discovery/2027-01
+ -03/\nLast synced: 2026-12-02 03:35 PST
+LOCATION:Hiller Aviation Museum\, 601 Skyway Rd.\, San Carlos
+URL:https://www.hiller.org/event/glider-discovery/2027-01-03/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[SC] Starlab
+DTSTART;TZID=America/Los_Angeles:20270110T110000
+DTEND;TZID=America/Los_Angeles:20270110T113000
+DTSTAMP:20261202T113542Z
+UID:hiller-10017598@local-events
+DESCRIPTION:Starlab Planetarium\nSpecial 30-Minute Star Shows\n\nFor Adult
+ s and Children Ages 5 and Up\nUpcoming Dates\nShows at 11 AM and 1 PM.\nSu
+ nday\, January 10\, 2027\nSaturday\, January 30\, 2027\nSaturday February 
+ 27\, 2027\nSaturday March 20\, 2027\nEnter the amazing dome of a Starlab p
+ lanetarium and see the glittering stars of the night sky projected overhea
+ d. Discover the brightest constellations visible each night and the stars 
+ used by pilots\, sailors and others to navigate across vast and featureles
+ s oceans.Children ages 5 and up are welcome with an accompanying adult at 
+ any presentation time. Children ages 3-5 may attend with one accompanying 
+ adult required for each child. Children age 2 and under are not recommende
+ d. Participants must be able to crawl through a short tunnel with reduced 
+ lighting to…\n\nAges: Family / kids\nSource: https://www.hiller.org/even
+ t/starlab/2027-01-10/\nLast synced: 2026-12-02 03:35 PST
+LOCATION:Hiller Aviation Museum\, 601 Skyway Rd.\, San Carlos
+URL:https://www.hiller.org/event/starlab/2027-01-10/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[SC] Starlight Nights
+DTSTART;TZID=America/Los_Angeles:20270114T170000
+DTEND;TZID=America/Los_Angeles:20270114T190000
+DTSTAMP:20261202T113542Z
+UID:hiller-10017586@local-events
+DESCRIPTION:Starlight Nights\n\nFall and winter evenings come alive at the
+  Hiller Aviation Museum’s Starlight Nights!  The museum and gift shop r
+ emain open until 7 PM\, with Starlab sky shows available inside and\, weat
+ her permitting\, telescopic observations of the Moon and planets of our so
+ lar system available outside.  Experience San Carlos Airport at night and
+  explore the heavens above with these special evening adventures.\n\nRegul
+ ar admission policies in effect for Starlight Nights events – no admissi
+ on charge for Members.\n\nUpcoming Dates\nEach Event 5 PM – 7 PM\n\nThur
+ sday\, January 14\, 2027\nFriday\, February 12\, 2027\n\nGet your tickets
+ \n\nThis Event is included with museum admission.\nMuseum Members are Fre
+ e. Just show your membership at the door.\n\nAges: All ages\nSource: https
+ ://www.hiller.org/event/starlight-nights/2027-01-14/\nLast synced: 2026-12
+ -02 03:35 PST
+LOCATION:Hiller Aviation Museum\, 601 Skyway Rd.\, San Carlos
+URL:https://www.hiller.org/event/starlight-nights/2027-01-14/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[SC] Scout Day
+DTSTART;TZID=America/Los_Angeles:20270117T100000
+DTEND;TZID=America/Los_Angeles:20270117T170000
+DTSTAMP:20261202T113542Z
+UID:hiller-10017549@local-events
+DESCRIPTION:Scout Day\n\nThe Hiller Aviation Museum provides complimentary
+  admission to all BSA Scouts and Girl Scouts in uniform on Scout Days!  V
+ isit the Museum’s collection of over 50 historic aircraft\, discover fli
+ ght with various interactive exhibits\, and join the fun with hands-on exp
+ lorations in the Invention Lab\, Drone Plex\, and Flight Sim Zone (additio
+ nal fee applies for flight simulation).  Explore historic airplanes and h
+ elicopters and learn more about the special programs offered at the Hiller
+  Aviation Museum for BSA Scouts and Girl Scouts throughout the year.\n
+ \nNo reservations are necessary\, arrive in uniform for an exciting day of
+  aviation discovery.  Adult leaders in uniform or with Scout ID are also 
+ admitted at no charge.  Standard admission fees apply for parents and sib
+ lings (no charge…\n\nAges: All ages\nSource: https://www.hiller.org/even
+ t/scout-day/2027-01-17/\nLast synced: 2026-12-02 03:35 PST
+LOCATION:Hiller Aviation Museum\, 601 Skyway Rd.\, San Carlos
+URL:https://www.hiller.org/event/scout-day/2027-01-17/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[SC] Wind Racers
+DTSTART;TZID=America/Los_Angeles:20270117T110000
+DTEND;TZID=America/Los_Angeles:20270117T120000
+DTSTAMP:20261202T113542Z
+UID:hiller-10017605@local-events
+DESCRIPTION:Wind Racers\n\nHarness the power of the wind as you design\, b
+ uild\, and race your own Wind Racer sail!\n\nExperiment with sails and cre
+ ative designs to discover how wind can propel a vehicle across the ground.
+  Then put your creation to the test and see how fast and far it can go!\n
+ \nEvent is included with Museum admission.\n\n \n\nUpcoming Dates\nSunday
+  January 17\, 2027\nSunday February 28\, 2027\nSunday April 25\, 2027\n\nG
+ et your tickets\n\nThis Event is included with museum admission.\nMuseum 
+ Members are Free. Just show your membership at the door.\n\nAges: All ages
+ \nSource: https://www.hiller.org/event/wind-racers/2027-01-17/\nLast synce
+ d: 2026-12-02 03:35 PST
+LOCATION:Hiller Aviation Museum\, 601 Skyway Rd.\, San Carlos
+URL:https://www.hiller.org/event/wind-racers/2027-01-17/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[SC] Straw Rocket Workshop
+DTSTART;TZID=America/Los_Angeles:20270124T110000
+DTEND;TZID=America/Los_Angeles:20270124T120000
+DTSTAMP:20261202T113542Z
+UID:hiller-10017602@local-events
+DESCRIPTION:Straw Rocket Workshop\n\nExplore the world of rocketry!\nEach 
+ Air Rocket Blastoff features an introduction to rocketry and Newton’s Th
+ ird Law of Motion\, including an exploration of a real JPL rocket on displ
+ ay at the Hiller Aviation Museum. \n\nFollowing a demonstration\, partici
+ pants construct a high-performance straw rocket then launch it across the 
+ museum with a calibrated burst of air.\n\nThis event is included with Muse
+ um admission.\n\nUpcoming Dates\nSunday December 6\, 2026\nSunday January 
+ 24\, 2027\nSunday March 21\, 2027\n\nGet your tickets\n\nThis Event is in
+ cluded with museum admission.\nMuseum Members are Free. Just show your mem
+ bership at the door.\n\nAges: All ages\nSource: https://www.hiller.org/eve
+ nt/straw-rocket-workshop-2/2027-01-24/\nLast synced: 2026-12-02 03:35 PST
+LOCATION:Hiller Aviation Museum\, 601 Skyway Rd.\, San Carlos
+URL:https://www.hiller.org/event/straw-rocket-workshop-2/2027-01-24/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[SC] Starlab
+DTSTART;TZID=America/Los_Angeles:20270130T110000
+DTEND;TZID=America/Los_Angeles:20270130T113000
+DTSTAMP:20261202T113542Z
+UID:hiller-10017599@local-events
+DESCRIPTION:Starlab Planetarium\nSpecial 30-Minute Star Shows\n\nFor Adult
+ s and Children Ages 5 and Up\nUpcoming Dates\nShows at 11 AM and 1 PM.\nSu
+ nday\, January 10\, 2027\nSaturday\, January 30\, 2027\nSaturday February 
+ 27\, 2027\nSaturday March 20\, 2027\nEnter the amazing dome of a Starlab p
+ lanetarium and see the glittering stars of the night sky projected overhea
+ d. Discover the brightest constellations visible each night and the stars 
+ used by pilots\, sailors and others to navigate across vast and featureles
+ s oceans.Children ages 5 and up are welcome with an accompanying adult at 
+ any presentation time. Children ages 3-5 may attend with one accompanying 
+ adult required for each child. Children age 2 and under are not recommende
+ d. Participants must be able to crawl through a short tunnel with reduced 
+ lighting to…\n\nAges: Family / kids\nSource: https://www.hiller.org/even
+ t/starlab/2027-01-30/\nLast synced: 2026-12-02 03:35 PST
+LOCATION:Hiller Aviation Museum\, 601 Skyway Rd.\, San Carlos
+URL:https://www.hiller.org/event/starlab/2027-01-30/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[SC] Virtual Reality
+DTSTART;TZID=America/Los_Angeles:20270131T110000
+DTEND;TZID=America/Los_Angeles:20270131T120000
+DTSTAMP:20261202T113542Z
+UID:hiller-291271@local-events
+DESCRIPTION:Virtual Reality Experience\n\nUpcoming Dates\nSunday January 3
+ 1\, 2027\n\nExperience immersive virtual reality adventures!\n From stepp
+ ing inside a rainforest to walking among dinosaurs\, flying in a hot air b
+ alloon or exploring the solar system\, immerse yourself in a 360 experienc
+ e using ClassVR headset.\n\nSaba Approach\nAttempt a landing on one of the
+  world’s shortest runways to see commercial service on Saba in the Dutch
+  East Indies!\n\nLas Vegas Night Flight\nPilot a small aircraft in a low-s
+ peed night approach to Harry Reid International Airport in Las Vegas\, soa
+ ring over the brilliantly illuminated hotels and casinos of the Las Vegas 
+ Strip.\n\nShuttle Landing\nPilot the historic US space shuttle to an unpow
+ ered landing at the Kennedy Space Center in Florida!\n\nAerobatic Flight\n
+ Master the controls of…\n\nAges: All ages\nSource: https://www.hiller.or
+ g/event/virtual-reality/\nLast synced: 2026-12-02 03:35 PST
+LOCATION:Hiller Aviation Museum\, 601 Skyway Rd.\, San Carlos
+URL:https://www.hiller.org/event/virtual-reality/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[SC] Aero Design Challenge (ADC)
+DTSTART;TZID=America/Los_Angeles:20270207T133000
+DTEND;TZID=America/Los_Angeles:20270207T160000
+DTSTAMP:20261202T113542Z
+UID:hiller-289528@local-events
+DESCRIPTION:Aero Design Challenge\nGrades 4-8\n\nAero Design Challenge is 
+ an exploration into design and engineering. Each 2.5-hour program explores
+  concepts in aeronautics that challenges participants to construct a worki
+ ng prototype.\n\nPlease note schools must be onsite for at least 2 hours a
+ nd 30 minutes to complete program. Times may vary for larger groups. The p
+ rogram time includes a 10-minute break. We recommend staying at least 30-6
+ 0 minutes after the program end time to enjoy your lunch onsite and to exp
+ lore the museum.\n\nSchool Group Registration\nReserve a ADC program date 
+ between\nNovember 2026 – April 2027\nTuesday through Friday only\n*Minim
+ um School Group Size of 30 Students Required\n\nFULLY BOOKED FOR 2024-2025
+ .\nCheck back in September for the 2025-2026 school year theme and…\n\nA
+ ges: All ages\nSource: https://www.hiller.org/event/adc/\nLast synced: 202
+ 6-12-02 03:35 PST
+LOCATION:Hiller Aviation Museum\, 601 Skyway Rd.\, San Carlos
+URL:https://www.hiller.org/event/adc/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[SC] Starlight Nights
+DTSTART;TZID=America/Los_Angeles:20270212T170000
+DTEND;TZID=America/Los_Angeles:20270212T190000
+DTSTAMP:20261202T113542Z
+UID:hiller-10017587@local-events
+DESCRIPTION:Starlight Nights\n\nFall and winter evenings come alive at the
+  Hiller Aviation Museum’s Starlight Nights!  The museum and gift shop r
+ emain open until 7 PM\, with Starlab sky shows available inside and\, weat
+ her permitting\, telescopic observations of the Moon and planets of our so
+ lar system available outside.  Experience San Carlos Airport at night and
+  explore the heavens above with these special evening adventures.\n\nRegul
+ ar admission policies in effect for Starlight Nights events – no admissi
+ on charge for Members.\n\nUpcoming Dates\nEach Event 5 PM – 7 PM\n\nThur
+ sday\, January 14\, 2027\nFriday\, February 12\, 2027\n\nGet your tickets
+ \n\nThis Event is included with museum admission.\nMuseum Members are Fre
+ e. Just show your membership at the door.\n\nAges: All ages\nSource: https
+ ://www.hiller.org/event/starlight-nights/2027-02-12/\nLast synced: 2026-12
+ -02 03:35 PST
+LOCATION:Hiller Aviation Museum\, 601 Skyway Rd.\, San Carlos
+URL:https://www.hiller.org/event/starlight-nights/2027-02-12/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[SC] Helicopter Adventure
+DTSTART;TZID=America/Los_Angeles:20270221T110000
+DTEND;TZID=America/Los_Angeles:20270221T120000
+DTSTAMP:20261202T113542Z
+UID:hiller-10017597@local-events
+DESCRIPTION:Helicopter Adventure\n\nDiscover the world of vertical flight!
+ \n\nEach Helicopter Adventure starts with an introduction to the developme
+ nt of rotary-wing aircraft and explanation of the parts of the helicopter 
+ using a real Scorpion aircraft.  Then\, participants build and fly their 
+ own paper helicopters and climb aboard the cockpit of the Scorpion for the
+ mselves!\n\nEvent is included with Museum admission.\n\n \n\nUpcoming Dat
+ es\nSunday December 13\, 2026\nSunday February 21\, 2027\n\nGet your ticke
+ ts\n\nThis Event is included with museum admission.\nMuseum Members are F
+ ree. Just show your membership at the door.\n\nAges: All ages\nSource: htt
+ ps://www.hiller.org/event/helicopter-adventure/2027-02-21/\nLast synced: 2
+ 026-12-02 03:35 PST
+LOCATION:Hiller Aviation Museum\, 601 Skyway Rd.\, San Carlos
+URL:https://www.hiller.org/event/helicopter-adventure/2027-02-21/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[SC] Starlab
+DTSTART;TZID=America/Los_Angeles:20270227T110000
+DTEND;TZID=America/Los_Angeles:20270227T113000
+DTSTAMP:20261202T113542Z
+UID:hiller-10017600@local-events
+DESCRIPTION:Starlab Planetarium\nSpecial 30-Minute Star Shows\n\nFor Adult
+ s and Children Ages 5 and Up\nUpcoming Dates\nShows at 11 AM and 1 PM.\nSu
+ nday\, January 10\, 2027\nSaturday\, January 30\, 2027\nSaturday February 
+ 27\, 2027\nSaturday March 20\, 2027\nEnter the amazing dome of a Starlab p
+ lanetarium and see the glittering stars of the night sky projected overhea
+ d. Discover the brightest constellations visible each night and the stars 
+ used by pilots\, sailors and others to navigate across vast and featureles
+ s oceans.Children ages 5 and up are welcome with an accompanying adult at 
+ any presentation time. Children ages 3-5 may attend with one accompanying 
+ adult required for each child. Children age 2 and under are not recommende
+ d. Participants must be able to crawl through a short tunnel with reduced 
+ lighting to…\n\nAges: Family / kids\nSource: https://www.hiller.org/even
+ t/starlab/2027-02-27/\nLast synced: 2026-12-02 03:35 PST
+LOCATION:Hiller Aviation Museum\, 601 Skyway Rd.\, San Carlos
+URL:https://www.hiller.org/event/starlab/2027-02-27/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[SC] Wind Racers
+DTSTART;TZID=America/Los_Angeles:20270228T110000
+DTEND;TZID=America/Los_Angeles:20270228T120000
+DTSTAMP:20261202T113542Z
+UID:hiller-10017606@local-events
+DESCRIPTION:Wind Racers\n\nHarness the power of the wind as you design\, b
+ uild\, and race your own Wind Racer sail!\n\nExperiment with sails and cre
+ ative designs to discover how wind can propel a vehicle across the ground.
+  Then put your creation to the test and see how fast and far it can go!\n
+ \nEvent is included with Museum admission.\n\n \n\nUpcoming Dates\nSunday
+  January 17\, 2027\nSunday February 28\, 2027\nSunday April 25\, 2027\n\nG
+ et your tickets\n\nThis Event is included with museum admission.\nMuseum 
+ Members are Free. Just show your membership at the door.\n\nAges: All ages
+ \nSource: https://www.hiller.org/event/wind-racers/2027-02-28/\nLast synce
+ d: 2026-12-02 03:35 PST
+LOCATION:Hiller Aviation Museum\, 601 Skyway Rd.\, San Carlos
+URL:https://www.hiller.org/event/wind-racers/2027-02-28/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[SC] Glider Discovery
+DTSTART;TZID=America/Los_Angeles:20270307T110000
+DTEND;TZID=America/Los_Angeles:20270307T120000
+DTSTAMP:20261202T113542Z
+UID:hiller-10017596@local-events
+DESCRIPTION:Glider Discovery\n\nDiscover the world of flight in a special 
+ outdoor family event!\n\nLearn the names of the different parts of the air
+ plane\, then join in the fun to help build a full-size Penguin airplane! 
+  Then\, assemble a balsa wood glider and join a fun festival of flight out
+ doors in the museum’s Courtyard.  Each child receives a glider to take 
+ home!\n\nEvent is included with Museum admission.\n\n \n\nUpcoming Dates
+ \nSunday December 20\, 2026\nSunday January 3\, 2027\nSunday March 7\, 202
+ 7\n\nGet your tickets\n\nThis Event is included with museum admission.\nM
+ useum Members are Free. Just show your membership at the door.\n\nAges: Fa
+ mily / kids\nSource: https://www.hiller.org/event/glider-discovery/2027-03
+ -07/\nLast synced: 2026-12-02 03:35 PST
+LOCATION:Hiller Aviation Museum\, 601 Skyway Rd.\, San Carlos
+URL:https://www.hiller.org/event/glider-discovery/2027-03-07/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[SC] Paint-A-Plane
+DTSTART;TZID=America/Los_Angeles:20270314T100000
+DTEND;TZID=America/Los_Angeles:20270314T120000
+DTSTAMP:20261202T113542Z
+UID:hiller-292903@local-events
+DESCRIPTION:Paint-A-Plane\n\nJoin the excitement with special activities j
+ ust for kids!  Paint-A-Plane\, Aircraft checkouts\, cockpit exploration\,
+  glider and helicopter construction and more are just some of the activiti
+ es available.\n\nPaint-A-Plane Activities\n\nIndoor Kids’ Carnival\nDece
+ mber through February\nSunday December 29\, 2024\nSunday January 26\, 2025
+ \nSunday February 23\, 2025\n\nVertical Wind Tunnels\nPaper Helicopters\nS
+ corpion Helicopter Checkout\nGlider Construction\nPenguin Airplane Assembl
+ y\nRig-a-ma-Jig Construction\n\nPaint-A-Plane\nMarch Through September\nSu
+ nday March 14\, 2027\n\nPaint-a-Plane Cessna Cardinal**\nJump House**\nOpe
+ n Cockpit Aircraft\n\n**Weather Dependent\n\nHalloween Paint-A-Plane\nOcto
+ ber\nSaturday October 23\, 2027\nSunday October 24\, 2027\n\nVertical Wind
+  Tunnels & Ghosticopters\nSpecial Spooky…\n\nAges: Family / kids\nSource
+ : https://www.hiller.org/event/paint-a-plane/\nLast synced: 2026-12-02 03:
+ 35 PST
+LOCATION:Hiller Aviation Museum\, 601 Skyway Rd.\, San Carlos
+URL:https://www.hiller.org/event/paint-a-plane/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[SC] The Great Leprechaun Landing
+DTSTART;TZID=America/Los_Angeles:20270315T100000
+DTEND;TZID=America/Los_Angeles:20270315T120000
+DTSTAMP:20261202T113542Z
+UID:hiller-282297@local-events
+DESCRIPTION:St. Patrick’s Celebration! \n\nSomething GREEN is coming in 
+ for a landing at the Hiller Aviation Museum!\n\nCelebrate St. Patrick’s 
+ Day with a morning of aviation-themed family fun\, including free face pai
+ nting\, Paint-a-Plane GREEN\, and a Museum-wide search for hidden leprecha
+ uns. Young explorers who complete the hunt can claim a treat from the lepr
+ echaun’s pot o’ gold.\n\nAnd be sure to watch the skies. Our mischievo
+ us leprechaun may even make his grand entrance by airplane!\n\nChildren we
+ aring green will receive a special commemorative toy.\n\nJoin us for The G
+ reat Leprechaun Landing\, a uniquely Hiller St. Patrick’s Day celebratio
+ n for the entire family.\n\nEvent included with Museum admission.\n\nChild
+ ren wearing green receive a special toy to commemorate the occasion!\n\nMa
+ ke your plans to join us…\n\nAges: Family / kids\nSource: https://www.hi
+ ller.org/event/leprechaun/\nLast synced: 2026-12-02 03:35 PST
+LOCATION:Hiller Aviation Museum\, 601 Skyway Rd.\, San Carlos
+URL:https://www.hiller.org/event/leprechaun/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[SC] Starlab
+DTSTART;TZID=America/Los_Angeles:20270320T110000
+DTEND;TZID=America/Los_Angeles:20270320T113000
+DTSTAMP:20261202T113542Z
+UID:hiller-10017601@local-events
+DESCRIPTION:Starlab Planetarium\nSpecial 30-Minute Star Shows\n\nFor Adult
+ s and Children Ages 5 and Up\nUpcoming Dates\nShows at 11 AM and 1 PM.\nSu
+ nday\, January 10\, 2027\nSaturday\, January 30\, 2027\nSaturday February 
+ 27\, 2027\nSaturday March 20\, 2027\nEnter the amazing dome of a Starlab p
+ lanetarium and see the glittering stars of the night sky projected overhea
+ d. Discover the brightest constellations visible each night and the stars 
+ used by pilots\, sailors and others to navigate across vast and featureles
+ s oceans.Children ages 5 and up are welcome with an accompanying adult at 
+ any presentation time. Children ages 3-5 may attend with one accompanying 
+ adult required for each child. Children age 2 and under are not recommende
+ d. Participants must be able to crawl through a short tunnel with reduced 
+ lighting to…\n\nAges: Family / kids\nSource: https://www.hiller.org/even
+ t/starlab/2027-03-20/\nLast synced: 2026-12-02 03:35 PST
+LOCATION:Hiller Aviation Museum\, 601 Skyway Rd.\, San Carlos
+URL:https://www.hiller.org/event/starlab/2027-03-20/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[SC] Straw Rocket Workshop
+DTSTART;TZID=America/Los_Angeles:20270321T110000
+DTEND;TZID=America/Los_Angeles:20270321T120000
+DTSTAMP:20261202T113542Z
+UID:hiller-10017603@local-events
+DESCRIPTION:Straw Rocket Workshop\n\nExplore the world of rocketry!\nEach 
+ Air Rocket Blastoff features an introduction to rocketry and Newton’s Th
+ ird Law of Motion\, including an exploration of a real JPL rocket on displ
+ ay at the Hiller Aviation Museum. \n\nFollowing a demonstration\, partici
+ pants construct a high-performance straw rocket then launch it across the 
+ museum with a calibrated burst of air.\n\nThis event is included with Muse
+ um admission.\n\nUpcoming Dates\nSunday December 6\, 2026\nSunday January 
+ 24\, 2027\nSunday March 21\, 2027\n\nGet your tickets\n\nThis Event is in
+ cluded with museum admission.\nMuseum Members are Free. Just show your mem
+ bership at the door.\n\nAges: All ages\nSource: https://www.hiller.org/eve
+ nt/straw-rocket-workshop-2/2027-03-21/\nLast synced: 2026-12-02 03:35 PST
+LOCATION:Hiller Aviation Museum\, 601 Skyway Rd.\, San Carlos
+URL:https://www.hiller.org/event/straw-rocket-workshop-2/2027-03-21/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[SC] Wind Racers
+DTSTART;TZID=America/Los_Angeles:20270425T110000
+DTEND;TZID=America/Los_Angeles:20270425T120000
+DTSTAMP:20261202T113542Z
+UID:hiller-10017607@local-events
+DESCRIPTION:Wind Racers\n\nHarness the power of the wind as you design\, b
+ uild\, and race your own Wind Racer sail!\n\nExperiment with sails and cre
+ ative designs to discover how wind can propel a vehicle across the ground.
+  Then put your creation to the test and see how fast and far it can go!\n
+ \nEvent is included with Museum admission.\n\n \n\nUpcoming Dates\nSunday
+  January 17\, 2027\nSunday February 28\, 2027\nSunday April 25\, 2027\n\nG
+ et your tickets\n\nThis Event is included with museum admission.\nMuseum 
+ Members are Free. Just show your membership at the door.\n\nAges: All ages
+ \nSource: https://www.hiller.org/event/wind-racers/2027-04-25/\nLast synce
+ d: 2026-12-02 03:35 PST
+LOCATION:Hiller Aviation Museum\, 601 Skyway Rd.\, San Carlos
+URL:https://www.hiller.org/event/wind-racers/2027-04-25/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[SC] Scout Day
+DTSTART;TZID=America/Los_Angeles:20270502T100000
+DTEND;TZID=America/Los_Angeles:20270502T170000
+DTSTAMP:20261202T113542Z
+UID:hiller-10017550@local-events
+DESCRIPTION:Scout Day\n\nThe Hiller Aviation Museum provides complimentary
+  admission to all BSA Scouts and Girl Scouts in uniform on Scout Days!  V
+ isit the Museum’s collection of over 50 historic aircraft\, discover fli
+ ght with various interactive exhibits\, and join the fun with hands-on exp
+ lorations in the Invention Lab\, Drone Plex\, and Flight Sim Zone (additio
+ nal fee applies for flight simulation).  Explore historic airplanes and h
+ elicopters and learn more about the special programs offered at the Hiller
+  Aviation Museum for BSA Scouts and Girl Scouts throughout the year.\n
+ \nNo reservations are necessary\, arrive in uniform for an exciting day of
+  aviation discovery.  Adult leaders in uniform or with Scout ID are also 
+ admitted at no charge.  Standard admission fees apply for parents and sib
+ lings (no charge…\n\nAges: All ages\nSource: https://www.hiller.org/even
+ t/scout-day/2027-05-02/\nLast synced: 2026-12-02 03:35 PST
+LOCATION:Hiller Aviation Museum\, 601 Skyway Rd.\, San Carlos
+URL:https://www.hiller.org/event/scout-day/2027-05-02/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[LAH] Wreath Making Workshop
 DTSTART;TZID=America/Los_Angeles:20261205T100000
 DTEND;TZID=America/Los_Angeles:20261205T113000
-DTSTAMP:20261201T033509Z
+DTSTAMP:20261202T113542Z
 UID:hiddenvilla-533-202612051000@local-events
 DESCRIPTION:Hidden Villa program.\n\nSource: https://www.hiddenvilla.org/p
  rograms/catalog/533-wreath-making-workshop/region-HV/\n\nAges: Family / al
  l ages\nRegistration: required\nSource: https://www.hiddenvilla.org/progra
- ms/catalog/533-wreath-making-workshop/region-HV/\nLast synced: 2026-11-30 
- 19:35 PST
+ ms/catalog/533-wreath-making-workshop/region-HV/\nLast synced: 2026-12-02 
+ 03:35 PST
 LOCATION:Hidden Villa\, 26870 Moody Road\, Los Altos Hills\, CA 94022
 URL:https://www.hiddenvilla.org/programs/catalog/533-wreath-making-worksho
  p/region-HV/
@@ -918,13 +1534,13 @@ BEGIN:VEVENT
 SUMMARY:[LAH] Watercolor Holiday Cards
 DTSTART;TZID=America/Los_Angeles:20261205T100000
 DTEND;TZID=America/Los_Angeles:20261205T123000
-DTSTAMP:20261201T033509Z
+DTSTAMP:20261202T113542Z
 UID:hiddenvilla-567-202612051000@local-events
 DESCRIPTION:Hidden Villa program.\n\nSource: https://www.hiddenvilla.org/p
  rograms/catalog/567-watercolor-holiday-cards/region-HV/\n\nAges: Family / 
  all ages\nRegistration: required\nSource: https://www.hiddenvilla.org/prog
- rams/catalog/567-watercolor-holiday-cards/region-HV/\nLast synced: 2026-11
- -30 19:35 PST
+ rams/catalog/567-watercolor-holiday-cards/region-HV/\nLast synced: 2026-12
+ -02 03:35 PST
 LOCATION:Hidden Villa\, 26870 Moody Road\, Los Altos Hills\, CA 94022
 URL:https://www.hiddenvilla.org/programs/catalog/567-watercolor-holiday-ca
  rds/region-HV/
@@ -933,13 +1549,13 @@ BEGIN:VEVENT
 SUMMARY:[LAH] Winter Drop In Programs
 DTSTART;TZID=America/Los_Angeles:20261205T100000
 DTEND;TZID=America/Los_Angeles:20261205T120000
-DTSTAMP:20261201T033509Z
+DTSTAMP:20261202T113542Z
 UID:hiddenvilla-572-202612051000@local-events
 DESCRIPTION:Hidden Villa program.\n\nSource: https://www.hiddenvilla.org/p
  rograms/catalog/572-winter-drop-in-programs/region-HV/\n\nAges: Family / a
  ll ages\nRegistration: required\nSource: https://www.hiddenvilla.org/progr
- ams/catalog/572-winter-drop-in-programs/region-HV/\nLast synced: 2026-11-3
- 0 19:35 PST
+ ams/catalog/572-winter-drop-in-programs/region-HV/\nLast synced: 2026-12-0
+ 2 03:35 PST
 LOCATION:Hidden Villa\, 26870 Moody Road\, Los Altos Hills\, CA 94022
 URL:https://www.hiddenvilla.org/programs/catalog/572-winter-drop-in-progra
  ms/region-HV/
@@ -948,13 +1564,13 @@ BEGIN:VEVENT
 SUMMARY:[LAH] Winter Drop In Programs
 DTSTART;TZID=America/Los_Angeles:20261212T130000
 DTEND;TZID=America/Los_Angeles:20261212T150000
-DTSTAMP:20261201T033509Z
+DTSTAMP:20261202T113542Z
 UID:hiddenvilla-572-202612121300@local-events
 DESCRIPTION:Hidden Villa program.\n\nSource: https://www.hiddenvilla.org/p
  rograms/catalog/572-winter-drop-in-programs/region-HV/\n\nAges: Family / a
  ll ages\nRegistration: required\nSource: https://www.hiddenvilla.org/progr
- ams/catalog/572-winter-drop-in-programs/region-HV/\nLast synced: 2026-11-3
- 0 19:35 PST
+ ams/catalog/572-winter-drop-in-programs/region-HV/\nLast synced: 2026-12-0
+ 2 03:35 PST
 LOCATION:Hidden Villa\, 26870 Moody Road\, Los Altos Hills\, CA 94022
 URL:https://www.hiddenvilla.org/programs/catalog/572-winter-drop-in-progra
  ms/region-HV/
@@ -963,12 +1579,12 @@ BEGIN:VEVENT
 SUMMARY:[LAH] Archery
 DTSTART;TZID=America/Los_Angeles:20261205T110000
 DTEND;TZID=America/Los_Angeles:20261205T120000
-DTSTAMP:20261201T033509Z
+DTSTAMP:20261202T113542Z
 UID:hiddenvilla-460-202612051100@local-events
 DESCRIPTION:Hidden Villa program.\n\nSource: https://www.hiddenvilla.org/p
  rograms/catalog/460-archery/region-HV/\n\nAges: Family / all ages\nRegistr
  ation: required\nSource: https://www.hiddenvilla.org/programs/catalog/460-
- archery/region-HV/\nLast synced: 2026-11-30 19:35 PST
+ archery/region-HV/\nLast synced: 2026-12-02 03:35 PST
 LOCATION:Hidden Villa\, 26870 Moody Road\, Los Altos Hills\, CA 94022
 URL:https://www.hiddenvilla.org/programs/catalog/460-archery/region-HV/
 END:VEVENT
@@ -976,12 +1592,12 @@ BEGIN:VEVENT
 SUMMARY:[LAH] Archery
 DTSTART;TZID=America/Los_Angeles:20261205T130000
 DTEND;TZID=America/Los_Angeles:20261205T140000
-DTSTAMP:20261201T033509Z
+DTSTAMP:20261202T113542Z
 UID:hiddenvilla-460-202612051300@local-events
 DESCRIPTION:Hidden Villa program.\n\nSource: https://www.hiddenvilla.org/p
  rograms/catalog/460-archery/region-HV/\n\nAges: Family / all ages\nRegistr
  ation: required\nSource: https://www.hiddenvilla.org/programs/catalog/460-
- archery/region-HV/\nLast synced: 2026-11-30 19:35 PST
+ archery/region-HV/\nLast synced: 2026-12-02 03:35 PST
 LOCATION:Hidden Villa\, 26870 Moody Road\, Los Altos Hills\, CA 94022
 URL:https://www.hiddenvilla.org/programs/catalog/460-archery/region-HV/
 END:VEVENT
@@ -989,12 +1605,12 @@ BEGIN:VEVENT
 SUMMARY:[LAH] Archery
 DTSTART;TZID=America/Los_Angeles:20261219T110000
 DTEND;TZID=America/Los_Angeles:20261219T120000
-DTSTAMP:20261201T033509Z
+DTSTAMP:20261202T113542Z
 UID:hiddenvilla-460-202612191100@local-events
 DESCRIPTION:Hidden Villa program.\n\nSource: https://www.hiddenvilla.org/p
  rograms/catalog/460-archery/region-HV/\n\nAges: Family / all ages\nRegistr
  ation: required\nSource: https://www.hiddenvilla.org/programs/catalog/460-
- archery/region-HV/\nLast synced: 2026-11-30 19:35 PST
+ archery/region-HV/\nLast synced: 2026-12-02 03:35 PST
 LOCATION:Hidden Villa\, 26870 Moody Road\, Los Altos Hills\, CA 94022
 URL:https://www.hiddenvilla.org/programs/catalog/460-archery/region-HV/
 END:VEVENT
@@ -1002,12 +1618,12 @@ BEGIN:VEVENT
 SUMMARY:[LAH] Archery
 DTSTART;TZID=America/Los_Angeles:20261219T130000
 DTEND;TZID=America/Los_Angeles:20261219T140000
-DTSTAMP:20261201T033509Z
+DTSTAMP:20261202T113542Z
 UID:hiddenvilla-460-202612191300@local-events
 DESCRIPTION:Hidden Villa program.\n\nSource: https://www.hiddenvilla.org/p
  rograms/catalog/460-archery/region-HV/\n\nAges: Family / all ages\nRegistr
  ation: required\nSource: https://www.hiddenvilla.org/programs/catalog/460-
- archery/region-HV/\nLast synced: 2026-11-30 19:35 PST
+ archery/region-HV/\nLast synced: 2026-12-02 03:35 PST
 LOCATION:Hidden Villa\, 26870 Moody Road\, Los Altos Hills\, CA 94022
 URL:https://www.hiddenvilla.org/programs/catalog/460-archery/region-HV/
 END:VEVENT
@@ -1015,12 +1631,12 @@ BEGIN:VEVENT
 SUMMARY:[LAH] Weekend Farm Tour
 DTSTART;TZID=America/Los_Angeles:20261205T130000
 DTEND;TZID=America/Los_Angeles:20261205T143000
-DTSTAMP:20261201T033509Z
+DTSTAMP:20261202T113542Z
 UID:hiddenvilla-372-202612051300@local-events
 DESCRIPTION:Hidden Villa program.\n\nSource: https://www.hiddenvilla.org/p
  rograms/catalog/372-weekend-farm-tour/region-HV/\n\nAges: Family / all age
  s\nRegistration: required\nSource: https://www.hiddenvilla.org/programs/ca
- talog/372-weekend-farm-tour/region-HV/\nLast synced: 2026-11-30 19:35 PST
+ talog/372-weekend-farm-tour/region-HV/\nLast synced: 2026-12-02 03:35 PST
 LOCATION:Hidden Villa\, 26870 Moody Road\, Los Altos Hills\, CA 94022
 URL:https://www.hiddenvilla.org/programs/catalog/372-weekend-farm-tour/reg
  ion-HV/
@@ -1029,12 +1645,12 @@ BEGIN:VEVENT
 SUMMARY:[LAH] Weekend Farm Tour
 DTSTART;TZID=America/Los_Angeles:20261212T100000
 DTEND;TZID=America/Los_Angeles:20261212T113000
-DTSTAMP:20261201T033509Z
+DTSTAMP:20261202T113542Z
 UID:hiddenvilla-372-202612121000@local-events
 DESCRIPTION:Hidden Villa program.\n\nSource: https://www.hiddenvilla.org/p
  rograms/catalog/372-weekend-farm-tour/region-HV/\n\nAges: Family / all age
  s\nRegistration: required\nSource: https://www.hiddenvilla.org/programs/ca
- talog/372-weekend-farm-tour/region-HV/\nLast synced: 2026-11-30 19:35 PST
+ talog/372-weekend-farm-tour/region-HV/\nLast synced: 2026-12-02 03:35 PST
 LOCATION:Hidden Villa\, 26870 Moody Road\, Los Altos Hills\, CA 94022
 URL:https://www.hiddenvilla.org/programs/catalog/372-weekend-farm-tour/reg
  ion-HV/
@@ -1043,12 +1659,12 @@ BEGIN:VEVENT
 SUMMARY:[LAH] Weekend Farm Tour
 DTSTART;TZID=America/Los_Angeles:20261212T130000
 DTEND;TZID=America/Los_Angeles:20261212T143000
-DTSTAMP:20261201T033509Z
+DTSTAMP:20261202T113542Z
 UID:hiddenvilla-372-202612121300@local-events
 DESCRIPTION:Hidden Villa program.\n\nSource: https://www.hiddenvilla.org/p
  rograms/catalog/372-weekend-farm-tour/region-HV/\n\nAges: Family / all age
  s\nRegistration: required\nSource: https://www.hiddenvilla.org/programs/ca
- talog/372-weekend-farm-tour/region-HV/\nLast synced: 2026-11-30 19:35 PST
+ talog/372-weekend-farm-tour/region-HV/\nLast synced: 2026-12-02 03:35 PST
 LOCATION:Hidden Villa\, 26870 Moody Road\, Los Altos Hills\, CA 94022
 URL:https://www.hiddenvilla.org/programs/catalog/372-weekend-farm-tour/reg
  ion-HV/
@@ -1057,12 +1673,12 @@ BEGIN:VEVENT
 SUMMARY:[LAH] Weekend Farm Tour
 DTSTART;TZID=America/Los_Angeles:20261219T100000
 DTEND;TZID=America/Los_Angeles:20261219T113000
-DTSTAMP:20261201T033509Z
+DTSTAMP:20261202T113542Z
 UID:hiddenvilla-372-202612191000@local-events
 DESCRIPTION:Hidden Villa program.\n\nSource: https://www.hiddenvilla.org/p
  rograms/catalog/372-weekend-farm-tour/region-HV/\n\nAges: Family / all age
  s\nRegistration: required\nSource: https://www.hiddenvilla.org/programs/ca
- talog/372-weekend-farm-tour/region-HV/\nLast synced: 2026-11-30 19:35 PST
+ talog/372-weekend-farm-tour/region-HV/\nLast synced: 2026-12-02 03:35 PST
 LOCATION:Hidden Villa\, 26870 Moody Road\, Los Altos Hills\, CA 94022
 URL:https://www.hiddenvilla.org/programs/catalog/372-weekend-farm-tour/reg
  ion-HV/
@@ -1071,12 +1687,12 @@ BEGIN:VEVENT
 SUMMARY:[LAH] Weekend Farm Tour
 DTSTART;TZID=America/Los_Angeles:20261220T100000
 DTEND;TZID=America/Los_Angeles:20261220T113000
-DTSTAMP:20261201T033509Z
+DTSTAMP:20261202T113542Z
 UID:hiddenvilla-372-202612201000@local-events
 DESCRIPTION:Hidden Villa program.\n\nSource: https://www.hiddenvilla.org/p
  rograms/catalog/372-weekend-farm-tour/region-HV/\n\nAges: Family / all age
  s\nRegistration: required\nSource: https://www.hiddenvilla.org/programs/ca
- talog/372-weekend-farm-tour/region-HV/\nLast synced: 2026-11-30 19:35 PST
+ talog/372-weekend-farm-tour/region-HV/\nLast synced: 2026-12-02 03:35 PST
 LOCATION:Hidden Villa\, 26870 Moody Road\, Los Altos Hills\, CA 94022
 URL:https://www.hiddenvilla.org/programs/catalog/372-weekend-farm-tour/reg
  ion-HV/
@@ -1085,12 +1701,12 @@ BEGIN:VEVENT
 SUMMARY:[LAH] Weekend Farm Tour
 DTSTART;TZID=America/Los_Angeles:20270116T100000
 DTEND;TZID=America/Los_Angeles:20270116T113000
-DTSTAMP:20261201T033509Z
+DTSTAMP:20261202T113542Z
 UID:hiddenvilla-372-202701161000@local-events
 DESCRIPTION:Hidden Villa program.\n\nSource: https://www.hiddenvilla.org/p
  rograms/catalog/372-weekend-farm-tour/region-HV/\n\nAges: Family / all age
  s\nRegistration: required\nSource: https://www.hiddenvilla.org/programs/ca
- talog/372-weekend-farm-tour/region-HV/\nLast synced: 2026-11-30 19:35 PST
+ talog/372-weekend-farm-tour/region-HV/\nLast synced: 2026-12-02 03:35 PST
 LOCATION:Hidden Villa\, 26870 Moody Road\, Los Altos Hills\, CA 94022
 URL:https://www.hiddenvilla.org/programs/catalog/372-weekend-farm-tour/reg
  ion-HV/
@@ -1099,12 +1715,12 @@ BEGIN:VEVENT
 SUMMARY:[LAH] Weekend Farm Tour
 DTSTART;TZID=America/Los_Angeles:20270124T100000
 DTEND;TZID=America/Los_Angeles:20270124T113000
-DTSTAMP:20261201T033509Z
+DTSTAMP:20261202T113542Z
 UID:hiddenvilla-372-202701241000@local-events
 DESCRIPTION:Hidden Villa program.\n\nSource: https://www.hiddenvilla.org/p
  rograms/catalog/372-weekend-farm-tour/region-HV/\n\nAges: Family / all age
  s\nRegistration: required\nSource: https://www.hiddenvilla.org/programs/ca
- talog/372-weekend-farm-tour/region-HV/\nLast synced: 2026-11-30 19:35 PST
+ talog/372-weekend-farm-tour/region-HV/\nLast synced: 2026-12-02 03:35 PST
 LOCATION:Hidden Villa\, 26870 Moody Road\, Los Altos Hills\, CA 94022
 URL:https://www.hiddenvilla.org/programs/catalog/372-weekend-farm-tour/reg
  ion-HV/
@@ -1113,12 +1729,12 @@ BEGIN:VEVENT
 SUMMARY:[LAH] Weekend Farm Tour
 DTSTART;TZID=America/Los_Angeles:20270124T130000
 DTEND;TZID=America/Los_Angeles:20270124T143000
-DTSTAMP:20261201T033509Z
+DTSTAMP:20261202T113542Z
 UID:hiddenvilla-372-202701241300@local-events
 DESCRIPTION:Hidden Villa program.\n\nSource: https://www.hiddenvilla.org/p
  rograms/catalog/372-weekend-farm-tour/region-HV/\n\nAges: Family / all age
  s\nRegistration: required\nSource: https://www.hiddenvilla.org/programs/ca
- talog/372-weekend-farm-tour/region-HV/\nLast synced: 2026-11-30 19:35 PST
+ talog/372-weekend-farm-tour/region-HV/\nLast synced: 2026-12-02 03:35 PST
 LOCATION:Hidden Villa\, 26870 Moody Road\, Los Altos Hills\, CA 94022
 URL:https://www.hiddenvilla.org/programs/catalog/372-weekend-farm-tour/reg
  ion-HV/
@@ -1127,13 +1743,13 @@ BEGIN:VEVENT
 SUMMARY:[LAH] Behind-the-Scenes with the Farmer
 DTSTART;TZID=America/Los_Angeles:20261206T150000
 DTEND;TZID=America/Los_Angeles:20261206T163000
-DTSTAMP:20261201T033509Z
+DTSTAMP:20261202T113542Z
 UID:hiddenvilla-565-202612061500@local-events
 DESCRIPTION:Hidden Villa program.\n\nSource: https://www.hiddenvilla.org/p
  rograms/catalog/565-behind-the-scenes-with-the-farmer/region-HV/\n\nAges: 
  Family / all ages\nRegistration: required\nSource: https://www.hiddenvilla
  .org/programs/catalog/565-behind-the-scenes-with-the-farmer/region-HV/\nLa
- st synced: 2026-11-30 19:35 PST
+ st synced: 2026-12-02 03:35 PST
 LOCATION:Hidden Villa\, 26870 Moody Road\, Los Altos Hills\, CA 94022
 URL:https://www.hiddenvilla.org/programs/catalog/565-behind-the-scenes-wit
  h-the-farmer/region-HV/
@@ -1142,13 +1758,13 @@ BEGIN:VEVENT
 SUMMARY:[LAH] Behind-the-Scenes with the Farmer
 DTSTART;TZID=America/Los_Angeles:20270117T150000
 DTEND;TZID=America/Los_Angeles:20270117T163000
-DTSTAMP:20261201T033509Z
+DTSTAMP:20261202T113542Z
 UID:hiddenvilla-565-202701171500@local-events
 DESCRIPTION:Hidden Villa program.\n\nSource: https://www.hiddenvilla.org/p
  rograms/catalog/565-behind-the-scenes-with-the-farmer/region-HV/\n\nAges: 
  Family / all ages\nRegistration: required\nSource: https://www.hiddenvilla
  .org/programs/catalog/565-behind-the-scenes-with-the-farmer/region-HV/\nLa
- st synced: 2026-11-30 19:35 PST
+ st synced: 2026-12-02 03:35 PST
 LOCATION:Hidden Villa\, 26870 Moody Road\, Los Altos Hills\, CA 94022
 URL:https://www.hiddenvilla.org/programs/catalog/565-behind-the-scenes-wit
  h-the-farmer/region-HV/
@@ -1157,12 +1773,12 @@ BEGIN:VEVENT
 SUMMARY:[LAH] Star Party
 DTSTART;TZID=America/Los_Angeles:20261211T180000
 DTEND;TZID=America/Los_Angeles:20261211T200000
-DTSTAMP:20261201T033509Z
+DTSTAMP:20261202T113542Z
 UID:hiddenvilla-555-202612111800@local-events
 DESCRIPTION:Hidden Villa program.\n\nSource: https://www.hiddenvilla.org/p
  rograms/catalog/555-star-party/region-HV/\n\nAges: Family / all ages\nRegi
  stration: required\nSource: https://www.hiddenvilla.org/programs/catalog/5
- 55-star-party/region-HV/\nLast synced: 2026-11-30 19:35 PST
+ 55-star-party/region-HV/\nLast synced: 2026-12-02 03:35 PST
 LOCATION:Hidden Villa\, 26870 Moody Road\, Los Altos Hills\, CA 94022
 URL:https://www.hiddenvilla.org/programs/catalog/555-star-party/region-HV/
 END:VEVENT
@@ -1170,13 +1786,13 @@ BEGIN:VEVENT
 SUMMARY:[LAH] Umoja Pranayama: Breathwork Fundamentals
 DTSTART;TZID=America/Los_Angeles:20261220T130000
 DTEND;TZID=America/Los_Angeles:20261220T143000
-DTSTAMP:20261201T033509Z
+DTSTAMP:20261202T113542Z
 UID:hiddenvilla-515-202612201300@local-events
 DESCRIPTION:Hidden Villa program.\n\nSource: https://www.hiddenvilla.org/p
  rograms/catalog/515-umoja-pranayama-breathwork-fundamentals/region-HV/\n\n
  Ages: Family / all ages\nRegistration: required\nSource: https://www.hidde
  nvilla.org/programs/catalog/515-umoja-pranayama-breathwork-fundamentals/re
- gion-HV/\nLast synced: 2026-11-30 19:35 PST
+ gion-HV/\nLast synced: 2026-12-02 03:35 PST
 LOCATION:Hidden Villa\, 26870 Moody Road\, Los Altos Hills\, CA 94022
 URL:https://www.hiddenvilla.org/programs/catalog/515-umoja-pranayama-breat
  hwork-fundamentals/region-HV/
@@ -1185,12 +1801,12 @@ BEGIN:VEVENT
 SUMMARY:[LAH] Fungus Fundamentals
 DTSTART;TZID=America/Los_Angeles:20270116T100000
 DTEND;TZID=America/Los_Angeles:20270116T120000
-DTSTAMP:20261201T033509Z
+DTSTAMP:20261202T113542Z
 UID:hiddenvilla-477-202701161000@local-events
 DESCRIPTION:Hidden Villa program.\n\nSource: https://www.hiddenvilla.org/p
  rograms/catalog/477-fungus-fundamentals/region-HV/\n\nAges: Family / all a
  ges\nRegistration: required\nSource: https://www.hiddenvilla.org/programs/
- catalog/477-fungus-fundamentals/region-HV/\nLast synced: 2026-11-30 19:35 
+ catalog/477-fungus-fundamentals/region-HV/\nLast synced: 2026-12-02 03:35 
  PST
 LOCATION:Hidden Villa\, 26870 Moody Road\, Los Altos Hills\, CA 94022
 URL:https://www.hiddenvilla.org/programs/catalog/477-fungus-fundamentals/r
@@ -1200,12 +1816,12 @@ BEGIN:VEVENT
 SUMMARY:[LAH] Fungus Fundamentals
 DTSTART;TZID=America/Los_Angeles:20270213T100000
 DTEND;TZID=America/Los_Angeles:20270213T120000
-DTSTAMP:20261201T033509Z
+DTSTAMP:20261202T113542Z
 UID:hiddenvilla-477-202702131000@local-events
 DESCRIPTION:Hidden Villa program.\n\nSource: https://www.hiddenvilla.org/p
  rograms/catalog/477-fungus-fundamentals/region-HV/\n\nAges: Family / all a
  ges\nRegistration: required\nSource: https://www.hiddenvilla.org/programs/
- catalog/477-fungus-fundamentals/region-HV/\nLast synced: 2026-11-30 19:35 
+ catalog/477-fungus-fundamentals/region-HV/\nLast synced: 2026-12-02 03:35 
  PST
 LOCATION:Hidden Villa\, 26870 Moody Road\, Los Altos Hills\, CA 94022
 URL:https://www.hiddenvilla.org/programs/catalog/477-fungus-fundamentals/r
@@ -1215,12 +1831,12 @@ BEGIN:VEVENT
 SUMMARY:[LAH] Dig In!
 DTSTART;TZID=America/Los_Angeles:20270125T153000
 DTEND;TZID=America/Los_Angeles:20270125T170000
-DTSTAMP:20261201T033509Z
+DTSTAMP:20261202T113542Z
 UID:hiddenvilla-573-202701251530@local-events
 DESCRIPTION:Hidden Villa program.\n\nSource: https://www.hiddenvilla.org/p
  rograms/catalog/573-dig-in/region-HV/\n\nAges: Family / all ages\nRegistra
  tion: required\nSource: https://www.hiddenvilla.org/programs/catalog/573-d
- ig-in/region-HV/\nLast synced: 2026-11-30 19:35 PST
+ ig-in/region-HV/\nLast synced: 2026-12-02 03:35 PST
 LOCATION:Hidden Villa\, 26870 Moody Road\, Los Altos Hills\, CA 94022
 URL:https://www.hiddenvilla.org/programs/catalog/573-dig-in/region-HV/
 END:VEVENT
@@ -1228,12 +1844,12 @@ BEGIN:VEVENT
 SUMMARY:[LAH] Fungus Walks
 DTSTART;TZID=America/Los_Angeles:20270130T100000
 DTEND;TZID=America/Los_Angeles:20270130T120000
-DTSTAMP:20261201T033509Z
+DTSTAMP:20261202T113542Z
 UID:hiddenvilla-478-202701301000@local-events
 DESCRIPTION:Hidden Villa program.\n\nSource: https://www.hiddenvilla.org/p
  rograms/catalog/478-fungus-walks/region-HV/\n\nAges: Family / all ages\nRe
  gistration: required\nSource: https://www.hiddenvilla.org/programs/catalog
- /478-fungus-walks/region-HV/\nLast synced: 2026-11-30 19:35 PST
+ /478-fungus-walks/region-HV/\nLast synced: 2026-12-02 03:35 PST
 LOCATION:Hidden Villa\, 26870 Moody Road\, Los Altos Hills\, CA 94022
 URL:https://www.hiddenvilla.org/programs/catalog/478-fungus-walks/region-H
  V/
@@ -1242,12 +1858,12 @@ BEGIN:VEVENT
 SUMMARY:[LAH] Fungus Walks
 DTSTART;TZID=America/Los_Angeles:20270220T100000
 DTEND;TZID=America/Los_Angeles:20270220T120000
-DTSTAMP:20261201T033509Z
+DTSTAMP:20261202T113542Z
 UID:hiddenvilla-478-202702201000@local-events
 DESCRIPTION:Hidden Villa program.\n\nSource: https://www.hiddenvilla.org/p
  rograms/catalog/478-fungus-walks/region-HV/\n\nAges: Family / all ages\nRe
  gistration: required\nSource: https://www.hiddenvilla.org/programs/catalog
- /478-fungus-walks/region-HV/\nLast synced: 2026-11-30 19:35 PST
+ /478-fungus-walks/region-HV/\nLast synced: 2026-12-02 03:35 PST
 LOCATION:Hidden Villa\, 26870 Moody Road\, Los Altos Hills\, CA 94022
 URL:https://www.hiddenvilla.org/programs/catalog/478-fungus-walks/region-H
  V/
@@ -1256,12 +1872,12 @@ BEGIN:VEVENT
 SUMMARY:[LAH] Lamb Yoga
 DTSTART;TZID=America/Los_Angeles:20270131T100000
 DTEND;TZID=America/Los_Angeles:20270131T111500
-DTSTAMP:20261201T033509Z
+DTSTAMP:20261202T113542Z
 UID:hiddenvilla-40-202701311000@local-events
 DESCRIPTION:Hidden Villa program.\n\nSource: https://www.hiddenvilla.org/p
  rograms/catalog/40-lamb-yoga/region-HV/\n\nAges: Family / all ages\nRegist
  ration: required\nSource: https://www.hiddenvilla.org/programs/catalog/40-
- lamb-yoga/region-HV/\nLast synced: 2026-11-30 19:35 PST
+ lamb-yoga/region-HV/\nLast synced: 2026-12-02 03:35 PST
 LOCATION:Hidden Villa\, 26870 Moody Road\, Los Altos Hills\, CA 94022
 URL:https://www.hiddenvilla.org/programs/catalog/40-lamb-yoga/region-HV/
 END:VEVENT
@@ -1269,12 +1885,12 @@ BEGIN:VEVENT
 SUMMARY:[LAH] Lamb Yoga
 DTSTART;TZID=America/Los_Angeles:20270228T100000
 DTEND;TZID=America/Los_Angeles:20270228T111500
-DTSTAMP:20261201T033509Z
+DTSTAMP:20261202T113542Z
 UID:hiddenvilla-40-202702281000@local-events
 DESCRIPTION:Hidden Villa program.\n\nSource: https://www.hiddenvilla.org/p
  rograms/catalog/40-lamb-yoga/region-HV/\n\nAges: Family / all ages\nRegist
  ration: required\nSource: https://www.hiddenvilla.org/programs/catalog/40-
- lamb-yoga/region-HV/\nLast synced: 2026-11-30 19:35 PST
+ lamb-yoga/region-HV/\nLast synced: 2026-12-02 03:35 PST
 LOCATION:Hidden Villa\, 26870 Moody Road\, Los Altos Hills\, CA 94022
 URL:https://www.hiddenvilla.org/programs/catalog/40-lamb-yoga/region-HV/
 END:VEVENT
@@ -1282,12 +1898,12 @@ BEGIN:VEVENT
 SUMMARY:[LAH] Lamb Yoga
 DTSTART;TZID=America/Los_Angeles:20270328T100000
 DTEND;TZID=America/Los_Angeles:20270328T111500
-DTSTAMP:20261201T033509Z
+DTSTAMP:20261202T113542Z
 UID:hiddenvilla-40-202703281000@local-events
 DESCRIPTION:Hidden Villa program.\n\nSource: https://www.hiddenvilla.org/p
  rograms/catalog/40-lamb-yoga/region-HV/\n\nAges: Family / all ages\nRegist
  ration: required\nSource: https://www.hiddenvilla.org/programs/catalog/40-
- lamb-yoga/region-HV/\nLast synced: 2026-11-30 19:35 PST
+ lamb-yoga/region-HV/\nLast synced: 2026-12-02 03:35 PST
 LOCATION:Hidden Villa\, 26870 Moody Road\, Los Altos Hills\, CA 94022
 URL:https://www.hiddenvilla.org/programs/catalog/40-lamb-yoga/region-HV/
 END:VEVENT
@@ -1295,12 +1911,12 @@ BEGIN:VEVENT
 SUMMARY:[LAH] Lamb Yoga
 DTSTART;TZID=America/Los_Angeles:20270425T100000
 DTEND;TZID=America/Los_Angeles:20270425T111500
-DTSTAMP:20261201T033509Z
+DTSTAMP:20261202T113542Z
 UID:hiddenvilla-40-202704251000@local-events
 DESCRIPTION:Hidden Villa program.\n\nSource: https://www.hiddenvilla.org/p
  rograms/catalog/40-lamb-yoga/region-HV/\n\nAges: Family / all ages\nRegist
  ration: required\nSource: https://www.hiddenvilla.org/programs/catalog/40-
- lamb-yoga/region-HV/\nLast synced: 2026-11-30 19:35 PST
+ lamb-yoga/region-HV/\nLast synced: 2026-12-02 03:35 PST
 LOCATION:Hidden Villa\, 26870 Moody Road\, Los Altos Hills\, CA 94022
 URL:https://www.hiddenvilla.org/programs/catalog/40-lamb-yoga/region-HV/
 END:VEVENT
@@ -1308,12 +1924,12 @@ BEGIN:VEVENT
 SUMMARY:[LAH] Lamb Yoga
 DTSTART;TZID=America/Los_Angeles:20270523T100000
 DTEND;TZID=America/Los_Angeles:20270523T111500
-DTSTAMP:20261201T033509Z
+DTSTAMP:20261202T113542Z
 UID:hiddenvilla-40-202705231000@local-events
 DESCRIPTION:Hidden Villa program.\n\nSource: https://www.hiddenvilla.org/p
  rograms/catalog/40-lamb-yoga/region-HV/\n\nAges: Family / all ages\nRegist
  ration: required\nSource: https://www.hiddenvilla.org/programs/catalog/40-
- lamb-yoga/region-HV/\nLast synced: 2026-11-30 19:35 PST
+ lamb-yoga/region-HV/\nLast synced: 2026-12-02 03:35 PST
 LOCATION:Hidden Villa\, 26870 Moody Road\, Los Altos Hills\, CA 94022
 URL:https://www.hiddenvilla.org/programs/catalog/40-lamb-yoga/region-HV/
 END:VEVENT
@@ -1321,12 +1937,12 @@ BEGIN:VEVENT
 SUMMARY:[LAH] Camp for Grown Ups
 DTSTART;TZID=America/Los_Angeles:20270205T160000
 DTEND;TZID=America/Los_Angeles:20270206T120000
-DTSTAMP:20261201T033509Z
+DTSTAMP:20261202T113542Z
 UID:hiddenvilla-571-202702051600@local-events
 DESCRIPTION:Hidden Villa program.\n\nSource: https://www.hiddenvilla.org/p
  rograms/catalog/571-camp-for-grown-ups/region-HV/\n\nAges: Family / all ag
  es\nRegistration: required\nSource: https://www.hiddenvilla.org/programs/c
- atalog/571-camp-for-grown-ups/region-HV/\nLast synced: 2026-11-30 19:35 PS
+ atalog/571-camp-for-grown-ups/region-HV/\nLast synced: 2026-12-02 03:35 PS
  T
 LOCATION:Hidden Villa\, 26870 Moody Road\, Los Altos Hills\, CA 94022
 URL:https://www.hiddenvilla.org/programs/catalog/571-camp-for-grown-ups/re
@@ -1336,13 +1952,13 @@ BEGIN:VEVENT
 SUMMARY:[LAH] Make a Wild Salad! Foraging Basics
 DTSTART;TZID=America/Los_Angeles:20270306T100000
 DTEND;TZID=America/Los_Angeles:20270306T120000
-DTSTAMP:20261201T033509Z
+DTSTAMP:20261202T113542Z
 UID:hiddenvilla-481-202703061000@local-events
 DESCRIPTION:Hidden Villa program.\n\nSource: https://www.hiddenvilla.org/p
  rograms/catalog/481-make-a-wild-salad-foraging-basics/region-HV/\n\nAges: 
  Family / all ages\nRegistration: required\nSource: https://www.hiddenvilla
  .org/programs/catalog/481-make-a-wild-salad-foraging-basics/region-HV/\nLa
- st synced: 2026-11-30 19:35 PST
+ st synced: 2026-12-02 03:35 PST
 LOCATION:Hidden Villa\, 26870 Moody Road\, Los Altos Hills\, CA 94022
 URL:https://www.hiddenvilla.org/programs/catalog/481-make-a-wild-salad-for
  aging-basics/region-HV/
@@ -1351,13 +1967,13 @@ BEGIN:VEVENT
 SUMMARY:[LAH] Make a Wild Salad! Foraging Basics
 DTSTART;TZID=America/Los_Angeles:20270327T100000
 DTEND;TZID=America/Los_Angeles:20270327T120000
-DTSTAMP:20261201T033509Z
+DTSTAMP:20261202T113542Z
 UID:hiddenvilla-481-202703271000@local-events
 DESCRIPTION:Hidden Villa program.\n\nSource: https://www.hiddenvilla.org/p
  rograms/catalog/481-make-a-wild-salad-foraging-basics/region-HV/\n\nAges: 
  Family / all ages\nRegistration: required\nSource: https://www.hiddenvilla
  .org/programs/catalog/481-make-a-wild-salad-foraging-basics/region-HV/\nLa
- st synced: 2026-11-30 19:35 PST
+ st synced: 2026-12-02 03:35 PST
 LOCATION:Hidden Villa\, 26870 Moody Road\, Los Altos Hills\, CA 94022
 URL:https://www.hiddenvilla.org/programs/catalog/481-make-a-wild-salad-for
  aging-basics/region-HV/
@@ -1366,12 +1982,12 @@ BEGIN:VEVENT
 SUMMARY:[LAH] Birds & Nests
 DTSTART;TZID=America/Los_Angeles:20270501T100000
 DTEND;TZID=America/Los_Angeles:20270501T120000
-DTSTAMP:20261201T033509Z
+DTSTAMP:20261202T113542Z
 UID:hiddenvilla-439-202705011000@local-events
 DESCRIPTION:Hidden Villa program.\n\nSource: https://www.hiddenvilla.org/p
  rograms/catalog/439-birds-nests/region-HV/\n\nAges: Family / all ages\nReg
  istration: required\nSource: https://www.hiddenvilla.org/programs/catalog/
- 439-birds-nests/region-HV/\nLast synced: 2026-11-30 19:35 PST
+ 439-birds-nests/region-HV/\nLast synced: 2026-12-02 03:35 PST
 LOCATION:Hidden Villa\, 26870 Moody Road\, Los Altos Hills\, CA 94022
 URL:https://www.hiddenvilla.org/programs/catalog/439-birds-nests/region-HV
  /
@@ -1380,15 +1996,1246 @@ BEGIN:VEVENT
 SUMMARY:[LAH] Meet the Herptiles: Reptiles\, Amphibians and More!
 DTSTART;TZID=America/Los_Angeles:20270529T100000
 DTEND;TZID=America/Los_Angeles:20270529T120000
-DTSTAMP:20261201T033509Z
+DTSTAMP:20261202T113542Z
 UID:hiddenvilla-504-202705291000@local-events
 DESCRIPTION:Hidden Villa program.\n\nSource: https://www.hiddenvilla.org/p
  rograms/catalog/504-meet-the-herptiles-reptiles-amphibians-and-more/region
  -HV/\n\nAges: Family / all ages\nRegistration: required\nSource: https://w
  ww.hiddenvilla.org/programs/catalog/504-meet-the-herptiles-reptiles-amphib
- ians-and-more/region-HV/\nLast synced: 2026-11-30 19:35 PST
+ ians-and-more/region-HV/\nLast synced: 2026-12-02 03:35 PST
 LOCATION:Hidden Villa\, 26870 Moody Road\, Los Altos Hills\, CA 94022
 URL:https://www.hiddenvilla.org/programs/catalog/504-meet-the-herptiles-re
  ptiles-amphibians-and-more/region-HV/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[RWC] Magical Music & Motion: Ragazzi Boys Chorus
+DTSTART;TZID=America/Los_Angeles:20261206T110000
+DTEND;TZID=America/Los_Angeles:20261206T120000
+DTSTAMP:20261202T113542Z
+UID:rwc-event-99171@local-events
+DESCRIPTION:See event page: https://www.redwoodcity.org/Home/Components/Ca
+ lendar/Event/99171/2569?widgetId=50\n\nAges: All ages\nSource: https://www
+ .redwoodcity.org/Home/Components/Calendar/Event/99171/2569?widgetId=50\nLa
+ st synced: 2026-12-02 03:35 PST
+LOCATION:Redwood City
+URL:https://www.redwoodcity.org/Home/Components/Calendar/Event/99171/2569?
+ widgetId=50
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[RWC] Free Art Project at Magical Bridge Playground
+DTSTART;TZID=America/Los_Angeles:20261212T140000
+DTEND;TZID=America/Los_Angeles:20261212T150000
+DTSTAMP:20261202T113542Z
+UID:rwc-event-101635@local-events
+DESCRIPTION:See event page: https://www.redwoodcity.org/Home/Components/Ca
+ lendar/Event/101635/2569?widgetId=50\n\nAges: All ages\nSource: https://ww
+ w.redwoodcity.org/Home/Components/Calendar/Event/101635/2569?widgetId=50\n
+ Last synced: 2026-12-02 03:35 PST
+LOCATION:Magical Bridge Playground\, Redwood City
+URL:https://www.redwoodcity.org/Home/Components/Calendar/Event/101635/2569
+ ?widgetId=50
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[RWC] Free Art Project at Magical Bridge Playground
+DTSTART;TZID=America/Los_Angeles:20261219T140000
+DTEND;TZID=America/Los_Angeles:20261219T150000
+DTSTAMP:20261202T113542Z
+UID:rwc-event-101636@local-events
+DESCRIPTION:See event page: https://www.redwoodcity.org/Home/Components/Ca
+ lendar/Event/101636/2569?widgetId=50\n\nAges: All ages\nSource: https://ww
+ w.redwoodcity.org/Home/Components/Calendar/Event/101636/2569?widgetId=50\n
+ Last synced: 2026-12-02 03:35 PST
+LOCATION:Magical Bridge Playground\, Redwood City
+URL:https://www.redwoodcity.org/Home/Components/Calendar/Event/101636/2569
+ ?widgetId=50
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[RWC] Hearts and Paws Storytime with I.V. Mateo
+DTSTART;TZID=America/Los_Angeles:20261202T103000
+DTEND;TZID=America/Los_Angeles:20261202T113000
+DTSTAMP:20261202T113542Z
+UID:rwc_library-rwclib-event-100374@local-events
+DESCRIPTION:See event page: https://www.redwoodcity.org/Home/Components/Ca
+ lendar/Event/100374/2638?backlist=%2fdepartments%2flibrary%2fevents%3fcurm
+ %3d12%26cury%3d2026&widgetId=3987\n\nAges: All ages\nSource: https://www.r
+ edwoodcity.org/Home/Components/Calendar/Event/100374/2638?backlist=%2fdepa
+ rtments%2flibrary%2fevents%3fcurm%3d12%26cury%3d2026&widgetId=3987\nLast s
+ ynced: 2026-12-02 03:35 PST
+LOCATION:Redwood City Public Library\, 1044 Middlefield Rd\, Redwood City
+ \, CA 94063
+URL:https://www.redwoodcity.org/Home/Components/Calendar/Event/100374/2638
+ ?backlist=%2fdepartments%2flibrary%2fevents%3fcurm%3d12%26cury%3d2026&widg
+ etId=3987
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[RWC] Essentrics® Stretch Workout @ Redwood Shores
+DTSTART;TZID=America/Los_Angeles:20261202T110000
+DTEND;TZID=America/Los_Angeles:20261202T120000
+DTSTAMP:20261202T113542Z
+UID:rwc_library-rwclib-event-97885@local-events
+DESCRIPTION:See event page: https://www.redwoodcity.org/Home/Components/Ca
+ lendar/Event/97885/2638?backlist=%2fdepartments%2flibrary%2fevents%3fcurm%
+ 3d12%26cury%3d2026&widgetId=3987\n\nAges: All ages\nSource: https://www.re
+ dwoodcity.org/Home/Components/Calendar/Event/97885/2638?backlist=%2fdepart
+ ments%2flibrary%2fevents%3fcurm%3d12%26cury%3d2026&widgetId=3987\nLast syn
+ ced: 2026-12-02 03:35 PST
+LOCATION:Redwood City Public Library\, 1044 Middlefield Rd\, Redwood City
+ \, CA 94063
+URL:https://www.redwoodcity.org/Home/Components/Calendar/Event/97885/2638?
+ backlist=%2fdepartments%2flibrary%2fevents%3fcurm%3d12%26cury%3d2026&widge
+ tId=3987
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[RWC] Open Makers
+DTSTART;TZID=America/Los_Angeles:20261204T143000
+DTEND;TZID=America/Los_Angeles:20261204T153000
+DTSTAMP:20261202T113542Z
+UID:rwc_library-rwclib-event-101242@local-events
+DESCRIPTION:See event page: https://www.redwoodcity.org/Home/Components/Ca
+ lendar/Event/101242/2638?backlist=%2fdepartments%2flibrary%2fevents%3fcurm
+ %3d12%26cury%3d2026&widgetId=3987\n\nAges: All ages\nSource: https://www.r
+ edwoodcity.org/Home/Components/Calendar/Event/101242/2638?backlist=%2fdepa
+ rtments%2flibrary%2fevents%3fcurm%3d12%26cury%3d2026&widgetId=3987\nLast s
+ ynced: 2026-12-02 03:35 PST
+LOCATION:Redwood City Public Library\, 1044 Middlefield Rd\, Redwood City
+ \, CA 94063
+URL:https://www.redwoodcity.org/Home/Components/Calendar/Event/101242/2638
+ ?backlist=%2fdepartments%2flibrary%2fevents%3fcurm%3d12%26cury%3d2026&widg
+ etId=3987
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[RWC] Fixit Clinic
+DTSTART;TZID=America/Los_Angeles:20261205T103000
+DTEND;TZID=America/Los_Angeles:20261205T113000
+DTSTAMP:20261202T113542Z
+UID:rwc_library-rwclib-event-95143@local-events
+DESCRIPTION:See event page: https://www.redwoodcity.org/Home/Components/Ca
+ lendar/Event/95143/2638?backlist=%2fdepartments%2flibrary%2fevents%3fcurm%
+ 3d12%26cury%3d2026&widgetId=3987\n\nAges: All ages\nSource: https://www.re
+ dwoodcity.org/Home/Components/Calendar/Event/95143/2638?backlist=%2fdepart
+ ments%2flibrary%2fevents%3fcurm%3d12%26cury%3d2026&widgetId=3987\nLast syn
+ ced: 2026-12-02 03:35 PST
+LOCATION:Redwood City Public Library\, 1044 Middlefield Rd\, Redwood City
+ \, CA 94063
+URL:https://www.redwoodcity.org/Home/Components/Calendar/Event/95143/2638?
+ backlist=%2fdepartments%2flibrary%2fevents%3fcurm%3d12%26cury%3d2026&widge
+ tId=3987
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[RWC] Kid Makers
+DTSTART;TZID=America/Los_Angeles:20261205T140000
+DTEND;TZID=America/Los_Angeles:20261205T150000
+DTSTAMP:20261202T113542Z
+UID:rwc_library-rwclib-event-98664@local-events
+DESCRIPTION:See event page: https://www.redwoodcity.org/Home/Components/Ca
+ lendar/Event/98664/2638?backlist=%2fdepartments%2flibrary%2fevents%3fcurm%
+ 3d12%26cury%3d2026&widgetId=3987\n\nAges: All ages\nSource: https://www.re
+ dwoodcity.org/Home/Components/Calendar/Event/98664/2638?backlist=%2fdepart
+ ments%2flibrary%2fevents%3fcurm%3d12%26cury%3d2026&widgetId=3987\nLast syn
+ ced: 2026-12-02 03:35 PST
+LOCATION:Redwood City Public Library\, 1044 Middlefield Rd\, Redwood City
+ \, CA 94063
+URL:https://www.redwoodcity.org/Home/Components/Calendar/Event/98664/2638?
+ backlist=%2fdepartments%2flibrary%2fevents%3fcurm%3d12%26cury%3d2026&widge
+ tId=3987
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[RWC] Kid Makers: LEGO Robotics League
+DTSTART;TZID=America/Los_Angeles:20261206T123000
+DTEND;TZID=America/Los_Angeles:20261206T133000
+DTSTAMP:20261202T113542Z
+UID:rwc_library-rwclib-event-98714@local-events
+DESCRIPTION:See event page: https://www.redwoodcity.org/Home/Components/Ca
+ lendar/Event/98714/2638?backlist=%2fdepartments%2flibrary%2fevents%3fcurm%
+ 3d12%26cury%3d2026&widgetId=3987\n\nAges: All ages\nSource: https://www.re
+ dwoodcity.org/Home/Components/Calendar/Event/98714/2638?backlist=%2fdepart
+ ments%2flibrary%2fevents%3fcurm%3d12%26cury%3d2026&widgetId=3987\nLast syn
+ ced: 2026-12-02 03:35 PST
+LOCATION:Redwood City Public Library\, 1044 Middlefield Rd\, Redwood City
+ \, CA 94063
+URL:https://www.redwoodcity.org/Home/Components/Calendar/Event/98714/2638?
+ backlist=%2fdepartments%2flibrary%2fevents%3fcurm%3d12%26cury%3d2026&widge
+ tId=3987
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[RWC] Kid Makers: Coding Club
+DTSTART;TZID=America/Los_Angeles:20261206T140000
+DTEND;TZID=America/Los_Angeles:20261206T150000
+DTSTAMP:20261202T113542Z
+UID:rwc_library-rwclib-event-98699@local-events
+DESCRIPTION:See event page: https://www.redwoodcity.org/Home/Components/Ca
+ lendar/Event/98699/2638?backlist=%2fdepartments%2flibrary%2fevents%3fcurm%
+ 3d12%26cury%3d2026&widgetId=3987\n\nAges: All ages\nSource: https://www.re
+ dwoodcity.org/Home/Components/Calendar/Event/98699/2638?backlist=%2fdepart
+ ments%2flibrary%2fevents%3fcurm%3d12%26cury%3d2026&widgetId=3987\nLast syn
+ ced: 2026-12-02 03:35 PST
+LOCATION:Redwood City Public Library\, 1044 Middlefield Rd\, Redwood City
+ \, CA 94063
+URL:https://www.redwoodcity.org/Home/Components/Calendar/Event/98699/2638?
+ backlist=%2fdepartments%2flibrary%2fevents%3fcurm%3d12%26cury%3d2026&widge
+ tId=3987
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[RWC] Cuentos y Cantos
+DTSTART;TZID=America/Los_Angeles:20261207T103000
+DTEND;TZID=America/Los_Angeles:20261207T113000
+DTSTAMP:20261202T113542Z
+UID:rwc_library-rwclib-event-101138@local-events
+DESCRIPTION:See event page: https://www.redwoodcity.org/Home/Components/Ca
+ lendar/Event/101138/2638?backlist=%2fdepartments%2flibrary%2fevents%3fcurm
+ %3d12%26cury%3d2026&widgetId=3987\n\nAges: All ages\nSource: https://www.r
+ edwoodcity.org/Home/Components/Calendar/Event/101138/2638?backlist=%2fdepa
+ rtments%2flibrary%2fevents%3fcurm%3d12%26cury%3d2026&widgetId=3987\nLast s
+ ynced: 2026-12-02 03:35 PST
+LOCATION:Redwood City Public Library\, 1044 Middlefield Rd\, Redwood City
+ \, CA 94063
+URL:https://www.redwoodcity.org/Home/Components/Calendar/Event/101138/2638
+ ?backlist=%2fdepartments%2flibrary%2fevents%3fcurm%3d12%26cury%3d2026&widg
+ etId=3987
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[RWC] Creative Tuesdays
+DTSTART;TZID=America/Los_Angeles:20261208T153000
+DTEND;TZID=America/Los_Angeles:20261208T163000
+DTSTAMP:20261202T113542Z
+UID:rwc_library-rwclib-event-98983@local-events
+DESCRIPTION:See event page: https://www.redwoodcity.org/Home/Components/Ca
+ lendar/Event/98983/2638?backlist=%2fdepartments%2flibrary%2fevents%3fcurm%
+ 3d12%26cury%3d2026&widgetId=3987\n\nAges: All ages\nSource: https://www.re
+ dwoodcity.org/Home/Components/Calendar/Event/98983/2638?backlist=%2fdepart
+ ments%2flibrary%2fevents%3fcurm%3d12%26cury%3d2026&widgetId=3987\nLast syn
+ ced: 2026-12-02 03:35 PST
+LOCATION:Redwood City Public Library\, 1044 Middlefield Rd\, Redwood City
+ \, CA 94063
+URL:https://www.redwoodcity.org/Home/Components/Calendar/Event/98983/2638?
+ backlist=%2fdepartments%2flibrary%2fevents%3fcurm%3d12%26cury%3d2026&widge
+ tId=3987
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[RWC] Drop In LEGO Robotics @ Schaberg
+DTSTART;TZID=America/Los_Angeles:20261208T153000
+DTEND;TZID=America/Los_Angeles:20261208T163000
+DTSTAMP:20261202T113542Z
+UID:rwc_library-rwclib-event-101177@local-events
+DESCRIPTION:See event page: https://www.redwoodcity.org/Home/Components/Ca
+ lendar/Event/101177/2638?backlist=%2fdepartments%2flibrary%2fevents%3fcurm
+ %3d12%26cury%3d2026&widgetId=3987\n\nAges: All ages\nSource: https://www.r
+ edwoodcity.org/Home/Components/Calendar/Event/101177/2638?backlist=%2fdepa
+ rtments%2flibrary%2fevents%3fcurm%3d12%26cury%3d2026&widgetId=3987\nLast s
+ ynced: 2026-12-02 03:35 PST
+LOCATION:Redwood City Public Library\, 1044 Middlefield Rd\, Redwood City
+ \, CA 94063
+URL:https://www.redwoodcity.org/Home/Components/Calendar/Event/101177/2638
+ ?backlist=%2fdepartments%2flibrary%2fevents%3fcurm%3d12%26cury%3d2026&widg
+ etId=3987
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[RWC] ESL Conversation Group
+DTSTART;TZID=America/Los_Angeles:20261208T170000
+DTEND;TZID=America/Los_Angeles:20261208T180000
+DTSTAMP:20261202T113542Z
+UID:rwc_library-rwclib-event-98809@local-events
+DESCRIPTION:See event page: https://www.redwoodcity.org/Home/Components/Ca
+ lendar/Event/98809/2638?backlist=%2fdepartments%2flibrary%2fevents%3fcurm%
+ 3d12%26cury%3d2026&widgetId=3987\n\nAges: All ages\nSource: https://www.re
+ dwoodcity.org/Home/Components/Calendar/Event/98809/2638?backlist=%2fdepart
+ ments%2flibrary%2fevents%3fcurm%3d12%26cury%3d2026&widgetId=3987\nLast syn
+ ced: 2026-12-02 03:35 PST
+LOCATION:Redwood City Public Library\, 1044 Middlefield Rd\, Redwood City
+ \, CA 94063
+URL:https://www.redwoodcity.org/Home/Components/Calendar/Event/98809/2638?
+ backlist=%2fdepartments%2flibrary%2fevents%3fcurm%3d12%26cury%3d2026&widge
+ tId=3987
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[RWC] Career Networking Mixer with Phase2Careers
+DTSTART;TZID=America/Los_Angeles:20261208T173000
+DTEND;TZID=America/Los_Angeles:20261208T183000
+DTSTAMP:20261202T113542Z
+UID:rwc_library-rwclib-event-101182@local-events
+DESCRIPTION:See event page: https://www.redwoodcity.org/Home/Components/Ca
+ lendar/Event/101182/2638?backlist=%2fdepartments%2flibrary%2fevents%3fcurm
+ %3d12%26cury%3d2026&widgetId=3987\n\nAges: All ages\nSource: https://www.r
+ edwoodcity.org/Home/Components/Calendar/Event/101182/2638?backlist=%2fdepa
+ rtments%2flibrary%2fevents%3fcurm%3d12%26cury%3d2026&widgetId=3987\nLast s
+ ynced: 2026-12-02 03:35 PST
+LOCATION:Redwood City Public Library\, 1044 Middlefield Rd\, Redwood City
+ \, CA 94063
+URL:https://www.redwoodcity.org/Home/Components/Calendar/Event/101182/2638
+ ?backlist=%2fdepartments%2flibrary%2fevents%3fcurm%3d12%26cury%3d2026&widg
+ etId=3987
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[RWC] Essentrics® Stretch Workout @ Redwood Shores
+DTSTART;TZID=America/Los_Angeles:20261209T110000
+DTEND;TZID=America/Los_Angeles:20261209T120000
+DTSTAMP:20261202T113542Z
+UID:rwc_library-rwclib-event-97884@local-events
+DESCRIPTION:See event page: https://www.redwoodcity.org/Home/Components/Ca
+ lendar/Event/97884/2638?backlist=%2fdepartments%2flibrary%2fevents%3fcurm%
+ 3d12%26cury%3d2026&widgetId=3987\n\nAges: All ages\nSource: https://www.re
+ dwoodcity.org/Home/Components/Calendar/Event/97884/2638?backlist=%2fdepart
+ ments%2flibrary%2fevents%3fcurm%3d12%26cury%3d2026&widgetId=3987\nLast syn
+ ced: 2026-12-02 03:35 PST
+LOCATION:Redwood City Public Library\, 1044 Middlefield Rd\, Redwood City
+ \, CA 94063
+URL:https://www.redwoodcity.org/Home/Components/Calendar/Event/97884/2638?
+ backlist=%2fdepartments%2flibrary%2fevents%3fcurm%3d12%26cury%3d2026&widge
+ tId=3987
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[RWC] Open Makers
+DTSTART;TZID=America/Los_Angeles:20261211T143000
+DTEND;TZID=America/Los_Angeles:20261211T153000
+DTSTAMP:20261202T113542Z
+UID:rwc_library-rwclib-event-101241@local-events
+DESCRIPTION:See event page: https://www.redwoodcity.org/Home/Components/Ca
+ lendar/Event/101241/2638?backlist=%2fdepartments%2flibrary%2fevents%3fcurm
+ %3d12%26cury%3d2026&widgetId=3987\n\nAges: All ages\nSource: https://www.r
+ edwoodcity.org/Home/Components/Calendar/Event/101241/2638?backlist=%2fdepa
+ rtments%2flibrary%2fevents%3fcurm%3d12%26cury%3d2026&widgetId=3987\nLast s
+ ynced: 2026-12-02 03:35 PST
+LOCATION:Redwood City Public Library\, 1044 Middlefield Rd\, Redwood City
+ \, CA 94063
+URL:https://www.redwoodcity.org/Home/Components/Calendar/Event/101241/2638
+ ?backlist=%2fdepartments%2flibrary%2fevents%3fcurm%3d12%26cury%3d2026&widg
+ etId=3987
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[RWC] Kid Makers @ Redwood Shores
+DTSTART;TZID=America/Los_Angeles:20261212T110000
+DTEND;TZID=America/Los_Angeles:20261212T120000
+DTSTAMP:20261202T113542Z
+UID:rwc_library-rwclib-event-98652@local-events
+DESCRIPTION:See event page: https://www.redwoodcity.org/Home/Components/Ca
+ lendar/Event/98652/2638?backlist=%2fdepartments%2flibrary%2fevents%3fcurm%
+ 3d12%26cury%3d2026&widgetId=3987\n\nAges: All ages\nSource: https://www.re
+ dwoodcity.org/Home/Components/Calendar/Event/98652/2638?backlist=%2fdepart
+ ments%2flibrary%2fevents%3fcurm%3d12%26cury%3d2026&widgetId=3987\nLast syn
+ ced: 2026-12-02 03:35 PST
+LOCATION:Redwood City Public Library\, 1044 Middlefield Rd\, Redwood City
+ \, CA 94063
+URL:https://www.redwoodcity.org/Home/Components/Calendar/Event/98652/2638?
+ backlist=%2fdepartments%2flibrary%2fevents%3fcurm%3d12%26cury%3d2026&widge
+ tId=3987
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[RWC] Kid Makers: LEGO Robotics League
+DTSTART;TZID=America/Los_Angeles:20261213T123000
+DTEND;TZID=America/Los_Angeles:20261213T133000
+DTSTAMP:20261202T113542Z
+UID:rwc_library-rwclib-event-98713@local-events
+DESCRIPTION:See event page: https://www.redwoodcity.org/Home/Components/Ca
+ lendar/Event/98713/2638?backlist=%2fdepartments%2flibrary%2fevents%3fcurm%
+ 3d12%26cury%3d2026&widgetId=3987\n\nAges: All ages\nSource: https://www.re
+ dwoodcity.org/Home/Components/Calendar/Event/98713/2638?backlist=%2fdepart
+ ments%2flibrary%2fevents%3fcurm%3d12%26cury%3d2026&widgetId=3987\nLast syn
+ ced: 2026-12-02 03:35 PST
+LOCATION:Redwood City Public Library\, 1044 Middlefield Rd\, Redwood City
+ \, CA 94063
+URL:https://www.redwoodcity.org/Home/Components/Calendar/Event/98713/2638?
+ backlist=%2fdepartments%2flibrary%2fevents%3fcurm%3d12%26cury%3d2026&widge
+ tId=3987
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[RWC] Kid Makers: Coding Club
+DTSTART;TZID=America/Los_Angeles:20261213T140000
+DTEND;TZID=America/Los_Angeles:20261213T150000
+DTSTAMP:20261202T113542Z
+UID:rwc_library-rwclib-event-98698@local-events
+DESCRIPTION:See event page: https://www.redwoodcity.org/Home/Components/Ca
+ lendar/Event/98698/2638?backlist=%2fdepartments%2flibrary%2fevents%3fcurm%
+ 3d12%26cury%3d2026&widgetId=3987\n\nAges: All ages\nSource: https://www.re
+ dwoodcity.org/Home/Components/Calendar/Event/98698/2638?backlist=%2fdepart
+ ments%2flibrary%2fevents%3fcurm%3d12%26cury%3d2026&widgetId=3987\nLast syn
+ ced: 2026-12-02 03:35 PST
+LOCATION:Redwood City Public Library\, 1044 Middlefield Rd\, Redwood City
+ \, CA 94063
+URL:https://www.redwoodcity.org/Home/Components/Calendar/Event/98698/2638?
+ backlist=%2fdepartments%2flibrary%2fevents%3fcurm%3d12%26cury%3d2026&widge
+ tId=3987
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[RWC] Cuentos y Cantos
+DTSTART;TZID=America/Los_Angeles:20261214T103000
+DTEND;TZID=America/Los_Angeles:20261214T113000
+DTSTAMP:20261202T113542Z
+UID:rwc_library-rwclib-event-101126@local-events
+DESCRIPTION:See event page: https://www.redwoodcity.org/Home/Components/Ca
+ lendar/Event/101126/2638?backlist=%2fdepartments%2flibrary%2fevents%3fcurm
+ %3d12%26cury%3d2026&widgetId=3987\n\nAges: All ages\nSource: https://www.r
+ edwoodcity.org/Home/Components/Calendar/Event/101126/2638?backlist=%2fdepa
+ rtments%2flibrary%2fevents%3fcurm%3d12%26cury%3d2026&widgetId=3987\nLast s
+ ynced: 2026-12-02 03:35 PST
+LOCATION:Redwood City Public Library\, 1044 Middlefield Rd\, Redwood City
+ \, CA 94063
+URL:https://www.redwoodcity.org/Home/Components/Calendar/Event/101126/2638
+ ?backlist=%2fdepartments%2flibrary%2fevents%3fcurm%3d12%26cury%3d2026&widg
+ etId=3987
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[RWC] Creative Tuesdays
+DTSTART;TZID=America/Los_Angeles:20261215T153000
+DTEND;TZID=America/Los_Angeles:20261215T163000
+DTSTAMP:20261202T113542Z
+UID:rwc_library-rwclib-event-98982@local-events
+DESCRIPTION:See event page: https://www.redwoodcity.org/Home/Components/Ca
+ lendar/Event/98982/2638?backlist=%2fdepartments%2flibrary%2fevents%3fcurm%
+ 3d12%26cury%3d2026&widgetId=3987\n\nAges: All ages\nSource: https://www.re
+ dwoodcity.org/Home/Components/Calendar/Event/98982/2638?backlist=%2fdepart
+ ments%2flibrary%2fevents%3fcurm%3d12%26cury%3d2026&widgetId=3987\nLast syn
+ ced: 2026-12-02 03:35 PST
+LOCATION:Redwood City Public Library\, 1044 Middlefield Rd\, Redwood City
+ \, CA 94063
+URL:https://www.redwoodcity.org/Home/Components/Calendar/Event/98982/2638?
+ backlist=%2fdepartments%2flibrary%2fevents%3fcurm%3d12%26cury%3d2026&widge
+ tId=3987
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[RWC] Drop In LEGO Robotics @ Schaberg
+DTSTART;TZID=America/Los_Angeles:20261215T153000
+DTEND;TZID=America/Los_Angeles:20261215T163000
+DTSTAMP:20261202T113542Z
+UID:rwc_library-rwclib-event-101176@local-events
+DESCRIPTION:See event page: https://www.redwoodcity.org/Home/Components/Ca
+ lendar/Event/101176/2638?backlist=%2fdepartments%2flibrary%2fevents%3fcurm
+ %3d12%26cury%3d2026&widgetId=3987\n\nAges: All ages\nSource: https://www.r
+ edwoodcity.org/Home/Components/Calendar/Event/101176/2638?backlist=%2fdepa
+ rtments%2flibrary%2fevents%3fcurm%3d12%26cury%3d2026&widgetId=3987\nLast s
+ ynced: 2026-12-02 03:35 PST
+LOCATION:Redwood City Public Library\, 1044 Middlefield Rd\, Redwood City
+ \, CA 94063
+URL:https://www.redwoodcity.org/Home/Components/Calendar/Event/101176/2638
+ ?backlist=%2fdepartments%2flibrary%2fevents%3fcurm%3d12%26cury%3d2026&widg
+ etId=3987
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[RWC] ESL Conversation Group
+DTSTART;TZID=America/Los_Angeles:20261215T170000
+DTEND;TZID=America/Los_Angeles:20261215T180000
+DTSTAMP:20261202T113542Z
+UID:rwc_library-rwclib-event-98808@local-events
+DESCRIPTION:See event page: https://www.redwoodcity.org/Home/Components/Ca
+ lendar/Event/98808/2638?backlist=%2fdepartments%2flibrary%2fevents%3fcurm%
+ 3d12%26cury%3d2026&widgetId=3987\n\nAges: All ages\nSource: https://www.re
+ dwoodcity.org/Home/Components/Calendar/Event/98808/2638?backlist=%2fdepart
+ ments%2flibrary%2fevents%3fcurm%3d12%26cury%3d2026&widgetId=3987\nLast syn
+ ced: 2026-12-02 03:35 PST
+LOCATION:Redwood City Public Library\, 1044 Middlefield Rd\, Redwood City
+ \, CA 94063
+URL:https://www.redwoodcity.org/Home/Components/Calendar/Event/98808/2638?
+ backlist=%2fdepartments%2flibrary%2fevents%3fcurm%3d12%26cury%3d2026&widge
+ tId=3987
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[RWC] Third Thursday Book Club
+DTSTART;TZID=America/Los_Angeles:20261217T180000
+DTEND;TZID=America/Los_Angeles:20261217T190000
+DTSTAMP:20261202T113542Z
+UID:rwc_library-rwclib-event-102023@local-events
+DESCRIPTION:See event page: https://www.redwoodcity.org/Home/Components/Ca
+ lendar/Event/102023/2638?backlist=%2fdepartments%2flibrary%2fevents%3fcurm
+ %3d12%26cury%3d2026&widgetId=3987\n\nAges: All ages\nSource: https://www.r
+ edwoodcity.org/Home/Components/Calendar/Event/102023/2638?backlist=%2fdepa
+ rtments%2flibrary%2fevents%3fcurm%3d12%26cury%3d2026&widgetId=3987\nLast s
+ ynced: 2026-12-02 03:35 PST
+LOCATION:Redwood City Public Library\, 1044 Middlefield Rd\, Redwood City
+ \, CA 94063
+URL:https://www.redwoodcity.org/Home/Components/Calendar/Event/102023/2638
+ ?backlist=%2fdepartments%2flibrary%2fevents%3fcurm%3d12%26cury%3d2026&widg
+ etId=3987
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[RWC] Open Makers
+DTSTART;TZID=America/Los_Angeles:20261218T143000
+DTEND;TZID=America/Los_Angeles:20261218T153000
+DTSTAMP:20261202T113542Z
+UID:rwc_library-rwclib-event-101240@local-events
+DESCRIPTION:See event page: https://www.redwoodcity.org/Home/Components/Ca
+ lendar/Event/101240/2638?backlist=%2fdepartments%2flibrary%2fevents%3fcurm
+ %3d12%26cury%3d2026&widgetId=3987\n\nAges: All ages\nSource: https://www.r
+ edwoodcity.org/Home/Components/Calendar/Event/101240/2638?backlist=%2fdepa
+ rtments%2flibrary%2fevents%3fcurm%3d12%26cury%3d2026&widgetId=3987\nLast s
+ ynced: 2026-12-02 03:35 PST
+LOCATION:Redwood City Public Library\, 1044 Middlefield Rd\, Redwood City
+ \, CA 94063
+URL:https://www.redwoodcity.org/Home/Components/Calendar/Event/101240/2638
+ ?backlist=%2fdepartments%2flibrary%2fevents%3fcurm%3d12%26cury%3d2026&widg
+ etId=3987
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[RWC] Kid Makers @ Schaberg
+DTSTART;TZID=America/Los_Angeles:20261219T110000
+DTEND;TZID=America/Los_Angeles:20261219T120000
+DTSTAMP:20261202T113542Z
+UID:rwc_library-rwclib-event-98655@local-events
+DESCRIPTION:See event page: https://www.redwoodcity.org/Home/Components/Ca
+ lendar/Event/98655/2638?backlist=%2fdepartments%2flibrary%2fevents%3fcurm%
+ 3d12%26cury%3d2026&widgetId=3987\n\nAges: All ages\nSource: https://www.re
+ dwoodcity.org/Home/Components/Calendar/Event/98655/2638?backlist=%2fdepart
+ ments%2flibrary%2fevents%3fcurm%3d12%26cury%3d2026&widgetId=3987\nLast syn
+ ced: 2026-12-02 03:35 PST
+LOCATION:Redwood City Public Library\, 1044 Middlefield Rd\, Redwood City
+ \, CA 94063
+URL:https://www.redwoodcity.org/Home/Components/Calendar/Event/98655/2638?
+ backlist=%2fdepartments%2flibrary%2fevents%3fcurm%3d12%26cury%3d2026&widge
+ tId=3987
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[RWC] Nutcracker Puppet Show @ Redwood Shores
+DTSTART;TZID=America/Los_Angeles:20261222T180000
+DTEND;TZID=America/Los_Angeles:20261222T190000
+DTSTAMP:20261202T113542Z
+UID:rwc_library-rwclib-event-101285@local-events
+DESCRIPTION:See event page: https://www.redwoodcity.org/Home/Components/Ca
+ lendar/Event/101285/2638?backlist=%2fdepartments%2flibrary%2fevents%3fcurm
+ %3d12%26cury%3d2026&widgetId=3987\n\nAges: All ages\nSource: https://www.r
+ edwoodcity.org/Home/Components/Calendar/Event/101285/2638?backlist=%2fdepa
+ rtments%2flibrary%2fevents%3fcurm%3d12%26cury%3d2026&widgetId=3987\nLast s
+ ynced: 2026-12-02 03:35 PST
+LOCATION:Redwood City Public Library\, 1044 Middlefield Rd\, Redwood City
+ \, CA 94063
+URL:https://www.redwoodcity.org/Home/Components/Calendar/Event/101285/2638
+ ?backlist=%2fdepartments%2flibrary%2fevents%3fcurm%3d12%26cury%3d2026&widg
+ etId=3987
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[RWC] Kid Makers
+DTSTART;TZID=America/Los_Angeles:20270102T140000
+DTEND;TZID=America/Los_Angeles:20270102T150000
+DTSTAMP:20261202T113542Z
+UID:rwc_library-rwclib-event-102447@local-events
+DESCRIPTION:See event page: https://www.redwoodcity.org/Home/Components/Ca
+ lendar/Event/102447/2638?backlist=%2fdepartments%2flibrary%2fevents%3fcurm
+ %3d1%26cury%3d2027&widgetId=3987\n\nAges: All ages\nSource: https://www.re
+ dwoodcity.org/Home/Components/Calendar/Event/102447/2638?backlist=%2fdepar
+ tments%2flibrary%2fevents%3fcurm%3d1%26cury%3d2027&widgetId=3987\nLast syn
+ ced: 2026-12-02 03:35 PST
+LOCATION:Redwood City Public Library\, 1044 Middlefield Rd\, Redwood City
+ \, CA 94063
+URL:https://www.redwoodcity.org/Home/Components/Calendar/Event/102447/2638
+ ?backlist=%2fdepartments%2flibrary%2fevents%3fcurm%3d1%26cury%3d2027&widge
+ tId=3987
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[RWC] Kid Makers: LEGO Robotics League
+DTSTART;TZID=America/Los_Angeles:20270103T123000
+DTEND;TZID=America/Los_Angeles:20270103T133000
+DTSTAMP:20261202T113542Z
+UID:rwc_library-rwclib-event-102270@local-events
+DESCRIPTION:See event page: https://www.redwoodcity.org/Home/Components/Ca
+ lendar/Event/102270/2638?backlist=%2fdepartments%2flibrary%2fevents%3fcurm
+ %3d1%26cury%3d2027&widgetId=3987\n\nAges: All ages\nSource: https://www.re
+ dwoodcity.org/Home/Components/Calendar/Event/102270/2638?backlist=%2fdepar
+ tments%2flibrary%2fevents%3fcurm%3d1%26cury%3d2027&widgetId=3987\nLast syn
+ ced: 2026-12-02 03:35 PST
+LOCATION:Redwood City Public Library\, 1044 Middlefield Rd\, Redwood City
+ \, CA 94063
+URL:https://www.redwoodcity.org/Home/Components/Calendar/Event/102270/2638
+ ?backlist=%2fdepartments%2flibrary%2fevents%3fcurm%3d1%26cury%3d2027&widge
+ tId=3987
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[RWC] Kid Makers: Coding Club
+DTSTART;TZID=America/Los_Angeles:20270103T140000
+DTEND;TZID=America/Los_Angeles:20270103T150000
+DTSTAMP:20261202T113542Z
+UID:rwc_library-rwclib-event-102283@local-events
+DESCRIPTION:See event page: https://www.redwoodcity.org/Home/Components/Ca
+ lendar/Event/102283/2638?backlist=%2fdepartments%2flibrary%2fevents%3fcurm
+ %3d1%26cury%3d2027&widgetId=3987\n\nAges: All ages\nSource: https://www.re
+ dwoodcity.org/Home/Components/Calendar/Event/102283/2638?backlist=%2fdepar
+ tments%2flibrary%2fevents%3fcurm%3d1%26cury%3d2027&widgetId=3987\nLast syn
+ ced: 2026-12-02 03:35 PST
+LOCATION:Redwood City Public Library\, 1044 Middlefield Rd\, Redwood City
+ \, CA 94063
+URL:https://www.redwoodcity.org/Home/Components/Calendar/Event/102283/2638
+ ?backlist=%2fdepartments%2flibrary%2fevents%3fcurm%3d1%26cury%3d2027&widge
+ tId=3987
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[RWC] Cuentos y Cantos
+DTSTART;TZID=America/Los_Angeles:20270104T103000
+DTEND;TZID=America/Los_Angeles:20270104T113000
+DTSTAMP:20261202T113542Z
+UID:rwc_library-rwclib-event-102152@local-events
+DESCRIPTION:See event page: https://www.redwoodcity.org/Home/Components/Ca
+ lendar/Event/102152/2638?backlist=%2fdepartments%2flibrary%2fevents%3fcurm
+ %3d1%26cury%3d2027&widgetId=3987\n\nAges: All ages\nSource: https://www.re
+ dwoodcity.org/Home/Components/Calendar/Event/102152/2638?backlist=%2fdepar
+ tments%2flibrary%2fevents%3fcurm%3d1%26cury%3d2027&widgetId=3987\nLast syn
+ ced: 2026-12-02 03:35 PST
+LOCATION:Redwood City Public Library\, 1044 Middlefield Rd\, Redwood City
+ \, CA 94063
+URL:https://www.redwoodcity.org/Home/Components/Calendar/Event/102152/2638
+ ?backlist=%2fdepartments%2flibrary%2fevents%3fcurm%3d1%26cury%3d2027&widge
+ tId=3987
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[RWC] Creative Tuesdays
+DTSTART;TZID=America/Los_Angeles:20270105T153000
+DTEND;TZID=America/Los_Angeles:20270105T163000
+DTSTAMP:20261202T113542Z
+UID:rwc_library-rwclib-event-102030@local-events
+DESCRIPTION:See event page: https://www.redwoodcity.org/Home/Components/Ca
+ lendar/Event/102030/2638?backlist=%2fdepartments%2flibrary%2fevents%3fcurm
+ %3d1%26cury%3d2027&widgetId=3987\n\nAges: All ages\nSource: https://www.re
+ dwoodcity.org/Home/Components/Calendar/Event/102030/2638?backlist=%2fdepar
+ tments%2flibrary%2fevents%3fcurm%3d1%26cury%3d2027&widgetId=3987\nLast syn
+ ced: 2026-12-02 03:35 PST
+LOCATION:Redwood City Public Library\, 1044 Middlefield Rd\, Redwood City
+ \, CA 94063
+URL:https://www.redwoodcity.org/Home/Components/Calendar/Event/102030/2638
+ ?backlist=%2fdepartments%2flibrary%2fevents%3fcurm%3d1%26cury%3d2027&widge
+ tId=3987
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[RWC] LEGO Robotics Series @ Schaberg
+DTSTART;TZID=America/Los_Angeles:20270105T153000
+DTEND;TZID=America/Los_Angeles:20270105T163000
+DTSTAMP:20261202T113542Z
+UID:rwc_library-rwclib-event-102269@local-events
+DESCRIPTION:See event page: https://www.redwoodcity.org/Home/Components/Ca
+ lendar/Event/102269/2638?backlist=%2fdepartments%2flibrary%2fevents%3fcurm
+ %3d1%26cury%3d2027&widgetId=3987\n\nAges: All ages\nSource: https://www.re
+ dwoodcity.org/Home/Components/Calendar/Event/102269/2638?backlist=%2fdepar
+ tments%2flibrary%2fevents%3fcurm%3d1%26cury%3d2027&widgetId=3987\nLast syn
+ ced: 2026-12-02 03:35 PST
+LOCATION:Redwood City Public Library\, 1044 Middlefield Rd\, Redwood City
+ \, CA 94063
+URL:https://www.redwoodcity.org/Home/Components/Calendar/Event/102269/2638
+ ?backlist=%2fdepartments%2flibrary%2fevents%3fcurm%3d1%26cury%3d2027&widge
+ tId=3987
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[RWC] ESL Conversation Group
+DTSTART;TZID=America/Los_Angeles:20270105T170000
+DTEND;TZID=America/Los_Angeles:20270105T180000
+DTSTAMP:20261202T113542Z
+UID:rwc_library-rwclib-event-101426@local-events
+DESCRIPTION:See event page: https://www.redwoodcity.org/Home/Components/Ca
+ lendar/Event/101426/2638?backlist=%2fdepartments%2flibrary%2fevents%3fcurm
+ %3d1%26cury%3d2027&widgetId=3987\n\nAges: All ages\nSource: https://www.re
+ dwoodcity.org/Home/Components/Calendar/Event/101426/2638?backlist=%2fdepar
+ tments%2flibrary%2fevents%3fcurm%3d1%26cury%3d2027&widgetId=3987\nLast syn
+ ced: 2026-12-02 03:35 PST
+LOCATION:Redwood City Public Library\, 1044 Middlefield Rd\, Redwood City
+ \, CA 94063
+URL:https://www.redwoodcity.org/Home/Components/Calendar/Event/101426/2638
+ ?backlist=%2fdepartments%2flibrary%2fevents%3fcurm%3d1%26cury%3d2027&widge
+ tId=3987
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[RWC] Open Makers
+DTSTART;TZID=America/Los_Angeles:20270108T143000
+DTEND;TZID=America/Los_Angeles:20270108T153000
+DTSTAMP:20261202T113542Z
+UID:rwc_library-rwclib-event-101239@local-events
+DESCRIPTION:See event page: https://www.redwoodcity.org/Home/Components/Ca
+ lendar/Event/101239/2638?backlist=%2fdepartments%2flibrary%2fevents%3fcurm
+ %3d1%26cury%3d2027&widgetId=3987\n\nAges: All ages\nSource: https://www.re
+ dwoodcity.org/Home/Components/Calendar/Event/101239/2638?backlist=%2fdepar
+ tments%2flibrary%2fevents%3fcurm%3d1%26cury%3d2027&widgetId=3987\nLast syn
+ ced: 2026-12-02 03:35 PST
+LOCATION:Redwood City Public Library\, 1044 Middlefield Rd\, Redwood City
+ \, CA 94063
+URL:https://www.redwoodcity.org/Home/Components/Calendar/Event/101239/2638
+ ?backlist=%2fdepartments%2flibrary%2fevents%3fcurm%3d1%26cury%3d2027&widge
+ tId=3987
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[RWC] Kid Makers @ Redwood Shores
+DTSTART;TZID=America/Los_Angeles:20270109T110000
+DTEND;TZID=America/Los_Angeles:20270109T120000
+DTSTAMP:20261202T113542Z
+UID:rwc_library-rwclib-event-102449@local-events
+DESCRIPTION:See event page: https://www.redwoodcity.org/Home/Components/Ca
+ lendar/Event/102449/2638?backlist=%2fdepartments%2flibrary%2fevents%3fcurm
+ %3d1%26cury%3d2027&widgetId=3987\n\nAges: All ages\nSource: https://www.re
+ dwoodcity.org/Home/Components/Calendar/Event/102449/2638?backlist=%2fdepar
+ tments%2flibrary%2fevents%3fcurm%3d1%26cury%3d2027&widgetId=3987\nLast syn
+ ced: 2026-12-02 03:35 PST
+LOCATION:Redwood City Public Library\, 1044 Middlefield Rd\, Redwood City
+ \, CA 94063
+URL:https://www.redwoodcity.org/Home/Components/Calendar/Event/102449/2638
+ ?backlist=%2fdepartments%2flibrary%2fevents%3fcurm%3d1%26cury%3d2027&widge
+ tId=3987
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[RWC] Kid Makers: LEGO Robotics League
+DTSTART;TZID=America/Los_Angeles:20270110T123000
+DTEND;TZID=America/Los_Angeles:20270110T133000
+DTSTAMP:20261202T113542Z
+UID:rwc_library-rwclib-event-102282@local-events
+DESCRIPTION:See event page: https://www.redwoodcity.org/Home/Components/Ca
+ lendar/Event/102282/2638?backlist=%2fdepartments%2flibrary%2fevents%3fcurm
+ %3d1%26cury%3d2027&widgetId=3987\n\nAges: All ages\nSource: https://www.re
+ dwoodcity.org/Home/Components/Calendar/Event/102282/2638?backlist=%2fdepar
+ tments%2flibrary%2fevents%3fcurm%3d1%26cury%3d2027&widgetId=3987\nLast syn
+ ced: 2026-12-02 03:35 PST
+LOCATION:Redwood City Public Library\, 1044 Middlefield Rd\, Redwood City
+ \, CA 94063
+URL:https://www.redwoodcity.org/Home/Components/Calendar/Event/102282/2638
+ ?backlist=%2fdepartments%2flibrary%2fevents%3fcurm%3d1%26cury%3d2027&widge
+ tId=3987
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[RWC] Kid Makers: Coding Club
+DTSTART;TZID=America/Los_Angeles:20270110T140000
+DTEND;TZID=America/Los_Angeles:20270110T150000
+DTSTAMP:20261202T113542Z
+UID:rwc_library-rwclib-event-102262@local-events
+DESCRIPTION:See event page: https://www.redwoodcity.org/Home/Components/Ca
+ lendar/Event/102262/2638?backlist=%2fdepartments%2flibrary%2fevents%3fcurm
+ %3d1%26cury%3d2027&widgetId=3987\n\nAges: All ages\nSource: https://www.re
+ dwoodcity.org/Home/Components/Calendar/Event/102262/2638?backlist=%2fdepar
+ tments%2flibrary%2fevents%3fcurm%3d1%26cury%3d2027&widgetId=3987\nLast syn
+ ced: 2026-12-02 03:35 PST
+LOCATION:Redwood City Public Library\, 1044 Middlefield Rd\, Redwood City
+ \, CA 94063
+URL:https://www.redwoodcity.org/Home/Components/Calendar/Event/102262/2638
+ ?backlist=%2fdepartments%2flibrary%2fevents%3fcurm%3d1%26cury%3d2027&widge
+ tId=3987
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[RWC] Cuentos y Cantos
+DTSTART;TZID=America/Los_Angeles:20270111T103000
+DTEND;TZID=America/Los_Angeles:20270111T113000
+DTSTAMP:20261202T113542Z
+UID:rwc_library-rwclib-event-102226@local-events
+DESCRIPTION:See event page: https://www.redwoodcity.org/Home/Components/Ca
+ lendar/Event/102226/2638?backlist=%2fdepartments%2flibrary%2fevents%3fcurm
+ %3d1%26cury%3d2027&widgetId=3987\n\nAges: All ages\nSource: https://www.re
+ dwoodcity.org/Home/Components/Calendar/Event/102226/2638?backlist=%2fdepar
+ tments%2flibrary%2fevents%3fcurm%3d1%26cury%3d2027&widgetId=3987\nLast syn
+ ced: 2026-12-02 03:35 PST
+LOCATION:Redwood City Public Library\, 1044 Middlefield Rd\, Redwood City
+ \, CA 94063
+URL:https://www.redwoodcity.org/Home/Components/Calendar/Event/102226/2638
+ ?backlist=%2fdepartments%2flibrary%2fevents%3fcurm%3d1%26cury%3d2027&widge
+ tId=3987
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[RWC] Creative Tuesdays
+DTSTART;TZID=America/Los_Angeles:20270112T153000
+DTEND;TZID=America/Los_Angeles:20270112T163000
+DTSTAMP:20261202T113542Z
+UID:rwc_library-rwclib-event-102058@local-events
+DESCRIPTION:See event page: https://www.redwoodcity.org/Home/Components/Ca
+ lendar/Event/102058/2638?backlist=%2fdepartments%2flibrary%2fevents%3fcurm
+ %3d1%26cury%3d2027&widgetId=3987\n\nAges: All ages\nSource: https://www.re
+ dwoodcity.org/Home/Components/Calendar/Event/102058/2638?backlist=%2fdepar
+ tments%2flibrary%2fevents%3fcurm%3d1%26cury%3d2027&widgetId=3987\nLast syn
+ ced: 2026-12-02 03:35 PST
+LOCATION:Redwood City Public Library\, 1044 Middlefield Rd\, Redwood City
+ \, CA 94063
+URL:https://www.redwoodcity.org/Home/Components/Calendar/Event/102058/2638
+ ?backlist=%2fdepartments%2flibrary%2fevents%3fcurm%3d1%26cury%3d2027&widge
+ tId=3987
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[RWC] LEGO Robotics Series @ Schaberg
+DTSTART;TZID=America/Los_Angeles:20270112T153000
+DTEND;TZID=America/Los_Angeles:20270112T163000
+DTSTAMP:20261202T113542Z
+UID:rwc_library-rwclib-event-102268@local-events
+DESCRIPTION:See event page: https://www.redwoodcity.org/Home/Components/Ca
+ lendar/Event/102268/2638?backlist=%2fdepartments%2flibrary%2fevents%3fcurm
+ %3d1%26cury%3d2027&widgetId=3987\n\nAges: All ages\nSource: https://www.re
+ dwoodcity.org/Home/Components/Calendar/Event/102268/2638?backlist=%2fdepar
+ tments%2flibrary%2fevents%3fcurm%3d1%26cury%3d2027&widgetId=3987\nLast syn
+ ced: 2026-12-02 03:35 PST
+LOCATION:Redwood City Public Library\, 1044 Middlefield Rd\, Redwood City
+ \, CA 94063
+URL:https://www.redwoodcity.org/Home/Components/Calendar/Event/102268/2638
+ ?backlist=%2fdepartments%2flibrary%2fevents%3fcurm%3d1%26cury%3d2027&widge
+ tId=3987
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[RWC] ESL Conversation Group
+DTSTART;TZID=America/Los_Angeles:20270112T170000
+DTEND;TZID=America/Los_Angeles:20270112T180000
+DTSTAMP:20261202T113542Z
+UID:rwc_library-rwclib-event-101433@local-events
+DESCRIPTION:See event page: https://www.redwoodcity.org/Home/Components/Ca
+ lendar/Event/101433/2638?backlist=%2fdepartments%2flibrary%2fevents%3fcurm
+ %3d1%26cury%3d2027&widgetId=3987\n\nAges: All ages\nSource: https://www.re
+ dwoodcity.org/Home/Components/Calendar/Event/101433/2638?backlist=%2fdepar
+ tments%2flibrary%2fevents%3fcurm%3d1%26cury%3d2027&widgetId=3987\nLast syn
+ ced: 2026-12-02 03:35 PST
+LOCATION:Redwood City Public Library\, 1044 Middlefield Rd\, Redwood City
+ \, CA 94063
+URL:https://www.redwoodcity.org/Home/Components/Calendar/Event/101433/2638
+ ?backlist=%2fdepartments%2flibrary%2fevents%3fcurm%3d1%26cury%3d2027&widge
+ tId=3987
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[RWC] Drag Game Night
+DTSTART;TZID=America/Los_Angeles:20270113T181500
+DTEND;TZID=America/Los_Angeles:20270113T191500
+DTSTAMP:20261202T113542Z
+UID:rwc_library-rwclib-event-101607@local-events
+DESCRIPTION:See event page: https://www.redwoodcity.org/Home/Components/Ca
+ lendar/Event/101607/2638?backlist=%2fdepartments%2flibrary%2fevents%3fcurm
+ %3d1%26cury%3d2027&widgetId=3987\n\nAges: All ages\nSource: https://www.re
+ dwoodcity.org/Home/Components/Calendar/Event/101607/2638?backlist=%2fdepar
+ tments%2flibrary%2fevents%3fcurm%3d1%26cury%3d2027&widgetId=3987\nLast syn
+ ced: 2026-12-02 03:35 PST
+LOCATION:Redwood City Public Library\, 1044 Middlefield Rd\, Redwood City
+ \, CA 94063
+URL:https://www.redwoodcity.org/Home/Components/Calendar/Event/101607/2638
+ ?backlist=%2fdepartments%2flibrary%2fevents%3fcurm%3d1%26cury%3d2027&widge
+ tId=3987
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[RWC] Open Makers
+DTSTART;TZID=America/Los_Angeles:20270115T143000
+DTEND;TZID=America/Los_Angeles:20270115T153000
+DTSTAMP:20261202T113542Z
+UID:rwc_library-rwclib-event-101238@local-events
+DESCRIPTION:See event page: https://www.redwoodcity.org/Home/Components/Ca
+ lendar/Event/101238/2638?backlist=%2fdepartments%2flibrary%2fevents%3fcurm
+ %3d1%26cury%3d2027&widgetId=3987\n\nAges: All ages\nSource: https://www.re
+ dwoodcity.org/Home/Components/Calendar/Event/101238/2638?backlist=%2fdepar
+ tments%2flibrary%2fevents%3fcurm%3d1%26cury%3d2027&widgetId=3987\nLast syn
+ ced: 2026-12-02 03:35 PST
+LOCATION:Redwood City Public Library\, 1044 Middlefield Rd\, Redwood City
+ \, CA 94063
+URL:https://www.redwoodcity.org/Home/Components/Calendar/Event/101238/2638
+ ?backlist=%2fdepartments%2flibrary%2fevents%3fcurm%3d1%26cury%3d2027&widge
+ tId=3987
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[RWC] Super You! An Interactive Circus Comedy @ Redwood Shores
+DTSTART;TZID=America/Los_Angeles:20270116T110000
+DTEND;TZID=America/Los_Angeles:20270116T120000
+DTSTAMP:20261202T113542Z
+UID:rwc_library-rwclib-event-102445@local-events
+DESCRIPTION:See event page: https://www.redwoodcity.org/Home/Components/Ca
+ lendar/Event/102445/2638?backlist=%2fdepartments%2flibrary%2fevents%3fcurm
+ %3d1%26cury%3d2027&widgetId=3987\n\nAges: All ages\nSource: https://www.re
+ dwoodcity.org/Home/Components/Calendar/Event/102445/2638?backlist=%2fdepar
+ tments%2flibrary%2fevents%3fcurm%3d1%26cury%3d2027&widgetId=3987\nLast syn
+ ced: 2026-12-02 03:35 PST
+LOCATION:Redwood City Public Library\, 1044 Middlefield Rd\, Redwood City
+ \, CA 94063
+URL:https://www.redwoodcity.org/Home/Components/Calendar/Event/102445/2638
+ ?backlist=%2fdepartments%2flibrary%2fevents%3fcurm%3d1%26cury%3d2027&widge
+ tId=3987
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[RWC] Kid Makers @ Schaberg
+DTSTART;TZID=America/Los_Angeles:20270116T110000
+DTEND;TZID=America/Los_Angeles:20270116T120000
+DTSTAMP:20261202T113542Z
+UID:rwc_library-rwclib-event-102451@local-events
+DESCRIPTION:See event page: https://www.redwoodcity.org/Home/Components/Ca
+ lendar/Event/102451/2638?backlist=%2fdepartments%2flibrary%2fevents%3fcurm
+ %3d1%26cury%3d2027&widgetId=3987\n\nAges: All ages\nSource: https://www.re
+ dwoodcity.org/Home/Components/Calendar/Event/102451/2638?backlist=%2fdepar
+ tments%2flibrary%2fevents%3fcurm%3d1%26cury%3d2027&widgetId=3987\nLast syn
+ ced: 2026-12-02 03:35 PST
+LOCATION:Redwood City Public Library\, 1044 Middlefield Rd\, Redwood City
+ \, CA 94063
+URL:https://www.redwoodcity.org/Home/Components/Calendar/Event/102451/2638
+ ?backlist=%2fdepartments%2flibrary%2fevents%3fcurm%3d1%26cury%3d2027&widge
+ tId=3987
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[RWC] Kid Makers: LEGO Robotics League
+DTSTART;TZID=America/Los_Angeles:20270117T123000
+DTEND;TZID=America/Los_Angeles:20270117T133000
+DTSTAMP:20261202T113542Z
+UID:rwc_library-rwclib-event-102281@local-events
+DESCRIPTION:See event page: https://www.redwoodcity.org/Home/Components/Ca
+ lendar/Event/102281/2638?backlist=%2fdepartments%2flibrary%2fevents%3fcurm
+ %3d1%26cury%3d2027&widgetId=3987\n\nAges: All ages\nSource: https://www.re
+ dwoodcity.org/Home/Components/Calendar/Event/102281/2638?backlist=%2fdepar
+ tments%2flibrary%2fevents%3fcurm%3d1%26cury%3d2027&widgetId=3987\nLast syn
+ ced: 2026-12-02 03:35 PST
+LOCATION:Redwood City Public Library\, 1044 Middlefield Rd\, Redwood City
+ \, CA 94063
+URL:https://www.redwoodcity.org/Home/Components/Calendar/Event/102281/2638
+ ?backlist=%2fdepartments%2flibrary%2fevents%3fcurm%3d1%26cury%3d2027&widge
+ tId=3987
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[RWC] Kid Makers: Coding Club
+DTSTART;TZID=America/Los_Angeles:20270117T140000
+DTEND;TZID=America/Los_Angeles:20270117T150000
+DTSTAMP:20261202T113542Z
+UID:rwc_library-rwclib-event-102261@local-events
+DESCRIPTION:See event page: https://www.redwoodcity.org/Home/Components/Ca
+ lendar/Event/102261/2638?backlist=%2fdepartments%2flibrary%2fevents%3fcurm
+ %3d1%26cury%3d2027&widgetId=3987\n\nAges: All ages\nSource: https://www.re
+ dwoodcity.org/Home/Components/Calendar/Event/102261/2638?backlist=%2fdepar
+ tments%2flibrary%2fevents%3fcurm%3d1%26cury%3d2027&widgetId=3987\nLast syn
+ ced: 2026-12-02 03:35 PST
+LOCATION:Redwood City Public Library\, 1044 Middlefield Rd\, Redwood City
+ \, CA 94063
+URL:https://www.redwoodcity.org/Home/Components/Calendar/Event/102261/2638
+ ?backlist=%2fdepartments%2flibrary%2fevents%3fcurm%3d1%26cury%3d2027&widge
+ tId=3987
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[RWC] Creative Tuesdays
+DTSTART;TZID=America/Los_Angeles:20270119T153000
+DTEND;TZID=America/Los_Angeles:20270119T163000
+DTSTAMP:20261202T113542Z
+UID:rwc_library-rwclib-event-102064@local-events
+DESCRIPTION:See event page: https://www.redwoodcity.org/Home/Components/Ca
+ lendar/Event/102064/2638?backlist=%2fdepartments%2flibrary%2fevents%3fcurm
+ %3d1%26cury%3d2027&widgetId=3987\n\nAges: All ages\nSource: https://www.re
+ dwoodcity.org/Home/Components/Calendar/Event/102064/2638?backlist=%2fdepar
+ tments%2flibrary%2fevents%3fcurm%3d1%26cury%3d2027&widgetId=3987\nLast syn
+ ced: 2026-12-02 03:35 PST
+LOCATION:Redwood City Public Library\, 1044 Middlefield Rd\, Redwood City
+ \, CA 94063
+URL:https://www.redwoodcity.org/Home/Components/Calendar/Event/102064/2638
+ ?backlist=%2fdepartments%2flibrary%2fevents%3fcurm%3d1%26cury%3d2027&widge
+ tId=3987
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[RWC] LEGO Robotics Series @ Schaberg
+DTSTART;TZID=America/Los_Angeles:20270119T153000
+DTEND;TZID=America/Los_Angeles:20270119T163000
+DTSTAMP:20261202T113542Z
+UID:rwc_library-rwclib-event-102267@local-events
+DESCRIPTION:See event page: https://www.redwoodcity.org/Home/Components/Ca
+ lendar/Event/102267/2638?backlist=%2fdepartments%2flibrary%2fevents%3fcurm
+ %3d1%26cury%3d2027&widgetId=3987\n\nAges: All ages\nSource: https://www.re
+ dwoodcity.org/Home/Components/Calendar/Event/102267/2638?backlist=%2fdepar
+ tments%2flibrary%2fevents%3fcurm%3d1%26cury%3d2027&widgetId=3987\nLast syn
+ ced: 2026-12-02 03:35 PST
+LOCATION:Redwood City Public Library\, 1044 Middlefield Rd\, Redwood City
+ \, CA 94063
+URL:https://www.redwoodcity.org/Home/Components/Calendar/Event/102267/2638
+ ?backlist=%2fdepartments%2flibrary%2fevents%3fcurm%3d1%26cury%3d2027&widge
+ tId=3987
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[RWC] ESL Conversation Group
+DTSTART;TZID=America/Los_Angeles:20270119T170000
+DTEND;TZID=America/Los_Angeles:20270119T180000
+DTSTAMP:20261202T113542Z
+UID:rwc_library-rwclib-event-101432@local-events
+DESCRIPTION:See event page: https://www.redwoodcity.org/Home/Components/Ca
+ lendar/Event/101432/2638?backlist=%2fdepartments%2flibrary%2fevents%3fcurm
+ %3d1%26cury%3d2027&widgetId=3987\n\nAges: All ages\nSource: https://www.re
+ dwoodcity.org/Home/Components/Calendar/Event/101432/2638?backlist=%2fdepar
+ tments%2flibrary%2fevents%3fcurm%3d1%26cury%3d2027&widgetId=3987\nLast syn
+ ced: 2026-12-02 03:35 PST
+LOCATION:Redwood City Public Library\, 1044 Middlefield Rd\, Redwood City
+ \, CA 94063
+URL:https://www.redwoodcity.org/Home/Components/Calendar/Event/101432/2638
+ ?backlist=%2fdepartments%2flibrary%2fevents%3fcurm%3d1%26cury%3d2027&widge
+ tId=3987
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[RWC] Pivot Your Career with Phase2Careers - Part One
+DTSTART;TZID=America/Los_Angeles:20270119T180000
+DTEND;TZID=America/Los_Angeles:20270119T190000
+DTSTAMP:20261202T113542Z
+UID:rwc_library-rwclib-event-101660@local-events
+DESCRIPTION:See event page: https://www.redwoodcity.org/Home/Components/Ca
+ lendar/Event/101660/2638?backlist=%2fdepartments%2flibrary%2fevents%3fcurm
+ %3d1%26cury%3d2027&widgetId=3987\n\nAges: All ages\nSource: https://www.re
+ dwoodcity.org/Home/Components/Calendar/Event/101660/2638?backlist=%2fdepar
+ tments%2flibrary%2fevents%3fcurm%3d1%26cury%3d2027&widgetId=3987\nLast syn
+ ced: 2026-12-02 03:35 PST
+LOCATION:Redwood City Public Library\, 1044 Middlefield Rd\, Redwood City
+ \, CA 94063
+URL:https://www.redwoodcity.org/Home/Components/Calendar/Event/101660/2638
+ ?backlist=%2fdepartments%2flibrary%2fevents%3fcurm%3d1%26cury%3d2027&widge
+ tId=3987
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[RWC] Third Thursday Book Club
+DTSTART;TZID=America/Los_Angeles:20270121T180000
+DTEND;TZID=America/Los_Angeles:20270121T190000
+DTSTAMP:20261202T113542Z
+UID:rwc_library-rwclib-event-102097@local-events
+DESCRIPTION:See event page: https://www.redwoodcity.org/Home/Components/Ca
+ lendar/Event/102097/2638?backlist=%2fdepartments%2flibrary%2fevents%3fcurm
+ %3d1%26cury%3d2027&widgetId=3987\n\nAges: All ages\nSource: https://www.re
+ dwoodcity.org/Home/Components/Calendar/Event/102097/2638?backlist=%2fdepar
+ tments%2flibrary%2fevents%3fcurm%3d1%26cury%3d2027&widgetId=3987\nLast syn
+ ced: 2026-12-02 03:35 PST
+LOCATION:Redwood City Public Library\, 1044 Middlefield Rd\, Redwood City
+ \, CA 94063
+URL:https://www.redwoodcity.org/Home/Components/Calendar/Event/102097/2638
+ ?backlist=%2fdepartments%2flibrary%2fevents%3fcurm%3d1%26cury%3d2027&widge
+ tId=3987
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[RWC] Open Makers
+DTSTART;TZID=America/Los_Angeles:20270122T143000
+DTEND;TZID=America/Los_Angeles:20270122T153000
+DTSTAMP:20261202T113542Z
+UID:rwc_library-rwclib-event-101237@local-events
+DESCRIPTION:See event page: https://www.redwoodcity.org/Home/Components/Ca
+ lendar/Event/101237/2638?backlist=%2fdepartments%2flibrary%2fevents%3fcurm
+ %3d1%26cury%3d2027&widgetId=3987\n\nAges: All ages\nSource: https://www.re
+ dwoodcity.org/Home/Components/Calendar/Event/101237/2638?backlist=%2fdepar
+ tments%2flibrary%2fevents%3fcurm%3d1%26cury%3d2027&widgetId=3987\nLast syn
+ ced: 2026-12-02 03:35 PST
+LOCATION:Redwood City Public Library\, 1044 Middlefield Rd\, Redwood City
+ \, CA 94063
+URL:https://www.redwoodcity.org/Home/Components/Calendar/Event/101237/2638
+ ?backlist=%2fdepartments%2flibrary%2fevents%3fcurm%3d1%26cury%3d2027&widge
+ tId=3987
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[RWC] Seaside Story Hour with Marine Science Institute @ Redwood S
+ hores
+DTSTART;TZID=America/Los_Angeles:20270123T110000
+DTEND;TZID=America/Los_Angeles:20270123T120000
+DTSTAMP:20261202T113542Z
+UID:rwc_library-rwclib-event-97349@local-events
+DESCRIPTION:See event page: https://www.redwoodcity.org/Home/Components/Ca
+ lendar/Event/97349/2638?backlist=%2fdepartments%2flibrary%2fevents%3fcurm%
+ 3d1%26cury%3d2027&widgetId=3987\n\nAges: All ages\nSource: https://www.red
+ woodcity.org/Home/Components/Calendar/Event/97349/2638?backlist=%2fdepartm
+ ents%2flibrary%2fevents%3fcurm%3d1%26cury%3d2027&widgetId=3987\nLast synce
+ d: 2026-12-02 03:35 PST
+LOCATION:Redwood City Public Library\, 1044 Middlefield Rd\, Redwood City
+ \, CA 94063
+URL:https://www.redwoodcity.org/Home/Components/Calendar/Event/97349/2638?
+ backlist=%2fdepartments%2flibrary%2fevents%3fcurm%3d1%26cury%3d2027&widget
+ Id=3987
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[RWC] Feathered Friends: Create a Fluffy Feathered Friend
+DTSTART;TZID=America/Los_Angeles:20270123T130000
+DTEND;TZID=America/Los_Angeles:20270123T140000
+DTSTAMP:20261202T113542Z
+UID:rwc_library-rwclib-event-102020@local-events
+DESCRIPTION:See event page: https://www.redwoodcity.org/Home/Components/Ca
+ lendar/Event/102020/2638?backlist=%2fdepartments%2flibrary%2fevents%3fcurm
+ %3d1%26cury%3d2027&widgetId=3987\n\nAges: All ages\nSource: https://www.re
+ dwoodcity.org/Home/Components/Calendar/Event/102020/2638?backlist=%2fdepar
+ tments%2flibrary%2fevents%3fcurm%3d1%26cury%3d2027&widgetId=3987\nLast syn
+ ced: 2026-12-02 03:35 PST
+LOCATION:Redwood City Public Library\, 1044 Middlefield Rd\, Redwood City
+ \, CA 94063
+URL:https://www.redwoodcity.org/Home/Components/Calendar/Event/102020/2638
+ ?backlist=%2fdepartments%2flibrary%2fevents%3fcurm%3d1%26cury%3d2027&widge
+ tId=3987
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[RWC] Kid Makers: LEGO Robotics League
+DTSTART;TZID=America/Los_Angeles:20270124T123000
+DTEND;TZID=America/Los_Angeles:20270124T133000
+DTSTAMP:20261202T113542Z
+UID:rwc_library-rwclib-event-102280@local-events
+DESCRIPTION:See event page: https://www.redwoodcity.org/Home/Components/Ca
+ lendar/Event/102280/2638?backlist=%2fdepartments%2flibrary%2fevents%3fcurm
+ %3d1%26cury%3d2027&widgetId=3987\n\nAges: All ages\nSource: https://www.re
+ dwoodcity.org/Home/Components/Calendar/Event/102280/2638?backlist=%2fdepar
+ tments%2flibrary%2fevents%3fcurm%3d1%26cury%3d2027&widgetId=3987\nLast syn
+ ced: 2026-12-02 03:35 PST
+LOCATION:Redwood City Public Library\, 1044 Middlefield Rd\, Redwood City
+ \, CA 94063
+URL:https://www.redwoodcity.org/Home/Components/Calendar/Event/102280/2638
+ ?backlist=%2fdepartments%2flibrary%2fevents%3fcurm%3d1%26cury%3d2027&widge
+ tId=3987
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[RWC] Kid Makers: Coding Club
+DTSTART;TZID=America/Los_Angeles:20270124T140000
+DTEND;TZID=America/Los_Angeles:20270124T150000
+DTSTAMP:20261202T113542Z
+UID:rwc_library-rwclib-event-102260@local-events
+DESCRIPTION:See event page: https://www.redwoodcity.org/Home/Components/Ca
+ lendar/Event/102260/2638?backlist=%2fdepartments%2flibrary%2fevents%3fcurm
+ %3d1%26cury%3d2027&widgetId=3987\n\nAges: All ages\nSource: https://www.re
+ dwoodcity.org/Home/Components/Calendar/Event/102260/2638?backlist=%2fdepar
+ tments%2flibrary%2fevents%3fcurm%3d1%26cury%3d2027&widgetId=3987\nLast syn
+ ced: 2026-12-02 03:35 PST
+LOCATION:Redwood City Public Library\, 1044 Middlefield Rd\, Redwood City
+ \, CA 94063
+URL:https://www.redwoodcity.org/Home/Components/Calendar/Event/102260/2638
+ ?backlist=%2fdepartments%2flibrary%2fevents%3fcurm%3d1%26cury%3d2027&widge
+ tId=3987
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[RWC] Cuentos y Cantos
+DTSTART;TZID=America/Los_Angeles:20270125T103000
+DTEND;TZID=America/Los_Angeles:20270125T113000
+DTSTAMP:20261202T113542Z
+UID:rwc_library-rwclib-event-102224@local-events
+DESCRIPTION:See event page: https://www.redwoodcity.org/Home/Components/Ca
+ lendar/Event/102224/2638?backlist=%2fdepartments%2flibrary%2fevents%3fcurm
+ %3d1%26cury%3d2027&widgetId=3987\n\nAges: All ages\nSource: https://www.re
+ dwoodcity.org/Home/Components/Calendar/Event/102224/2638?backlist=%2fdepar
+ tments%2flibrary%2fevents%3fcurm%3d1%26cury%3d2027&widgetId=3987\nLast syn
+ ced: 2026-12-02 03:35 PST
+LOCATION:Redwood City Public Library\, 1044 Middlefield Rd\, Redwood City
+ \, CA 94063
+URL:https://www.redwoodcity.org/Home/Components/Calendar/Event/102224/2638
+ ?backlist=%2fdepartments%2flibrary%2fevents%3fcurm%3d1%26cury%3d2027&widge
+ tId=3987
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[RWC] Pivot Your Career with Phase2 Careers - Part Two
+DTSTART;TZID=America/Los_Angeles:20270125T180000
+DTEND;TZID=America/Los_Angeles:20270125T190000
+DTSTAMP:20261202T113542Z
+UID:rwc_library-rwclib-event-101659@local-events
+DESCRIPTION:See event page: https://www.redwoodcity.org/Home/Components/Ca
+ lendar/Event/101659/2638?backlist=%2fdepartments%2flibrary%2fevents%3fcurm
+ %3d1%26cury%3d2027&widgetId=3987\n\nAges: All ages\nSource: https://www.re
+ dwoodcity.org/Home/Components/Calendar/Event/101659/2638?backlist=%2fdepar
+ tments%2flibrary%2fevents%3fcurm%3d1%26cury%3d2027&widgetId=3987\nLast syn
+ ced: 2026-12-02 03:35 PST
+LOCATION:Redwood City Public Library\, 1044 Middlefield Rd\, Redwood City
+ \, CA 94063
+URL:https://www.redwoodcity.org/Home/Components/Calendar/Event/101659/2638
+ ?backlist=%2fdepartments%2flibrary%2fevents%3fcurm%3d1%26cury%3d2027&widge
+ tId=3987
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[RWC] Stories in the Park - Magical Bridge
+DTSTART;TZID=America/Los_Angeles:20270126T100000
+DTEND;TZID=America/Los_Angeles:20270126T110000
+DTSTAMP:20261202T113542Z
+UID:rwc_library-rwclib-event-102265@local-events
+DESCRIPTION:See event page: https://www.redwoodcity.org/Home/Components/Ca
+ lendar/Event/102265/2638?backlist=%2fdepartments%2flibrary%2fevents%3fcurm
+ %3d1%26cury%3d2027&widgetId=3987\n\nAges: All ages\nSource: https://www.re
+ dwoodcity.org/Home/Components/Calendar/Event/102265/2638?backlist=%2fdepar
+ tments%2flibrary%2fevents%3fcurm%3d1%26cury%3d2027&widgetId=3987\nLast syn
+ ced: 2026-12-02 03:35 PST
+LOCATION:Redwood City Public Library\, 1044 Middlefield Rd\, Redwood City
+ \, CA 94063
+URL:https://www.redwoodcity.org/Home/Components/Calendar/Event/102265/2638
+ ?backlist=%2fdepartments%2flibrary%2fevents%3fcurm%3d1%26cury%3d2027&widge
+ tId=3987
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[RWC] Creative Tuesdays
+DTSTART;TZID=America/Los_Angeles:20270126T153000
+DTEND;TZID=America/Los_Angeles:20270126T163000
+DTSTAMP:20261202T113542Z
+UID:rwc_library-rwclib-event-102087@local-events
+DESCRIPTION:See event page: https://www.redwoodcity.org/Home/Components/Ca
+ lendar/Event/102087/2638?backlist=%2fdepartments%2flibrary%2fevents%3fcurm
+ %3d1%26cury%3d2027&widgetId=3987\n\nAges: All ages\nSource: https://www.re
+ dwoodcity.org/Home/Components/Calendar/Event/102087/2638?backlist=%2fdepar
+ tments%2flibrary%2fevents%3fcurm%3d1%26cury%3d2027&widgetId=3987\nLast syn
+ ced: 2026-12-02 03:35 PST
+LOCATION:Redwood City Public Library\, 1044 Middlefield Rd\, Redwood City
+ \, CA 94063
+URL:https://www.redwoodcity.org/Home/Components/Calendar/Event/102087/2638
+ ?backlist=%2fdepartments%2flibrary%2fevents%3fcurm%3d1%26cury%3d2027&widge
+ tId=3987
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[RWC] LEGO Robotics Series @ Schaberg
+DTSTART;TZID=America/Los_Angeles:20270126T153000
+DTEND;TZID=America/Los_Angeles:20270126T163000
+DTSTAMP:20261202T113542Z
+UID:rwc_library-rwclib-event-102266@local-events
+DESCRIPTION:See event page: https://www.redwoodcity.org/Home/Components/Ca
+ lendar/Event/102266/2638?backlist=%2fdepartments%2flibrary%2fevents%3fcurm
+ %3d1%26cury%3d2027&widgetId=3987\n\nAges: All ages\nSource: https://www.re
+ dwoodcity.org/Home/Components/Calendar/Event/102266/2638?backlist=%2fdepar
+ tments%2flibrary%2fevents%3fcurm%3d1%26cury%3d2027&widgetId=3987\nLast syn
+ ced: 2026-12-02 03:35 PST
+LOCATION:Redwood City Public Library\, 1044 Middlefield Rd\, Redwood City
+ \, CA 94063
+URL:https://www.redwoodcity.org/Home/Components/Calendar/Event/102266/2638
+ ?backlist=%2fdepartments%2flibrary%2fevents%3fcurm%3d1%26cury%3d2027&widge
+ tId=3987
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[RWC] ESL Conversation Group
+DTSTART;TZID=America/Los_Angeles:20270126T170000
+DTEND;TZID=America/Los_Angeles:20270126T180000
+DTSTAMP:20261202T113542Z
+UID:rwc_library-rwclib-event-101431@local-events
+DESCRIPTION:See event page: https://www.redwoodcity.org/Home/Components/Ca
+ lendar/Event/101431/2638?backlist=%2fdepartments%2flibrary%2fevents%3fcurm
+ %3d1%26cury%3d2027&widgetId=3987\n\nAges: All ages\nSource: https://www.re
+ dwoodcity.org/Home/Components/Calendar/Event/101431/2638?backlist=%2fdepar
+ tments%2flibrary%2fevents%3fcurm%3d1%26cury%3d2027&widgetId=3987\nLast syn
+ ced: 2026-12-02 03:35 PST
+LOCATION:Redwood City Public Library\, 1044 Middlefield Rd\, Redwood City
+ \, CA 94063
+URL:https://www.redwoodcity.org/Home/Components/Calendar/Event/101431/2638
+ ?backlist=%2fdepartments%2flibrary%2fevents%3fcurm%3d1%26cury%3d2027&widge
+ tId=3987
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[RWC] Open Makers
+DTSTART;TZID=America/Los_Angeles:20270129T143000
+DTEND;TZID=America/Los_Angeles:20270129T153000
+DTSTAMP:20261202T113542Z
+UID:rwc_library-rwclib-event-101236@local-events
+DESCRIPTION:See event page: https://www.redwoodcity.org/Home/Components/Ca
+ lendar/Event/101236/2638?backlist=%2fdepartments%2flibrary%2fevents%3fcurm
+ %3d1%26cury%3d2027&widgetId=3987\n\nAges: All ages\nSource: https://www.re
+ dwoodcity.org/Home/Components/Calendar/Event/101236/2638?backlist=%2fdepar
+ tments%2flibrary%2fevents%3fcurm%3d1%26cury%3d2027&widgetId=3987\nLast syn
+ ced: 2026-12-02 03:35 PST
+LOCATION:Redwood City Public Library\, 1044 Middlefield Rd\, Redwood City
+ \, CA 94063
+URL:https://www.redwoodcity.org/Home/Components/Calendar/Event/101236/2638
+ ?backlist=%2fdepartments%2flibrary%2fevents%3fcurm%3d1%26cury%3d2027&widge
+ tId=3987
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[RWC] Friends Children's Book Sale
+DTSTART;TZID=America/Los_Angeles:20270130T100000
+DTEND;TZID=America/Los_Angeles:20270130T110000
+DTSTAMP:20261202T113542Z
+UID:rwc_library-rwclib-event-101610@local-events
+DESCRIPTION:See event page: https://www.redwoodcity.org/Home/Components/Ca
+ lendar/Event/101610/2638?backlist=%2fdepartments%2flibrary%2fevents%3fcurm
+ %3d1%26cury%3d2027&widgetId=3987\n\nAges: All ages\nSource: https://www.re
+ dwoodcity.org/Home/Components/Calendar/Event/101610/2638?backlist=%2fdepar
+ tments%2flibrary%2fevents%3fcurm%3d1%26cury%3d2027&widgetId=3987\nLast syn
+ ced: 2026-12-02 03:35 PST
+LOCATION:Redwood City Public Library\, 1044 Middlefield Rd\, Redwood City
+ \, CA 94063
+URL:https://www.redwoodcity.org/Home/Components/Calendar/Event/101610/2638
+ ?backlist=%2fdepartments%2flibrary%2fevents%3fcurm%3d1%26cury%3d2027&widge
+ tId=3987
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[RWC] Kid Makers: LEGO Robotics League
+DTSTART;TZID=America/Los_Angeles:20270131T123000
+DTEND;TZID=America/Los_Angeles:20270131T133000
+DTSTAMP:20261202T113542Z
+UID:rwc_library-rwclib-event-102279@local-events
+DESCRIPTION:See event page: https://www.redwoodcity.org/Home/Components/Ca
+ lendar/Event/102279/2638?backlist=%2fdepartments%2flibrary%2fevents%3fcurm
+ %3d1%26cury%3d2027&widgetId=3987\n\nAges: All ages\nSource: https://www.re
+ dwoodcity.org/Home/Components/Calendar/Event/102279/2638?backlist=%2fdepar
+ tments%2flibrary%2fevents%3fcurm%3d1%26cury%3d2027&widgetId=3987\nLast syn
+ ced: 2026-12-02 03:35 PST
+LOCATION:Redwood City Public Library\, 1044 Middlefield Rd\, Redwood City
+ \, CA 94063
+URL:https://www.redwoodcity.org/Home/Components/Calendar/Event/102279/2638
+ ?backlist=%2fdepartments%2flibrary%2fevents%3fcurm%3d1%26cury%3d2027&widge
+ tId=3987
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[RWC] Kid Makers: Coding Club
+DTSTART;TZID=America/Los_Angeles:20270131T140000
+DTEND;TZID=America/Los_Angeles:20270131T150000
+DTSTAMP:20261202T113542Z
+UID:rwc_library-rwclib-event-102292@local-events
+DESCRIPTION:See event page: https://www.redwoodcity.org/Home/Components/Ca
+ lendar/Event/102292/2638?backlist=%2fdepartments%2flibrary%2fevents%3fcurm
+ %3d1%26cury%3d2027&widgetId=3987\n\nAges: All ages\nSource: https://www.re
+ dwoodcity.org/Home/Components/Calendar/Event/102292/2638?backlist=%2fdepar
+ tments%2flibrary%2fevents%3fcurm%3d1%26cury%3d2027&widgetId=3987\nLast syn
+ ced: 2026-12-02 03:35 PST
+LOCATION:Redwood City Public Library\, 1044 Middlefield Rd\, Redwood City
+ \, CA 94063
+URL:https://www.redwoodcity.org/Home/Components/Calendar/Event/102292/2638
+ ?backlist=%2fdepartments%2flibrary%2fevents%3fcurm%3d1%26cury%3d2027&widge
+ tId=3987
 END:VEVENT
 END:VCALENDAR
