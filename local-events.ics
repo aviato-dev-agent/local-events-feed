@@ -8,28 +8,24 @@ X-WR-CALNAME:Local Events
 X-PUBLISHED-TTL:PT1H
 X-WR-TIMEZONE:America/Los_Angeles
 BEGIN:VEVENT
-SUMMARY:[ATH] Lunar New Year Teacup: Lucky Goats & Plum Blossoms
-DTSTART;TZID=America/Los_Angeles:20270130T153000
-DTEND;TZID=America/Los_Angeles:20270130T163000
-DTSTAMP:20261217T181403Z
-UID:smcl-6aef6fb4ebad2200454b0e64@local-events
-DESCRIPTION:Learn simple Chinese painting techniques to create adorable lu
- cky goats and plum blossoms\, then bring your artwork to life on a traditi
- onal Gongfu teacup. Discover the auspicious meanings behind these Lunar Ne
- w Year symbols and take home your own hand-painted teacup—a unique celeb
- ration of art\, culture\, and good fortune.\n\nSpace is limited\, and regi
- stration is required. Registration will open on Saturday\, January 9 at 6:
- 00 PM.\n\nAges: 12-18\nRegistration: required\nSource: https://smcl.biblio
- commons.com/events/6aef6fb4ebad2200454b0e64\nLast synced: 2026-12-17 10:14
-  PST
+SUMMARY:[ATH] Winter Wooden Birds
+DTSTART;TZID=America/Los_Angeles:20270106T160000
+DTEND;TZID=America/Los_Angeles:20270106T170000
+DTSTAMP:20261218T180001Z
+UID:smcl-6b252258a2cc91003a574f44@local-events
+DESCRIPTION:Tweety Tweety All the Way! Flap on over to the library for a 
+ wintery craft. Kids will create their own feathered friends and add a litt
+ le cheer to the season. No registration required\, as supplies last.\n\nAg
+ es: 6-11\, 12-18\nRegistration: required\nSource: https://smcl.bibliocommo
+ ns.com/events/6b252258a2cc91003a574f44\nLast synced: 2026-12-18 10:00 PST
 LOCATION:Atherton Library\, 2 Dinkelspiel Station Ln\, Atherton\, CA 94027
-URL:https://smcl.bibliocommons.com/events/6aef6fb4ebad2200454b0e64
+URL:https://smcl.bibliocommons.com/events/6b252258a2cc91003a574f44
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[ATH] STEAM Team: Calming Bracelets
 DTSTART;TZID=America/Los_Angeles:20261228T160000
 DTEND;TZID=America/Los_Angeles:20261228T170000
-DTSTAMP:20261217T181403Z
+DTSTAMP:20261218T180001Z
 UID:smcl-6afcd591e5605400508cfb22@local-events
 DESCRIPTION:Today\, we'll be scientists\, engineers\, and beyond! Join us 
  at the library on the fourth Monday of every month for a new STEAM activit
@@ -38,7 +34,7 @@ DESCRIPTION:Today\, we'll be scientists\, engineers\, and beyond! Join us
  bes impact on your mood! No registration\; supplies are available while su
  pplies last.\n\nAges: 6-11\, 12-18\nRegistration: required\nSource: https:
  //smcl.bibliocommons.com/events/6afcd591e5605400508cfb22\nLast synced: 202
- 6-12-17 10:14 PST
+ 6-12-18 10:00 PST
 LOCATION:Atherton Library\, 2 Dinkelspiel Station Ln\, Atherton\, CA 94027
 URL:https://smcl.bibliocommons.com/events/6afcd591e5605400508cfb22
 END:VEVENT
@@ -46,7 +42,7 @@ BEGIN:VEVENT
 SUMMARY:[ATH] Pokémon Club
 DTSTART;TZID=America/Los_Angeles:20270504T160000
 DTEND;TZID=America/Los_Angeles:20270504T170000
-DTSTAMP:20261217T181403Z
+DTSTAMP:20261218T180001Z
 UID:smcl-6b1c692916b9173d3a5aae64@local-events
 DESCRIPTION:Gotta catch 'em all! Join us in the Atherton Makerspace for Po
  kémon Club. Come hang out with other Pokémon enthusiasts at Pokémon Cl
@@ -56,7 +52,7 @@ DESCRIPTION:Gotta catch 'em all! Join us in the Atherton Makerspace for Po
   game will be provided by the library. Pokémon Club will maintain a no-t
  rading policy during club sessions.\n\nAges: 6-11\, 12-18\nRegistration: n
  one\nSource: https://smcl.bibliocommons.com/events/6b1c692916b9173d3a5aae6
- 4\nLast synced: 2026-12-17 10:14 PST
+ 4\nLast synced: 2026-12-18 10:00 PST
 LOCATION:Atherton Library\, 2 Dinkelspiel Station Ln\, Atherton\, CA 94027
 URL:https://smcl.bibliocommons.com/events/6b1c692916b9173d3a5aae64
 END:VEVENT
@@ -64,7 +60,7 @@ BEGIN:VEVENT
 SUMMARY:[ATH] Pokémon Club
 DTSTART;TZID=America/Los_Angeles:20270202T160000
 DTEND;TZID=America/Los_Angeles:20270202T170000
-DTSTAMP:20261217T181403Z
+DTSTAMP:20261218T180001Z
 UID:smcl-6b1c692916b9173d3a5aae61@local-events
 DESCRIPTION:Gotta catch 'em all! Join us in the Atherton Makerspace for Po
  kémon Club. Come hang out with other Pokémon enthusiasts at Pokémon Cl
@@ -74,7 +70,7 @@ DESCRIPTION:Gotta catch 'em all! Join us in the Atherton Makerspace for Po
   game will be provided by the library. Pokémon Club will maintain a no-t
  rading policy during club sessions.\n\nAges: 6-11\, 12-18\nRegistration: n
  one\nSource: https://smcl.bibliocommons.com/events/6b1c692916b9173d3a5aae6
- 1\nLast synced: 2026-12-17 10:14 PST
+ 1\nLast synced: 2026-12-18 10:00 PST
 LOCATION:Atherton Library\, 2 Dinkelspiel Station Ln\, Atherton\, CA 94027
 URL:https://smcl.bibliocommons.com/events/6b1c692916b9173d3a5aae61
 END:VEVENT
@@ -82,14 +78,14 @@ BEGIN:VEVENT
 SUMMARY:[ATH] Lego Club
 DTSTART;TZID=America/Los_Angeles:20261223T160000
 DTEND;TZID=America/Los_Angeles:20261223T170000
-DTSTAMP:20261217T181403Z
+DTSTAMP:20261218T180001Z
 UID:smcl-6afcd4fce14c170074ff4e43@local-events
 DESCRIPTION:Join us for LEGO Club! Relax for the afternoon and flex your c
  reativity and architectural skills by building with LEGOs. Play on your ow
  n terms or try out one of our building challenges and see what you can cre
  ate in an hour!\n\nAges: 6-11\, 12-18\nRegistration: none\nSource: https:/
  /smcl.bibliocommons.com/events/6afcd4fce14c170074ff4e43\nLast synced: 2026
- -12-17 10:14 PST
+ -12-18 10:00 PST
 LOCATION:Atherton Library\, 2 Dinkelspiel Station Ln\, Atherton\, CA 94027
 URL:https://smcl.bibliocommons.com/events/6afcd4fce14c170074ff4e43
 END:VEVENT
@@ -97,7 +93,7 @@ BEGIN:VEVENT
 SUMMARY:[ATH] Our Place in Space\, a Planetarium Dome Experience
 DTSTART;TZID=America/Los_Angeles:20270209T160000
 DTEND;TZID=America/Los_Angeles:20270209T170000
-DTSTAMP:20261217T181403Z
+DTSTAMP:20261218T180001Z
 UID:smcl-6b203c6ebc2a230033572e19@local-events
 DESCRIPTION:Starting from the library\, we'll embark on an expansive journ
  ey\, flying back to explore humanity's place in space. Our stops will incl
@@ -109,7 +105,7 @@ DESCRIPTION:Starting from the library\, we'll embark on an expansive journ
  repeated throughout the one-hour program. First come\, first served\, as s
  pace may be limited.\n\nAges: 6-11\, 12-18\nRegistration: none\nSource: ht
  tps://smcl.bibliocommons.com/events/6b203c6ebc2a230033572e19\nLast synced:
-  2026-12-17 10:14 PST
+  2026-12-18 10:00 PST
 LOCATION:Atherton Library\, 2 Dinkelspiel Station Ln\, Atherton\, CA 94027
 URL:https://smcl.bibliocommons.com/events/6b203c6ebc2a230033572e19
 END:VEVENT
@@ -117,7 +113,7 @@ BEGIN:VEVENT
 SUMMARY:[ATH] Pokémon Club
 DTSTART;TZID=America/Los_Angeles:20270302T160000
 DTEND;TZID=America/Los_Angeles:20270302T170000
-DTSTAMP:20261217T181403Z
+DTSTAMP:20261218T180001Z
 UID:smcl-6b1c692916b9173d3a5aae62@local-events
 DESCRIPTION:Gotta catch 'em all! Join us in the Atherton Makerspace for Po
  kémon Club. Come hang out with other Pokémon enthusiasts at Pokémon Cl
@@ -127,7 +123,7 @@ DESCRIPTION:Gotta catch 'em all! Join us in the Atherton Makerspace for Po
   game will be provided by the library. Pokémon Club will maintain a no-t
  rading policy during club sessions.\n\nAges: 6-11\, 12-18\nRegistration: n
  one\nSource: https://smcl.bibliocommons.com/events/6b1c692916b9173d3a5aae6
- 2\nLast synced: 2026-12-17 10:14 PST
+ 2\nLast synced: 2026-12-18 10:00 PST
 LOCATION:Atherton Library\, 2 Dinkelspiel Station Ln\, Atherton\, CA 94027
 URL:https://smcl.bibliocommons.com/events/6b1c692916b9173d3a5aae62
 END:VEVENT
@@ -135,7 +131,7 @@ BEGIN:VEVENT
 SUMMARY:[ATH] Pokémon Club
 DTSTART;TZID=America/Los_Angeles:20270105T160000
 DTEND;TZID=America/Los_Angeles:20270105T170000
-DTSTAMP:20261217T181403Z
+DTSTAMP:20261218T180001Z
 UID:smcl-6b1c692916b9173d3a5aae60@local-events
 DESCRIPTION:Gotta catch 'em all! Join us in the Atherton Makerspace for Po
  kémon Club. Come hang out with other Pokémon enthusiasts at Pokémon Cl
@@ -145,7 +141,7 @@ DESCRIPTION:Gotta catch 'em all! Join us in the Atherton Makerspace for Po
   game will be provided by the library. Pokémon Club will maintain a no-t
  rading policy during club sessions.\n\nAges: 6-11\, 12-18\nRegistration: n
  one\nSource: https://smcl.bibliocommons.com/events/6b1c692916b9173d3a5aae6
- 0\nLast synced: 2026-12-17 10:14 PST
+ 0\nLast synced: 2026-12-18 10:00 PST
 LOCATION:Atherton Library\, 2 Dinkelspiel Station Ln\, Atherton\, CA 94027
 URL:https://smcl.bibliocommons.com/events/6b1c692916b9173d3a5aae60
 END:VEVENT
@@ -153,7 +149,7 @@ BEGIN:VEVENT
 SUMMARY:[ATH] Intro to Robotics and Circuitry With Team 5940 BREAD
 DTSTART;TZID=America/Los_Angeles:20270213T143000
 DTEND;TZID=America/Los_Angeles:20270213T160000
-DTSTAMP:20261217T181403Z
+DTSTAMP:20261218T180001Z
 UID:smcl-6b008170d164f314d93cff25@local-events
 DESCRIPTION:Join award-winning high school and robotics group Team 5940 BR
  EAD as they demonstrate the foundations of robotics and circuitry. This ha
@@ -161,7 +157,7 @@ DESCRIPTION:Join award-winning high school and robotics group Team 5940 BR
  circuits. \n\n\nThis program is limited to the first 15 participants. Onli
  ne Registration is required.\n\nAges: 6-11\, 12-18\nRegistration: required
  \nSource: https://smcl.bibliocommons.com/events/6b008170d164f314d93cff25\n
- Last synced: 2026-12-17 10:14 PST
+ Last synced: 2026-12-18 10:00 PST
 LOCATION:Atherton Library\, 2 Dinkelspiel Station Ln\, Atherton\, CA 94027
 URL:https://smcl.bibliocommons.com/events/6b008170d164f314d93cff25
 END:VEVENT
@@ -169,13 +165,13 @@ BEGIN:VEVENT
 SUMMARY:[ATH] Corky Friends
 DTSTART;TZID=America/Los_Angeles:20261229T160000
 DTEND;TZID=America/Los_Angeles:20261229T170000
-DTSTAMP:20261217T181403Z
+DTSTAMP:20261218T180001Z
 UID:smcl-6b0744f20eac0c00dc335032@local-events
 DESCRIPTION:Join us in the Atherton Makerspace and stretch your imaginatio
  n with a fun craft! This week\, we’ll be using upcycling corks to make s
  ome cute and corky friends. No registration required\, as supplies last.\n
  \nAges: 6-11\, 12-18\nRegistration: none\nSource: https://smcl.bibliocommo
- ns.com/events/6b0744f20eac0c00dc335032\nLast synced: 2026-12-17 10:14 PST
+ ns.com/events/6b0744f20eac0c00dc335032\nLast synced: 2026-12-18 10:00 PST
 LOCATION:Atherton Library\, 2 Dinkelspiel Station Ln\, Atherton\, CA 94027
 URL:https://smcl.bibliocommons.com/events/6b0744f20eac0c00dc335032
 END:VEVENT
@@ -183,22 +179,41 @@ BEGIN:VEVENT
 SUMMARY:[ATH] “Gingerbread” Houses
 DTSTART;TZID=America/Los_Angeles:20261222T160000
 DTEND;TZID=America/Los_Angeles:20261222T170000
-DTSTAMP:20261217T181403Z
+DTSTAMP:20261218T180001Z
 UID:smcl-6b0744d30eac0c00dc33502c@local-events
 DESCRIPTION:Join us in the Atherton Makerspace\, for some fun paper crafti
  ng! This week\, we’ll be building and decorating our own mini paper ging
  erbread houses as inspired by Hansel and Gretel.\n\n No registration requi
  red\, as supplies last.\n\nAges: 6-11\, 12-18\nRegistration: none\nSource:
   https://smcl.bibliocommons.com/events/6b0744d30eac0c00dc33502c\nLast sync
- ed: 2026-12-17 10:14 PST
+ ed: 2026-12-18 10:00 PST
 LOCATION:Atherton Library\, 2 Dinkelspiel Station Ln\, Atherton\, CA 94027
 URL:https://smcl.bibliocommons.com/events/6b0744d30eac0c00dc33502c
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[ATH] Gear Up! Designing for a Purpose
+DTSTART;TZID=America/Los_Angeles:20270123T133000
+DTEND;TZID=America/Los_Angeles:20270123T153000
+DTSTAMP:20261218T180001Z
+UID:smcl-6b245053bc2a23003357f5c6@local-events
+DESCRIPTION:Join us for a hands-on exploration of robotics and the design 
+ thinking process! We will be learning how to interview\, brainstorm\, and 
+ make as we build solutions to real problems we find in the world around us
+ . Participants will practice hands-on engineering and learn what it's like
+  to compete in the FIRST Robotics Competition (FRC). Walk away with your v
+ ery own prototype and a newfound excitement for engineering! Program hoste
+ d by members of Gatorbotics\, Castilleja High School 's competitive roboti
+ cs team.\n\nAges: 6-11\nRegistration: required\nSource: https://smcl.bibli
+ ocommons.com/events/6b245053bc2a23003357f5c6\nLast synced: 2026-12-18 10:0
+ 0 PST
+LOCATION:Atherton Library\, 2 Dinkelspiel Station Ln\, Atherton\, CA 94027
+URL:https://smcl.bibliocommons.com/events/6b245053bc2a23003357f5c6
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[ATH] Art Nook: Felt Bound Notebooks
 DTSTART;TZID=America/Los_Angeles:20261221T160000
 DTEND;TZID=America/Los_Angeles:20261221T170000
-DTSTAMP:20261217T181403Z
+DTSTAMP:20261218T180001Z
 UID:smcl-6b000c2b6aae8314dad98ad3@local-events
 DESCRIPTION:Join us as we create notebooks together from scratch! Make you
  r book any shape you want\, whether it's a traditional square\, a circle\,
@@ -206,7 +221,7 @@ DESCRIPTION:Join us as we create notebooks together from scratch! Make you
  your drawings\, sketches\, and notes as you go about your adventurous days
  . No registration required\, as supplies last.\n\nAges: 6-11\nRegistration
  : none\nSource: https://smcl.bibliocommons.com/events/6b000c2b6aae8314dad9
- 8ad3\nLast synced: 2026-12-17 10:14 PST
+ 8ad3\nLast synced: 2026-12-18 10:00 PST
 LOCATION:Atherton Library\, 2 Dinkelspiel Station Ln\, Atherton\, CA 94027
 URL:https://smcl.bibliocommons.com/events/6b000c2b6aae8314dad98ad3
 END:VEVENT
@@ -214,15 +229,15 @@ BEGIN:VEVENT
 SUMMARY:[ATH] STEAM Team: Light Up Fireflies
 DTSTART;TZID=America/Los_Angeles:20270125T160000
 DTEND;TZID=America/Los_Angeles:20270125T170000
-DTSTAMP:20261217T181403Z
+DTSTAMP:20261218T180001Z
 UID:smcl-6b203ad8a2cc91003a566a7f@local-events
 DESCRIPTION:Today\, we'll be scientists\, engineers\, and beyond! Join us 
  at the library on the fourth Monday of every month for a new STEAM activit
  y for you to explore. This time\, we’ll be transforming plastic eggs int
  o fireflies that can light up inside! No registration\, as supplies last.
  \n\nAges: 6-11\, 12-18\nRegistration: required\nSource: https://smcl.bibli
- ocommons.com/events/6b203ad8a2cc91003a566a7f\nLast synced: 2026-12-17 10:1
- 4 PST
+ ocommons.com/events/6b203ad8a2cc91003a566a7f\nLast synced: 2026-12-18 10:0
+ 0 PST
 LOCATION:Atherton Library\, 2 Dinkelspiel Station Ln\, Atherton\, CA 94027
 URL:https://smcl.bibliocommons.com/events/6b203ad8a2cc91003a566a7f
 END:VEVENT
@@ -230,7 +245,7 @@ BEGIN:VEVENT
 SUMMARY:[ATH] Teen Hangout: Vision Board Journal
 DTSTART;TZID=America/Los_Angeles:20270104T180000
 DTEND;TZID=America/Los_Angeles:20270104T190000
-DTSTAMP:20261217T181403Z
+DTSTAMP:20261218T180001Z
 UID:smcl-6b2036fb821b6e002c1267ff@local-events
 DESCRIPTION:Held on the first open Monday of every month\, each Teen Hango
  ut session features a new theme with art projects\, music\, snacks\, and c
@@ -240,7 +255,7 @@ DESCRIPTION:Held on the first open Monday of every month\, each Teen Hango
  year\, make memories with friends\, or just add a bit of joy to your plann
  ing spaces. \n\nNo registration required\, as supplies last.\n\nAges: 12-
  18\nRegistration: none\nSource: https://smcl.bibliocommons.com/events/6b20
- 36fb821b6e002c1267ff\nLast synced: 2026-12-17 10:14 PST
+ 36fb821b6e002c1267ff\nLast synced: 2026-12-18 10:00 PST
 LOCATION:Atherton Library\, 2 Dinkelspiel Station Ln\, Atherton\, CA 94027
 URL:https://smcl.bibliocommons.com/events/6b2036fb821b6e002c1267ff
 END:VEVENT
@@ -248,7 +263,7 @@ BEGIN:VEVENT
 SUMMARY:[ATH] Paws for Tales
 DTSTART;TZID=America/Los_Angeles:20270401T170000
 DTEND;TZID=America/Los_Angeles:20270401T180000
-DTSTAMP:20261217T181403Z
+DTSTAMP:20261218T180001Z
 UID:smcl-6b188bb1f73c4c0284f5eb45@local-events
 DESCRIPTION:Do you have a reluctant reader? Sign your child up for a sessi
  on to practice reading with a therapy dog at the library.\n\nStudies show 
@@ -261,7 +276,7 @@ DESCRIPTION:Do you have a reluctant reader? Sign your child up for a sessi
   your 10-minute slot at smcl.org/pawsfortales! We do our best to accommoda
  te drop-ins whenever possible\, so feel free to stop by!\n\nAges: 6-11\nRe
  gistration: none\nSource: https://smcl.bibliocommons.com/events/6b188bb1f7
- 3c4c0284f5eb45\nLast synced: 2026-12-17 10:14 PST
+ 3c4c0284f5eb45\nLast synced: 2026-12-18 10:00 PST
 LOCATION:Atherton Library\, 2 Dinkelspiel Station Ln\, Atherton\, CA 94027
 URL:https://smcl.bibliocommons.com/events/6b188bb1f73c4c0284f5eb45
 END:VEVENT
@@ -269,13 +284,13 @@ BEGIN:VEVENT
 SUMMARY:[ATH] Crafternoon: Any Color Sock Snowmen
 DTSTART;TZID=America/Los_Angeles:20270112T160000
 DTEND;TZID=America/Los_Angeles:20270112T170000
-DTSTAMP:20261217T181403Z
+DTSTAMP:20261218T180001Z
 UID:smcl-6b1c6ce616b9173d3a5aaf15@local-events
 DESCRIPTION:Join us as we use our imagination and creativity to make art! 
  Today\, we’ll be transforming colorful socks into easy and equally color
  ful stuffie snowmen. No registration required\, as supplies last.\n\nAges:
   6-11\, 12-18\nRegistration: required\nSource: https://smcl.bibliocommons.
- com/events/6b1c6ce616b9173d3a5aaf15\nLast synced: 2026-12-17 10:14 PST
+ com/events/6b1c6ce616b9173d3a5aaf15\nLast synced: 2026-12-18 10:00 PST
 LOCATION:Atherton Library\, 2 Dinkelspiel Station Ln\, Atherton\, CA 94027
 URL:https://smcl.bibliocommons.com/events/6b1c6ce616b9173d3a5aaf15
 END:VEVENT
@@ -283,13 +298,13 @@ BEGIN:VEVENT
 SUMMARY:[ATH] Art Nook: Colorful Cotton Ball Bottles
 DTSTART;TZID=America/Los_Angeles:20270104T160000
 DTEND;TZID=America/Los_Angeles:20270104T170000
-DTSTAMP:20261217T181403Z
+DTSTAMP:20261218T180001Z
 UID:smcl-6b1c6864cc30623a212fea6c@local-events
 DESCRIPTION:Make a colorful\, fluffy rainbow in a bottle! Join us as we dy
  e cotton balls with food coloring and fill up mini-sized bottles to create
   softly textured upcycled art. No registration required\, as supplies last
  .\n\nAges: 6-11\nRegistration: none\nSource: https://smcl.bibliocommons.co
- m/events/6b1c6864cc30623a212fea6c\nLast synced: 2026-12-17 10:14 PST
+ m/events/6b1c6864cc30623a212fea6c\nLast synced: 2026-12-18 10:00 PST
 LOCATION:Atherton Library\, 2 Dinkelspiel Station Ln\, Atherton\, CA 94027
 URL:https://smcl.bibliocommons.com/events/6b1c6864cc30623a212fea6c
 END:VEVENT
@@ -297,7 +312,7 @@ BEGIN:VEVENT
 SUMMARY:[ATH] Paws for Tales
 DTSTART;TZID=America/Los_Angeles:20270204T170000
 DTEND;TZID=America/Los_Angeles:20270204T180000
-DTSTAMP:20261217T181403Z
+DTSTAMP:20261218T180001Z
 UID:smcl-6b188bb1f73c4c0284f5eb43@local-events
 DESCRIPTION:Do you have a reluctant reader? Sign your child up for a sessi
  on to practice reading with a therapy dog at the library.\n\nStudies show 
@@ -310,7 +325,7 @@ DESCRIPTION:Do you have a reluctant reader? Sign your child up for a sessi
   your 10-minute slot at smcl.org/pawsfortales! We do our best to accommoda
  te drop-ins whenever possible\, so feel free to stop by!\n\nAges: 6-11\nRe
  gistration: none\nSource: https://smcl.bibliocommons.com/events/6b188bb1f7
- 3c4c0284f5eb43\nLast synced: 2026-12-17 10:14 PST
+ 3c4c0284f5eb43\nLast synced: 2026-12-18 10:00 PST
 LOCATION:Atherton Library\, 2 Dinkelspiel Station Ln\, Atherton\, CA 94027
 URL:https://smcl.bibliocommons.com/events/6b188bb1f73c4c0284f5eb43
 END:VEVENT
@@ -318,7 +333,7 @@ BEGIN:VEVENT
 SUMMARY:[ATH] Watercolor Wellness
 DTSTART;TZID=America/Los_Angeles:20261230T160000
 DTEND;TZID=America/Los_Angeles:20261230T170000
-DTSTAMP:20261217T181403Z
+DTSTAMP:20261218T180001Z
 UID:smcl-6afd6214899b6100331478d3@local-events
 DESCRIPTION:Join us for a relaxing watercolor session! We will vary the th
  emes each month\, with different subjects\, and we will even have display 
@@ -326,7 +341,7 @@ DESCRIPTION:Join us for a relaxing watercolor session! We will vary the th
  anquil and therapeutic activity while exercising your creativity. All ages
   are welcome to join this drop-in event.\n\nAges: 6-11\, 12-18\nRegistrati
  on: none\nSource: https://smcl.bibliocommons.com/events/6afd6214899b610033
- 1478d3\nLast synced: 2026-12-17 10:14 PST
+ 1478d3\nLast synced: 2026-12-18 10:00 PST
 LOCATION:Atherton Library\, 2 Dinkelspiel Station Ln\, Atherton\, CA 94027
 URL:https://smcl.bibliocommons.com/events/6afd6214899b6100331478d3
 END:VEVENT
@@ -334,7 +349,7 @@ BEGIN:VEVENT
 SUMMARY:[ATH] Pokémon Club
 DTSTART;TZID=America/Los_Angeles:20270406T160000
 DTEND;TZID=America/Los_Angeles:20270406T170000
-DTSTAMP:20261217T181403Z
+DTSTAMP:20261218T180001Z
 UID:smcl-6b1c692916b9173d3a5aae63@local-events
 DESCRIPTION:Gotta catch 'em all! Join us in the Atherton Makerspace for Po
  kémon Club. Come hang out with other Pokémon enthusiasts at Pokémon Cl
@@ -344,7 +359,7 @@ DESCRIPTION:Gotta catch 'em all! Join us in the Atherton Makerspace for Po
   game will be provided by the library. Pokémon Club will maintain a no-t
  rading policy during club sessions.\n\nAges: 6-11\, 12-18\nRegistration: n
  one\nSource: https://smcl.bibliocommons.com/events/6b1c692916b9173d3a5aae6
- 3\nLast synced: 2026-12-17 10:14 PST
+ 3\nLast synced: 2026-12-18 10:00 PST
 LOCATION:Atherton Library\, 2 Dinkelspiel Station Ln\, Atherton\, CA 94027
 URL:https://smcl.bibliocommons.com/events/6b1c692916b9173d3a5aae63
 END:VEVENT
@@ -352,7 +367,7 @@ BEGIN:VEVENT
 SUMMARY:[ATH] Paws for Tales
 DTSTART;TZID=America/Los_Angeles:20270107T170000
 DTEND;TZID=America/Los_Angeles:20270107T180000
-DTSTAMP:20261217T181403Z
+DTSTAMP:20261218T180001Z
 UID:smcl-6b188bb1f73c4c0284f5eb42@local-events
 DESCRIPTION:Do you have a reluctant reader? Sign your child up for a sessi
  on to practice reading with a therapy dog at the library.\n\nStudies show 
@@ -365,7 +380,7 @@ DESCRIPTION:Do you have a reluctant reader? Sign your child up for a sessi
   your 10-minute slot at smcl.org/pawsfortales! We do our best to accommoda
  te drop-ins whenever possible\, so feel free to stop by!\n\nAges: 6-11\nRe
  gistration: none\nSource: https://smcl.bibliocommons.com/events/6b188bb1f7
- 3c4c0284f5eb42\nLast synced: 2026-12-17 10:14 PST
+ 3c4c0284f5eb42\nLast synced: 2026-12-18 10:00 PST
 LOCATION:Atherton Library\, 2 Dinkelspiel Station Ln\, Atherton\, CA 94027
 URL:https://smcl.bibliocommons.com/events/6b188bb1f73c4c0284f5eb42
 END:VEVENT
@@ -373,7 +388,7 @@ BEGIN:VEVENT
 SUMMARY:[ATH] Jr. Sewing Machine Basics: Straight Stitches (Ages 6-18)
 DTSTART;TZID=America/Los_Angeles:20270119T160000
 DTEND;TZID=America/Los_Angeles:20270119T170000
-DTSTAMP:20261217T181403Z
+DTSTAMP:20261218T180001Z
 UID:smcl-6b2037cba2cc91003a566905@local-events
 DESCRIPTION:Are you ready to dive into the wonderful world of sewing? Join
   us in the Atherton Makerspace every third Tuesday of the month for Jr. Se
@@ -386,7 +401,7 @@ DESCRIPTION:Are you ready to dive into the wonderful world of sewing? Join
  terials will be provided. Space is limited\, so be sure to sign up here or
   ask a staff member for assistance with registration.\n\nAges: 6-11\, 12-1
  8\nRegistration: required\nSource: https://smcl.bibliocommons.com/events/6
- b2037cba2cc91003a566905\nLast synced: 2026-12-17 10:14 PST
+ b2037cba2cc91003a566905\nLast synced: 2026-12-18 10:00 PST
 LOCATION:Atherton Library\, 2 Dinkelspiel Station Ln\, Atherton\, CA 94027
 URL:https://smcl.bibliocommons.com/events/6b2037cba2cc91003a566905
 END:VEVENT
@@ -394,7 +409,7 @@ BEGIN:VEVENT
 SUMMARY:[ATH] The Great Winter Puzzle Race
 DTSTART;TZID=America/Los_Angeles:20261219T143000
 DTEND;TZID=America/Los_Angeles:20261219T160000
-DTSTAMP:20261217T181403Z
+DTSTAMP:20261218T180001Z
 UID:smcl-6afcd3c0e14c170074ff4ddd@local-events
 DESCRIPTION:The first team to complete their puzzle wins! Gather up a team
   of up to four members and get ready to put your dexterity to the test. Th
@@ -405,42 +420,21 @@ DESCRIPTION:The first team to complete their puzzle wins! Gather up a team
  tion is only needed for 1 person per team\, so if you’re teaming up with
   more than one fellow puzzler\, you only need to register once!\n\nAges: 6
  -11\, 12-18\nRegistration: required\nSource: https://smcl.bibliocommons.co
- m/events/6afcd3c0e14c170074ff4ddd\nLast synced: 2026-12-17 10:14 PST
+ m/events/6afcd3c0e14c170074ff4ddd\nLast synced: 2026-12-18 10:00 PST
 LOCATION:Atherton Library\, 2 Dinkelspiel Station Ln\, Atherton\, CA 94027
 URL:https://smcl.bibliocommons.com/events/6afcd3c0e14c170074ff4ddd
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[ATH] Reading Buddies Club: Fairy Tales
-DTSTART;TZID=America/Los_Angeles:20261217T160000
-DTEND;TZID=America/Los_Angeles:20261217T170000
-DTSTAMP:20261217T181403Z
-UID:smcl-6afca9ee08e64c003ab92551@local-events
-DESCRIPTION:Join us for a casual and fun kids' reading club\, where you ca
- n bring the books to us! We'll focus on a new theme each month\, with game
- s\, crafts\, and of course lots of extra books for you to explore and prac
- tice reading at your own pace in a supportive environment. Whether you're 
- a seasoned bookworm or just starting to explore new stories\, all are welc
- ome to join! \n\nThis month\, we'll be exploring fairy tales and magic\, i
- ncluding making take-home kits to grow your own crystals. Bring your favor
- ite book from home that makes you think of this month's theme\, share your
-  favorite parts with your fellow reading club friends\, and earn your Read
- ing Buddies Badge! No registration required\, as supplies last for the cra
- ft.\n\nAges: 6-11\nRegistration: none\nSource: https://smcl.bibliocommons.
- com/events/6afca9ee08e64c003ab92551\nLast synced: 2026-12-17 10:14 PST
-LOCATION:Atherton Library\, 2 Dinkelspiel Station Ln\, Atherton\, CA 94027
-URL:https://smcl.bibliocommons.com/events/6afca9ee08e64c003ab92551
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[ATH] The Taproot Collective: Why Can't I Just Do It?  - The Scien
  ce of Follow-Through
 DTSTART;TZID=America/Los_Angeles:20270119T130000
 DTEND;TZID=America/Los_Angeles:20270119T140000
-DTSTAMP:20261217T181403Z
+DTSTAMP:20261218T180001Z
 UID:smcl-6af359b19b955d531f7e77c6@local-events
 DESCRIPTION:A brain-based look at procrastination and motivation\, with pr
  actical strategies for getting started and following through.\n\nAges: 12-
  18\nRegistration: required\nSource: https://smcl.bibliocommons.com/events/
- 6af359b19b955d531f7e77c6\nLast synced: 2026-12-17 10:14 PST
+ 6af359b19b955d531f7e77c6\nLast synced: 2026-12-18 10:00 PST
 LOCATION:Atherton Library\, 2 Dinkelspiel Station Ln\, Atherton\, CA 94027
 URL:https://smcl.bibliocommons.com/events/6af359b19b955d531f7e77c6
 END:VEVENT
@@ -448,7 +442,7 @@ BEGIN:VEVENT
 SUMMARY:[ATH] Reading Buddies Club: New Year Makers
 DTSTART;TZID=America/Los_Angeles:20270128T160000
 DTEND;TZID=America/Los_Angeles:20270128T170000
-DTSTAMP:20261217T181403Z
+DTSTAMP:20261218T180001Z
 UID:smcl-6b203b9412cb5700450eab28@local-events
 DESCRIPTION:Join us for a casual and fun kids' reading club\, where you ca
  n bring the books to us! We'll focus on a new theme each month\, with game
@@ -461,8 +455,8 @@ DESCRIPTION:Join us for a casual and fun kids' reading club\, where you ca
  \, share your favorite parts with your fellow reading club friends\, and e
  arn your Reading Buddies Badge! No registration required\, as supplies las
  t for the craft.\n\nAges: 6-11\nRegistration: none\nSource: https://smcl.b
- ibliocommons.com/events/6b203b9412cb5700450eab28\nLast synced: 2026-12-17 
- 10:14 PST
+ ibliocommons.com/events/6b203b9412cb5700450eab28\nLast synced: 2026-12-18 
+ 10:00 PST
 LOCATION:Atherton Library\, 2 Dinkelspiel Station Ln\, Atherton\, CA 94027
 URL:https://smcl.bibliocommons.com/events/6b203b9412cb5700450eab28
 END:VEVENT
@@ -470,7 +464,7 @@ BEGIN:VEVENT
 SUMMARY:[ATH] Paws for Tales
 DTSTART;TZID=America/Los_Angeles:20270304T170000
 DTEND;TZID=America/Los_Angeles:20270304T180000
-DTSTAMP:20261217T181403Z
+DTSTAMP:20261218T180001Z
 UID:smcl-6b188bb1f73c4c0284f5eb44@local-events
 DESCRIPTION:Do you have a reluctant reader? Sign your child up for a sessi
  on to practice reading with a therapy dog at the library.\n\nStudies show 
@@ -483,7 +477,7 @@ DESCRIPTION:Do you have a reluctant reader? Sign your child up for a sessi
   your 10-minute slot at smcl.org/pawsfortales! We do our best to accommoda
  te drop-ins whenever possible\, so feel free to stop by!\n\nAges: 6-11\nRe
  gistration: none\nSource: https://smcl.bibliocommons.com/events/6b188bb1f7
- 3c4c0284f5eb44\nLast synced: 2026-12-17 10:14 PST
+ 3c4c0284f5eb44\nLast synced: 2026-12-18 10:00 PST
 LOCATION:Atherton Library\, 2 Dinkelspiel Station Ln\, Atherton\, CA 94027
 URL:https://smcl.bibliocommons.com/events/6b188bb1f73c4c0284f5eb44
 END:VEVENT
@@ -491,7 +485,7 @@ BEGIN:VEVENT
 SUMMARY:[ATH] DIY Year of the Sheep Pom Pom Keychain
 DTSTART;TZID=America/Los_Angeles:20270111T180000
 DTEND;TZID=America/Los_Angeles:20270111T190000
-DTSTAMP:20261217T181403Z
+DTSTAMP:20261218T180001Z
 UID:smcl-6b1c6c741fec783a22f280be@local-events
 DESCRIPTION:Learn how to make a pom pom using a pom pom maker and transfor
  m it into a cute sheep. Turn your pom pom sheep into a keychain or necklac
@@ -504,7 +498,7 @@ DESCRIPTION:Learn how to make a pom pom using a pom pom maker and transfor
  \nThis program is intended for middle and high school students. Space is 
  limited\, so please register here to reserve your spot.\n\nAges: 12-18\nRe
  gistration: required\nSource: https://smcl.bibliocommons.com/events/6b1c6c
- 741fec783a22f280be\nLast synced: 2026-12-17 10:14 PST
+ 741fec783a22f280be\nLast synced: 2026-12-18 10:00 PST
 LOCATION:Atherton Library\, 2 Dinkelspiel Station Ln\, Atherton\, CA 94027
 URL:https://smcl.bibliocommons.com/events/6b1c6c741fec783a22f280be
 END:VEVENT
@@ -512,7 +506,7 @@ BEGIN:VEVENT
 SUMMARY:[ATH] Foundational AI Literacy Workshop for Families
 DTSTART;TZID=America/Los_Angeles:20270206T143000
 DTEND;TZID=America/Los_Angeles:20270206T151500
-DTSTAMP:20261217T181403Z
+DTSTAMP:20261218T180001Z
 UID:smcl-6b203c36821b6e002c1269fa@local-events
 DESCRIPTION:Join author Stephanie Chang for an interactive workshop design
  ed to help families understand how AI works\, how it has evolved over time
@@ -528,15 +522,33 @@ DESCRIPTION:Join author Stephanie Chang for an interactive workshop design
  s ages 10-12 with a caregiver. First come\, first served\, with room for u
  p to 25 participants.\n\nAges: 6-11\, 12-18\nRegistration: required\nSourc
  e: https://smcl.bibliocommons.com/events/6b203c36821b6e002c1269fa\nLast sy
- nced: 2026-12-17 10:14 PST
+ nced: 2026-12-18 10:00 PST
 LOCATION:Atherton Library\, 2 Dinkelspiel Station Ln\, Atherton\, CA 94027
 URL:https://smcl.bibliocommons.com/events/6b203c36821b6e002c1269fa
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[ATH] Lunar New Year Teacup: Lucky Goats & Plum Blossoms
+DTSTART;TZID=America/Los_Angeles:20270130T153000
+DTEND;TZID=America/Los_Angeles:20270130T163000
+DTSTAMP:20261218T180001Z
+UID:smcl-6aef6fb4ebad2200454b0e64@local-events
+DESCRIPTION:Learn simple Chinese painting techniques to create adorable lu
+ cky goats and plum blossoms\, then bring your artwork to life on a traditi
+ onal Gongfu teacup. Discover the auspicious meanings behind these Lunar Ne
+ w Year symbols and take home your own hand-painted teacup—a unique celeb
+ ration of art\, culture\, and good fortune.\n\nSpace is limited\, and regi
+ stration is required. Registration will open on Saturday\, January 9 at 6:
+ 00 PM.\n\nAges: 12-18\nRegistration: required\nSource: https://smcl.biblio
+ commons.com/events/6aef6fb4ebad2200454b0e64\nLast synced: 2026-12-18 10:00
+  PST
+LOCATION:Atherton Library\, 2 Dinkelspiel Station Ln\, Atherton\, CA 94027
+URL:https://smcl.bibliocommons.com/events/6aef6fb4ebad2200454b0e64
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[SM] Winter Bird Count Hike
 DTSTART;TZID=America/Los_Angeles:20261218T093000
 DTEND;TZID=America/Los_Angeles:20261218T110000
-DTSTAMP:20261217T181403Z
+DTSTAMP:20261218T180001Z
 UID:curiodyssey-10000827@local-events
 DESCRIPTION:@ 			\n			\n							\n		\n			\n\n\n\n\nBundle up and discover w
  ho’s spending the winter in the baylands right outside our doors. Join C
@@ -550,7 +562,7 @@ DESCRIPTION:@ 			\n			\n							\n		\n			\n\n\n\n\nBundle up and discover w
  \, including the exact meeting location and what to bring\, will be shared
   upon registration.\n\nPlease note that parking is managed by San Mateo Co
  unty Parks\, and…\n\nAges: Family / kids\nSource: https://curiodyssey.or
- g/event/winter-bird-count-hike/2026-12-18/\nLast synced: 2026-12-17 10:14 
+ g/event/winter-bird-count-hike/2026-12-18/\nLast synced: 2026-12-18 10:00 
  PST
 LOCATION:CuriOdyssey\, 1651 Coyote Point Dr\, San Mateo\, CA 94401
 URL:https://curiodyssey.org/event/winter-bird-count-hike/2026-12-18/
@@ -559,7 +571,7 @@ BEGIN:VEVENT
 SUMMARY:[SM] New Year’s Eve General Admission Hours
 DTSTART;TZID=America/Los_Angeles:20261231T093000
 DTEND;TZID=America/Los_Angeles:20261231T150000
-DTSTAMP:20261217T181403Z
+DTSTAMP:20261218T180001Z
 UID:curiodyssey-10000821@local-events
 DESCRIPTION:@ 			\n			\n							\n		\n			\n\n\n\n\n\n\n\n\n		\n\n\n\n\n\n	
  \n		\n	\n\n\n\n\n	\n		\n			\n				\n					\n						\n	\n	\n\n						\n							A
@@ -569,7 +581,7 @@ DESCRIPTION:@ 			\n			\n							\n		\n			\n\n\n\n\n\n\n\n\n		\n\n\n\n\n\n
  			\n										Outlook 365									\n								\n															\n									
  \n										Outlook Live\n\nAges: Family / kids\nSource: https://curiodyss
  ey.org/event/new-years-eve-general-admission-hours/2026-12-31/\nLast synce
- d: 2026-12-17 10:14 PST
+ d: 2026-12-18 10:00 PST
 LOCATION:CuriOdyssey\, 1651 Coyote Point Dr\, San Mateo\, CA 94401
 URL:https://curiodyssey.org/event/new-years-eve-general-admission-hours/20
  26-12-31/
@@ -578,7 +590,7 @@ BEGIN:VEVENT
 SUMMARY:[SM] Winter Bird Count Hike
 DTSTART;TZID=America/Los_Angeles:20270104T143000
 DTEND;TZID=America/Los_Angeles:20270104T160000
-DTSTAMP:20261217T181403Z
+DTSTAMP:20261218T180001Z
 UID:curiodyssey-10000828@local-events
 DESCRIPTION:@ 			\n			\n							\n		\n			\n\n\n\n\nBundle up and discover w
  ho’s spending the winter in the baylands right outside our doors. Join C
@@ -592,36 +604,16 @@ DESCRIPTION:@ 			\n			\n							\n		\n			\n\n\n\n\nBundle up and discover w
  \, including the exact meeting location and what to bring\, will be shared
   upon registration.\n\nPlease note that parking is managed by San Mateo Co
  unty Parks\, and…\n\nAges: Family / kids\nSource: https://curiodyssey.or
- g/event/winter-bird-count-hike/2027-01-04/\nLast synced: 2026-12-17 10:14 
+ g/event/winter-bird-count-hike/2027-01-04/\nLast synced: 2026-12-18 10:00 
  PST
 LOCATION:CuriOdyssey\, 1651 Coyote Point Dr\, San Mateo\, CA 94401
 URL:https://curiodyssey.org/event/winter-bird-count-hike/2027-01-04/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[SM] Sensory Sunday
-DTSTART;TZID=America/Los_Angeles:20270117T140000
-DTEND;TZID=America/Los_Angeles:20270117T170000
-DTSTAMP:20261217T181403Z
-UID:curiodyssey-10000729@local-events
-DESCRIPTION:@ 			\n			\n							\n		\n			\n\n\n\n\nSensory Sunday is an eve
- nt for visitors with sensory sensitivities.\n\nPreregistration is required
-  for Sensory Sunday. \n\n\n\n				Note: $6 vehicle entrance fee\n	\n\n\n\n
- \n\n	\n		\n	\n\n\n\n\n	\n		\n			\n				\n					\n						\n	\n	\n\n						\n			
- 				Add to calendar						\n						\n	\n\n					\n					\n						\n												
- 			\n									\n										Google Calendar									\n								\n												
- 			\n									\n										iCalendar									\n								\n															\n	
- 								\n										Outlook 365									\n								\n															\n					
- 				\n										Outlook Live\n\nAges: Family / kids\nSource: https://curio
- dyssey.org/event/sensory-sunday-10/2027-01-17/\nLast synced: 2026-12-17 10
- :14 PST
-LOCATION:CuriOdyssey\, 1651 Coyote Point Dr\, San Mateo\, CA 94401
-URL:https://curiodyssey.org/event/sensory-sunday-10/2027-01-17/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:[SM] Open Martin Luther King\, Jr. Day
 DTSTART;TZID=America/Los_Angeles:20270118T093000
 DTEND;TZID=America/Los_Angeles:20270118T163000
-DTSTAMP:20261217T181403Z
+DTSTAMP:20261218T180001Z
 UID:curiodyssey-10000795@local-events
 DESCRIPTION:@ 			\n			\n							\n		\n			\n\n\n\n\n\n\n\n\n		\n\n\n\n\n\n	
  \n		\n	\n\n\n\n\n	\n		\n			\n				\n					\n						\n	\n	\n\n						\n							A
@@ -631,7 +623,7 @@ DESCRIPTION:@ 			\n			\n							\n		\n			\n\n\n\n\n\n\n\n\n		\n\n\n\n\n\n
  			\n										Outlook 365									\n								\n															\n									
  \n										Outlook Live\n\nAges: Family / kids\nSource: https://curiodyss
  ey.org/event/open-martin-luther-king-jr-day/2027-01-18/\nLast synced: 2026
- -12-17 10:14 PST
+ -12-18 10:00 PST
 LOCATION:CuriOdyssey\, 1651 Coyote Point Dr\, San Mateo\, CA 94401
 URL:https://curiodyssey.org/event/open-martin-luther-king-jr-day/2027-01-1
  8/
@@ -640,7 +632,7 @@ BEGIN:VEVENT
 SUMMARY:[SM] First Friday Nights
 DTSTART;TZID=America/Los_Angeles:20270205T163000
 DTEND;TZID=America/Los_Angeles:20270205T200000
-DTSTAMP:20261217T181403Z
+DTSTAMP:20261218T180001Z
 UID:curiodyssey-10000736@local-events
 DESCRIPTION:@ 			\n			\n							\n		\n			\n\n\n\n\nOn the first Friday of e
  very month\, from 4:30 pm until 8 pm\, parents and kids celebrate together
@@ -651,15 +643,34 @@ DESCRIPTION:@ 			\n			\n							\n		\n			\n\n\n\n\nOn the first Friday of e
  			\n									\n										Outlook 365									\n								\n															
  \n									\n										Outlook Live\n\nAges: Family / kids\nSource: https:
  //curiodyssey.org/event/first-friday-nights-24/2027-02-05/\nLast synced: 2
- 026-12-17 10:14 PST
+ 026-12-18 10:00 PST
 LOCATION:CuriOdyssey\, 1651 Coyote Point Dr\, San Mateo\, CA 94401
 URL:https://curiodyssey.org/event/first-friday-nights-24/2027-02-05/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[SM] Sensory Sunday
+DTSTART;TZID=America/Los_Angeles:20270207T133000
+DTEND;TZID=America/Los_Angeles:20270207T163000
+DTSTAMP:20261218T180001Z
+UID:curiodyssey-41661@local-events
+DESCRIPTION:@ 			\n			\n							\n		\n			\n\n\n\n\nSensory Sunday is an eve
+ nt for visitors with sensory sensitivities.\n\nPreregistration is required
+  for Sensory Sunday. \n\n\n\n				Note: $6 vehicle entrance fee\n	\n\n\n\n
+ \n\n	\n		\n	\n\n\n\n\n	\n		\n			\n				\n					\n						\n	\n	\n\n						\n			
+ 				Add to calendar						\n						\n	\n\n					\n					\n						\n												
+ 			\n									\n										Google Calendar									\n								\n												
+ 			\n									\n										iCalendar									\n								\n															\n	
+ 								\n										Outlook 365									\n								\n															\n					
+ 				\n										Outlook Live\n\nAges: Family / kids\nSource: https://curio
+ dyssey.org/event/sensory-sunday-11/\nLast synced: 2026-12-18 10:00 PST
+LOCATION:CuriOdyssey\, 1651 Coyote Point Dr\, San Mateo\, CA 94401
+URL:https://curiodyssey.org/event/sensory-sunday-11/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[SM] Open Presidents’ Day
 DTSTART;TZID=America/Los_Angeles:20270215T100000
 DTEND;TZID=America/Los_Angeles:20270215T170000
-DTSTAMP:20261217T181403Z
+DTSTAMP:20261218T180001Z
 UID:curiodyssey-10000362@local-events
 DESCRIPTION:@ 			\n			\n							\n		\n			\n\n\n\n\n\n\n\n\n		\n\n\n\n\n\n	
  \n		\n	\n\n\n\n\n	\n		\n			\n				\n					\n						\n	\n	\n\n						\n							A
@@ -668,8 +679,8 @@ DESCRIPTION:@ 			\n			\n							\n		\n			\n\n\n\n\n\n\n\n\n		\n\n\n\n\n\n
  									\n										iCalendar									\n								\n															\n						
  			\n										Outlook 365									\n								\n															\n									
  \n										Outlook Live\n\nAges: Family / kids\nSource: https://curiodyss
- ey.org/event/open-presidents-day/2027-02-15/\nLast synced: 2026-12-17 10:1
- 4 PST
+ ey.org/event/open-presidents-day/2027-02-15/\nLast synced: 2026-12-18 10:0
+ 0 PST
 LOCATION:CuriOdyssey\, 1651 Coyote Point Dr\, San Mateo\, CA 94401
 URL:https://curiodyssey.org/event/open-presidents-day/2027-02-15/
 END:VEVENT
@@ -677,7 +688,7 @@ BEGIN:VEVENT
 SUMMARY:[SM] End of winter hours
 DTSTART;TZID=America/Los_Angeles:20270228T093000
 DTEND;TZID=America/Los_Angeles:20270228T163000
-DTSTAMP:20261217T181403Z
+DTSTAMP:20261218T180001Z
 UID:curiodyssey-41388@local-events
 DESCRIPTION:@ 			\n			\n							\n		\n			\n\n\n\n\n\n\n\n\n		\n\n\n\n\n\n	
  \n		\n	\n\n\n\n\n	\n		\n			\n				\n					\n						\n	\n	\n\n						\n							A
@@ -686,7 +697,7 @@ DESCRIPTION:@ 			\n			\n							\n		\n			\n\n\n\n\n\n\n\n\n		\n\n\n\n\n\n
  									\n										iCalendar									\n								\n															\n						
  			\n										Outlook 365									\n								\n															\n									
  \n										Outlook Live\n\nAges: Family / kids\nSource: https://curiodyss
- ey.org/event/end-of-winter-hours/\nLast synced: 2026-12-17 10:14 PST
+ ey.org/event/end-of-winter-hours/\nLast synced: 2026-12-18 10:00 PST
 LOCATION:CuriOdyssey\, 1651 Coyote Point Dr\, San Mateo\, CA 94401
 URL:https://curiodyssey.org/event/end-of-winter-hours/
 END:VEVENT
@@ -694,7 +705,7 @@ BEGIN:VEVENT
 SUMMARY:[SM] First Friday Nights
 DTSTART;TZID=America/Los_Angeles:20270305T163000
 DTEND;TZID=America/Los_Angeles:20270305T200000
-DTSTAMP:20261217T181403Z
+DTSTAMP:20261218T180001Z
 UID:curiodyssey-10000737@local-events
 DESCRIPTION:@ 			\n			\n							\n		\n			\n\n\n\n\nOn the first Friday of e
  very month\, from 4:30 pm until 8 pm\, parents and kids celebrate together
@@ -705,7 +716,7 @@ DESCRIPTION:@ 			\n			\n							\n		\n			\n\n\n\n\nOn the first Friday of e
  			\n									\n										Outlook 365									\n								\n															
  \n									\n										Outlook Live\n\nAges: Family / kids\nSource: https:
  //curiodyssey.org/event/first-friday-nights-24/2027-03-05/\nLast synced: 2
- 026-12-17 10:14 PST
+ 026-12-18 10:00 PST
 LOCATION:CuriOdyssey\, 1651 Coyote Point Dr\, San Mateo\, CA 94401
 URL:https://curiodyssey.org/event/first-friday-nights-24/2027-03-05/
 END:VEVENT
@@ -713,7 +724,7 @@ BEGIN:VEVENT
 SUMMARY:[SM] First Friday Nights
 DTSTART;TZID=America/Los_Angeles:20270402T163000
 DTEND;TZID=America/Los_Angeles:20270402T200000
-DTSTAMP:20261217T181403Z
+DTSTAMP:20261218T180001Z
 UID:curiodyssey-10000738@local-events
 DESCRIPTION:@ 			\n			\n							\n		\n			\n\n\n\n\nOn the first Friday of e
  very month\, from 4:30 pm until 8 pm\, parents and kids celebrate together
@@ -724,7 +735,7 @@ DESCRIPTION:@ 			\n			\n							\n		\n			\n\n\n\n\nOn the first Friday of e
  			\n									\n										Outlook 365									\n								\n															
  \n									\n										Outlook Live\n\nAges: Family / kids\nSource: https:
  //curiodyssey.org/event/first-friday-nights-24/2027-04-02/\nLast synced: 2
- 026-12-17 10:14 PST
+ 026-12-18 10:00 PST
 LOCATION:CuriOdyssey\, 1651 Coyote Point Dr\, San Mateo\, CA 94401
 URL:https://curiodyssey.org/event/first-friday-nights-24/2027-04-02/
 END:VEVENT
@@ -732,7 +743,7 @@ BEGIN:VEVENT
 SUMMARY:[SM] First Friday Nights
 DTSTART;TZID=America/Los_Angeles:20270507T163000
 DTEND;TZID=America/Los_Angeles:20270507T200000
-DTSTAMP:20261217T181403Z
+DTSTAMP:20261218T180001Z
 UID:curiodyssey-10000739@local-events
 DESCRIPTION:@ 			\n			\n							\n		\n			\n\n\n\n\nOn the first Friday of e
  very month\, from 4:30 pm until 8 pm\, parents and kids celebrate together
@@ -743,7 +754,7 @@ DESCRIPTION:@ 			\n			\n							\n		\n			\n\n\n\n\nOn the first Friday of e
  			\n									\n										Outlook 365									\n								\n															
  \n									\n										Outlook Live\n\nAges: Family / kids\nSource: https:
  //curiodyssey.org/event/first-friday-nights-24/2027-05-07/\nLast synced: 2
- 026-12-17 10:14 PST
+ 026-12-18 10:00 PST
 LOCATION:CuriOdyssey\, 1651 Coyote Point Dr\, San Mateo\, CA 94401
 URL:https://curiodyssey.org/event/first-friday-nights-24/2027-05-07/
 END:VEVENT
@@ -751,7 +762,7 @@ BEGIN:VEVENT
 SUMMARY:[SM] First Friday Nights
 DTSTART;TZID=America/Los_Angeles:20270604T163000
 DTEND;TZID=America/Los_Angeles:20270604T200000
-DTSTAMP:20261217T181403Z
+DTSTAMP:20261218T180001Z
 UID:curiodyssey-10000740@local-events
 DESCRIPTION:@ 			\n			\n							\n		\n			\n\n\n\n\nOn the first Friday of e
  very month\, from 4:30 pm until 8 pm\, parents and kids celebrate together
@@ -762,7 +773,7 @@ DESCRIPTION:@ 			\n			\n							\n		\n			\n\n\n\n\nOn the first Friday of e
  			\n									\n										Outlook 365									\n								\n															
  \n									\n										Outlook Live\n\nAges: Family / kids\nSource: https:
  //curiodyssey.org/event/first-friday-nights-24/2027-06-04/\nLast synced: 2
- 026-12-17 10:14 PST
+ 026-12-18 10:00 PST
 LOCATION:CuriOdyssey\, 1651 Coyote Point Dr\, San Mateo\, CA 94401
 URL:https://curiodyssey.org/event/first-friday-nights-24/2027-06-04/
 END:VEVENT
@@ -770,7 +781,7 @@ BEGIN:VEVENT
 SUMMARY:[SC] SMCAS Crestview Star Party
 DTSTART;TZID=America/Los_Angeles:20261219T165400
 DTEND;TZID=America/Los_Angeles:20261219T195400
-DTSTAMP:20261217T181403Z
+DTSTAMP:20261218T180001Z
 UID:smcas-crestview-20261219@local-events
 DESCRIPTION:SMCAS hosts a free public star party at Crestview Park in San 
  Carlos. All ages welcome. Members set up telescopes for public viewing of 
@@ -778,7 +789,7 @@ DESCRIPTION:SMCAS hosts a free public star party at Crestview Park in San
  :54)\; observing starts one hour after sunset. Free.\n\nCancels in rain\, 
  clouds\, fog\, or high wind — no official cancellation notice is issued.
  \n\nAges: All ages / family\nRegistration: none\nSource: https://smcas.net
- /events/star-parties/crestview-park/\nLast synced: 2026-12-17 10:14 PST
+ /events/star-parties/crestview-park/\nLast synced: 2026-12-18 10:00 PST
 LOCATION:Crestview Park\, 1000 Crestview Dr\, San Carlos\, CA
 URL:https://smcas.net/events/star-parties/crestview-park/
 END:VEVENT
@@ -786,7 +797,7 @@ BEGIN:VEVENT
 SUMMARY:[SC] SMCAS Crestview Star Party
 DTSTART;TZID=America/Los_Angeles:20261226T165800
 DTEND;TZID=America/Los_Angeles:20261226T195800
-DTSTAMP:20261217T181403Z
+DTSTAMP:20261218T180001Z
 UID:smcas-crestview-20261226@local-events
 DESCRIPTION:SMCAS hosts a free public star party at Crestview Park in San 
  Carlos. All ages welcome. Members set up telescopes for public viewing of 
@@ -794,7 +805,7 @@ DESCRIPTION:SMCAS hosts a free public star party at Crestview Park in San
  :58)\; observing starts one hour after sunset. Free.\n\nCancels in rain\, 
  clouds\, fog\, or high wind — no official cancellation notice is issued.
  \n\nAges: All ages / family\nRegistration: none\nSource: https://smcas.net
- /events/star-parties/crestview-park/\nLast synced: 2026-12-17 10:14 PST
+ /events/star-parties/crestview-park/\nLast synced: 2026-12-18 10:00 PST
 LOCATION:Crestview Park\, 1000 Crestview Dr\, San Carlos\, CA
 URL:https://smcas.net/events/star-parties/crestview-park/
 END:VEVENT
@@ -802,7 +813,7 @@ BEGIN:VEVENT
 SUMMARY:[SC] SMCAS Crestview Star Party
 DTSTART;TZID=America/Los_Angeles:20270109T170500
 DTEND;TZID=America/Los_Angeles:20270109T200500
-DTSTAMP:20261217T181403Z
+DTSTAMP:20261218T180001Z
 UID:smcas-crestview-20270109@local-events
 DESCRIPTION:SMCAS hosts a free public star party at Crestview Park in San 
  Carlos. All ages welcome. Members set up telescopes for public viewing of 
@@ -810,7 +821,7 @@ DESCRIPTION:SMCAS hosts a free public star party at Crestview Park in San
  :05)\; observing starts one hour after sunset. Free.\n\nCancels in rain\, 
  clouds\, fog\, or high wind — no official cancellation notice is issued.
  \n\nAges: All ages / family\nRegistration: none\nSource: https://smcas.net
- /events/star-parties/crestview-park/\nLast synced: 2026-12-17 10:14 PST
+ /events/star-parties/crestview-park/\nLast synced: 2026-12-18 10:00 PST
 LOCATION:Crestview Park\, 1000 Crestview Dr\, San Carlos\, CA
 URL:https://smcas.net/events/star-parties/crestview-park/
 END:VEVENT
@@ -818,7 +829,7 @@ BEGIN:VEVENT
 SUMMARY:[SC] SMCAS Crestview Star Party — Observe the Moon Night
 DTSTART;TZID=America/Los_Angeles:20270116T171500
 DTEND;TZID=America/Los_Angeles:20270116T201500
-DTSTAMP:20261217T181403Z
+DTSTAMP:20261218T180001Z
 UID:smcas-crestview-20270116@local-events
 DESCRIPTION:Observe the Moon Night. SMCAS hosts a free public star party a
  t Crestview Park in San Carlos. All ages welcome. Members set up telescope
@@ -827,7 +838,7 @@ DESCRIPTION:Observe the Moon Night. SMCAS hosts a free public star party a
  e.\n\nCancels in rain\, clouds\, fog\, or high wind — no official cancel
  lation notice is issued.\n\nAges: All ages / family\nRegistration: none\nS
  ource: https://smcas.net/events/star-parties/crestview-park/\nLast synced:
-  2026-12-17 10:14 PST
+  2026-12-18 10:00 PST
 LOCATION:Crestview Park\, 1000 Crestview Dr\, San Carlos\, CA
 URL:https://smcas.net/events/star-parties/crestview-park/
 END:VEVENT
@@ -835,7 +846,7 @@ BEGIN:VEVENT
 SUMMARY:[SC] SMCAS Crestview Star Party
 DTSTART;TZID=America/Los_Angeles:20270206T173500
 DTEND;TZID=America/Los_Angeles:20270206T203500
-DTSTAMP:20261217T181403Z
+DTSTAMP:20261218T180001Z
 UID:smcas-crestview-20270206@local-events
 DESCRIPTION:SMCAS hosts a free public star party at Crestview Park in San 
  Carlos. All ages welcome. Members set up telescopes for public viewing of 
@@ -843,7 +854,7 @@ DESCRIPTION:SMCAS hosts a free public star party at Crestview Park in San
  :35)\; observing starts one hour after sunset. Free.\n\nCancels in rain\, 
  clouds\, fog\, or high wind — no official cancellation notice is issued.
  \n\nAges: All ages / family\nRegistration: none\nSource: https://smcas.net
- /events/star-parties/crestview-park/\nLast synced: 2026-12-17 10:14 PST
+ /events/star-parties/crestview-park/\nLast synced: 2026-12-18 10:00 PST
 LOCATION:Crestview Park\, 1000 Crestview Dr\, San Carlos\, CA
 URL:https://smcas.net/events/star-parties/crestview-park/
 END:VEVENT
@@ -851,7 +862,7 @@ BEGIN:VEVENT
 SUMMARY:[SC] SMCAS Crestview Star Party
 DTSTART;TZID=America/Los_Angeles:20270213T174500
 DTEND;TZID=America/Los_Angeles:20270213T204500
-DTSTAMP:20261217T181403Z
+DTSTAMP:20261218T180001Z
 UID:smcas-crestview-20270213@local-events
 DESCRIPTION:SMCAS hosts a free public star party at Crestview Park in San 
  Carlos. All ages welcome. Members set up telescopes for public viewing of 
@@ -859,7 +870,7 @@ DESCRIPTION:SMCAS hosts a free public star party at Crestview Park in San
  :45)\; observing starts one hour after sunset. Free.\n\nCancels in rain\, 
  clouds\, fog\, or high wind — no official cancellation notice is issued.
  \n\nAges: All ages / family\nRegistration: none\nSource: https://smcas.net
- /events/star-parties/crestview-park/\nLast synced: 2026-12-17 10:14 PST
+ /events/star-parties/crestview-park/\nLast synced: 2026-12-18 10:00 PST
 LOCATION:Crestview Park\, 1000 Crestview Dr\, San Carlos\, CA
 URL:https://smcas.net/events/star-parties/crestview-park/
 END:VEVENT
@@ -867,7 +878,7 @@ BEGIN:VEVENT
 SUMMARY:[SC] SMCAS Crestview Star Party
 DTSTART;TZID=America/Los_Angeles:20270306T180000
 DTEND;TZID=America/Los_Angeles:20270306T210000
-DTSTAMP:20261217T181403Z
+DTSTAMP:20261218T180001Z
 UID:smcas-crestview-20270306@local-events
 DESCRIPTION:SMCAS hosts a free public star party at Crestview Park in San 
  Carlos. All ages welcome. Members set up telescopes for public viewing of 
@@ -875,7 +886,7 @@ DESCRIPTION:SMCAS hosts a free public star party at Crestview Park in San
  :00)\; observing starts one hour after sunset. Free.\n\nCancels in rain\, 
  clouds\, fog\, or high wind — no official cancellation notice is issued.
  \n\nAges: All ages / family\nRegistration: none\nSource: https://smcas.net
- /events/star-parties/crestview-park/\nLast synced: 2026-12-17 10:14 PST
+ /events/star-parties/crestview-park/\nLast synced: 2026-12-18 10:00 PST
 LOCATION:Crestview Park\, 1000 Crestview Dr\, San Carlos\, CA
 URL:https://smcas.net/events/star-parties/crestview-park/
 END:VEVENT
@@ -883,7 +894,7 @@ BEGIN:VEVENT
 SUMMARY:[SC] SMCAS Crestview Star Party
 DTSTART;TZID=America/Los_Angeles:20270313T181500
 DTEND;TZID=America/Los_Angeles:20270313T211500
-DTSTAMP:20261217T181403Z
+DTSTAMP:20261218T180001Z
 UID:smcas-crestview-20270313@local-events
 DESCRIPTION:SMCAS hosts a free public star party at Crestview Park in San 
  Carlos. All ages welcome. Members set up telescopes for public viewing of 
@@ -891,7 +902,7 @@ DESCRIPTION:SMCAS hosts a free public star party at Crestview Park in San
  :15)\; observing starts one hour after sunset. Free.\n\nCancels in rain\, 
  clouds\, fog\, or high wind — no official cancellation notice is issued.
  \n\nAges: All ages / family\nRegistration: none\nSource: https://smcas.net
- /events/star-parties/crestview-park/\nLast synced: 2026-12-17 10:14 PST
+ /events/star-parties/crestview-park/\nLast synced: 2026-12-18 10:00 PST
 LOCATION:Crestview Park\, 1000 Crestview Dr\, San Carlos\, CA
 URL:https://smcas.net/events/star-parties/crestview-park/
 END:VEVENT
@@ -899,7 +910,7 @@ BEGIN:VEVENT
 SUMMARY:[SC] SMCAS Crestview Star Party
 DTSTART;TZID=America/Los_Angeles:20270403T193000
 DTEND;TZID=America/Los_Angeles:20270403T223000
-DTSTAMP:20261217T181403Z
+DTSTAMP:20261218T180001Z
 UID:smcas-crestview-20270403@local-events
 DESCRIPTION:SMCAS hosts a free public star party at Crestview Park in San 
  Carlos. All ages welcome. Members set up telescopes for public viewing of 
@@ -907,7 +918,7 @@ DESCRIPTION:SMCAS hosts a free public star party at Crestview Park in San
  :30)\; observing starts one hour after sunset. Free.\n\nCancels in rain\, 
  clouds\, fog\, or high wind — no official cancellation notice is issued.
  \n\nAges: All ages / family\nRegistration: none\nSource: https://smcas.net
- /events/star-parties/crestview-park/\nLast synced: 2026-12-17 10:14 PST
+ /events/star-parties/crestview-park/\nLast synced: 2026-12-18 10:00 PST
 LOCATION:Crestview Park\, 1000 Crestview Dr\, San Carlos\, CA
 URL:https://smcas.net/events/star-parties/crestview-park/
 END:VEVENT
@@ -915,7 +926,7 @@ BEGIN:VEVENT
 SUMMARY:[SC] SMCAS Crestview Star Party
 DTSTART;TZID=America/Los_Angeles:20270410T193500
 DTEND;TZID=America/Los_Angeles:20270410T223500
-DTSTAMP:20261217T181403Z
+DTSTAMP:20261218T180001Z
 UID:smcas-crestview-20270410@local-events
 DESCRIPTION:SMCAS hosts a free public star party at Crestview Park in San 
  Carlos. All ages welcome. Members set up telescopes for public viewing of 
@@ -923,7 +934,7 @@ DESCRIPTION:SMCAS hosts a free public star party at Crestview Park in San
  :35)\; observing starts one hour after sunset. Free.\n\nCancels in rain\, 
  clouds\, fog\, or high wind — no official cancellation notice is issued.
  \n\nAges: All ages / family\nRegistration: none\nSource: https://smcas.net
- /events/star-parties/crestview-park/\nLast synced: 2026-12-17 10:14 PST
+ /events/star-parties/crestview-park/\nLast synced: 2026-12-18 10:00 PST
 LOCATION:Crestview Park\, 1000 Crestview Dr\, San Carlos\, CA
 URL:https://smcas.net/events/star-parties/crestview-park/
 END:VEVENT
@@ -931,7 +942,7 @@ BEGIN:VEVENT
 SUMMARY:[SC] SMCAS Crestview Star Party
 DTSTART;TZID=America/Los_Angeles:20270501T195500
 DTEND;TZID=America/Los_Angeles:20270501T225500
-DTSTAMP:20261217T181403Z
+DTSTAMP:20261218T180001Z
 UID:smcas-crestview-20270501@local-events
 DESCRIPTION:SMCAS hosts a free public star party at Crestview Park in San 
  Carlos. All ages welcome. Members set up telescopes for public viewing of 
@@ -939,7 +950,7 @@ DESCRIPTION:SMCAS hosts a free public star party at Crestview Park in San
  :55)\; observing starts one hour after sunset. Free.\n\nCancels in rain\, 
  clouds\, fog\, or high wind — no official cancellation notice is issued.
  \n\nAges: All ages / family\nRegistration: none\nSource: https://smcas.net
- /events/star-parties/crestview-park/\nLast synced: 2026-12-17 10:14 PST
+ /events/star-parties/crestview-park/\nLast synced: 2026-12-18 10:00 PST
 LOCATION:Crestview Park\, 1000 Crestview Dr\, San Carlos\, CA
 URL:https://smcas.net/events/star-parties/crestview-park/
 END:VEVENT
@@ -947,7 +958,7 @@ BEGIN:VEVENT
 SUMMARY:[SC] SMCAS Crestview Star Party
 DTSTART;TZID=America/Los_Angeles:20270508T200000
 DTEND;TZID=America/Los_Angeles:20270508T230000
-DTSTAMP:20261217T181403Z
+DTSTAMP:20261218T180001Z
 UID:smcas-crestview-20270508@local-events
 DESCRIPTION:SMCAS hosts a free public star party at Crestview Park in San 
  Carlos. All ages welcome. Members set up telescopes for public viewing of 
@@ -955,7 +966,7 @@ DESCRIPTION:SMCAS hosts a free public star party at Crestview Park in San
  :00)\; observing starts one hour after sunset. Free.\n\nCancels in rain\, 
  clouds\, fog\, or high wind — no official cancellation notice is issued.
  \n\nAges: All ages / family\nRegistration: none\nSource: https://smcas.net
- /events/star-parties/crestview-park/\nLast synced: 2026-12-17 10:14 PST
+ /events/star-parties/crestview-park/\nLast synced: 2026-12-18 10:00 PST
 LOCATION:Crestview Park\, 1000 Crestview Dr\, San Carlos\, CA
 URL:https://smcas.net/events/star-parties/crestview-park/
 END:VEVENT
@@ -963,7 +974,7 @@ BEGIN:VEVENT
 SUMMARY:[SC] SMCAS Crestview Star Party
 DTSTART;TZID=America/Los_Angeles:20270605T202500
 DTEND;TZID=America/Los_Angeles:20270605T232500
-DTSTAMP:20261217T181403Z
+DTSTAMP:20261218T180001Z
 UID:smcas-crestview-20270605@local-events
 DESCRIPTION:SMCAS hosts a free public star party at Crestview Park in San 
  Carlos. All ages welcome. Members set up telescopes for public viewing of 
@@ -971,7 +982,7 @@ DESCRIPTION:SMCAS hosts a free public star party at Crestview Park in San
  :25)\; observing starts one hour after sunset. Free.\n\nCancels in rain\, 
  clouds\, fog\, or high wind — no official cancellation notice is issued.
  \n\nAges: All ages / family\nRegistration: none\nSource: https://smcas.net
- /events/star-parties/crestview-park/\nLast synced: 2026-12-17 10:14 PST
+ /events/star-parties/crestview-park/\nLast synced: 2026-12-18 10:00 PST
 LOCATION:Crestview Park\, 1000 Crestview Dr\, San Carlos\, CA
 URL:https://smcas.net/events/star-parties/crestview-park/
 END:VEVENT
@@ -979,7 +990,7 @@ BEGIN:VEVENT
 SUMMARY:[SC] SMCAS Crestview Star Party — Observe the Moon Night
 DTSTART;TZID=America/Los_Angeles:20270612T203000
 DTEND;TZID=America/Los_Angeles:20270612T233000
-DTSTAMP:20261217T181403Z
+DTSTAMP:20261218T180001Z
 UID:smcas-crestview-20270612@local-events
 DESCRIPTION:Observe the Moon Night. SMCAS hosts a free public star party a
  t Crestview Park in San Carlos. All ages welcome. Members set up telescope
@@ -988,75 +999,58 @@ DESCRIPTION:Observe the Moon Night. SMCAS hosts a free public star party a
  e.\n\nCancels in rain\, clouds\, fog\, or high wind — no official cancel
  lation notice is issued.\n\nAges: All ages / family\nRegistration: none\nS
  ource: https://smcas.net/events/star-parties/crestview-park/\nLast synced:
-  2026-12-17 10:14 PST
+  2026-12-18 10:00 PST
 LOCATION:Crestview Park\, 1000 Crestview Dr\, San Carlos\, CA
 URL:https://smcas.net/events/star-parties/crestview-park/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[MP] Storytime
-DTSTART;TZID=America/Los_Angeles:20261217T101500
-DTEND;TZID=America/Los_Angeles:20261217T104500
-DTSTAMP:20261217T181403Z
-UID:menlopark-2026_06-12-Storytime-Alma-Thurs@local-events
-DESCRIPTION:Join us at the library with your little one for stories\, song
- s\, and fun!\n\nAges: children\nSource: https://www.menlopark.gov/Governme
- nt/Departments/Library-and-Community-Services/Events/Events-for-children/2
- 026_06-12-Storytime-Alma-Thurs\nLast synced: 2026-12-17 10:14 PST
-LOCATION:Menlo Park Library\, 800 Alma St.\, Menlo Park\, CA 94025
-URL:https://www.menlopark.gov/Government/Departments/Library-and-Community
- -Services/Events/Events-for-children/2026_06-12-Storytime-Alma-Thurs
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[MP] Hands-on Art: Exploring Yayoi Kusama
-DTSTART;TZID=America/Los_Angeles:20261217T143000
-DTEND;TZID=America/Los_Angeles:20261217T160000
-DTSTAMP:20261217T181403Z
-UID:menlopark-20261217-Kusama-Art-Palacios@local-events
-DESCRIPTION:Learn about Japanese “Princess of Polka Dots” Yayoi Kusama
- \, and create some art in her style!\n\nAges: teens\nSource: https://www.m
- enlopark.gov/Government/Departments/Library-and-Community-Services/Events/
- Events-for-teens/20261217-Kusama-Art-Palacios\nLast synced: 2026-12-17 10:
- 14 PST
-LOCATION:Menlo Park Library\, 800 Alma St.\, Menlo Park\, CA 94025
-URL:https://www.menlopark.gov/Government/Departments/Library-and-Community
- -Services/Events/Events-for-teens/20261217-Kusama-Art-Palacios
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[MP] Drop-in Chess Play
-DTSTART;TZID=America/Los_Angeles:20261217T180000
-DTEND;TZID=America/Los_Angeles:20261217T210000
-DTSTAMP:20261217T181403Z
-UID:menlopark-20240912-Drop-in-Chess-Play@local-events
-DESCRIPTION:Whether you're a grandmaster or just learning the basics\, our
-  friendly and welcoming environment is perfect for all levels. Drop in to 
- play casual games\, learn new strategies\, or simply enjoy the company of 
- fellow chess enthusiasts.\n\nAges: teens\nSource: https://www.menlopark.go
- v/Government/Departments/Library-and-Community-Services/Events/Events-for-
- teens/20240912-Drop-in-Chess-Play\nLast synced: 2026-12-17 10:14 PST
-LOCATION:Oak Room at the Arrillaga Family Recreation Center\, 700 Alma St
- reet\, Menlo Park\, CA 94025
-URL:https://www.menlopark.gov/Government/Departments/Library-and-Community
- -Services/Events/Events-for-teens/20240912-Drop-in-Chess-Play
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[MP] Storytime
 DTSTART;TZID=America/Los_Angeles:20261218T101500
 DTEND;TZID=America/Los_Angeles:20261218T104500
-DTSTAMP:20261217T181403Z
+DTSTAMP:20261218T180001Z
 UID:menlopark-202606-202706-Storytime-Alma-Fri@local-events
 DESCRIPTION:Join us at the library with your little one for stories\, song
  s\, and fun!\n\nAges: children\nSource: https://www.menlopark.gov/Governme
  nt/Departments/Library-and-Community-Services/Events/Events-for-children/2
- 02606-202706-Storytime-Alma-Fri\nLast synced: 2026-12-17 10:14 PST
+ 02606-202706-Storytime-Alma-Fri\nLast synced: 2026-12-18 10:00 PST
 LOCATION:Menlo Park Library\, 800 Alma St.\, Menlo Park\, CA 94025
 URL:https://www.menlopark.gov/Government/Departments/Library-and-Community
  -Services/Events/Events-for-children/202606-202706-Storytime-Alma-Fri
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:[MP] Storytime
+DTSTART;TZID=America/Los_Angeles:20261219T111500
+DTEND;TZID=America/Los_Angeles:20261219T114500
+DTSTAMP:20261218T180001Z
+UID:menlopark-202606-202706-Storytime-Alma-Sat@local-events
+DESCRIPTION:Join us at the library with your little one for stories\, song
+ s\, and fun!\n\nAges: children\nSource: https://www.menlopark.gov/Governme
+ nt/Departments/Library-and-Community-Services/Events/Events-for-children/2
+ 02606-202706-Storytime-Alma-Sat\nLast synced: 2026-12-18 10:00 PST
+LOCATION:Menlo Park Library\, 800 Alma St.\, Menlo Park\, CA 94025
+URL:https://www.menlopark.gov/Government/Departments/Library-and-Community
+ -Services/Events/Events-for-children/202606-202706-Storytime-Alma-Sat
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[MP] Middle Grade Book Group: The Tenth Mistake of Hank Hooperma
+ n
+DTSTART;TZID=America/Los_Angeles:20261219T163000
+DTEND;TZID=America/Los_Angeles:20261219T173000
+DTSTAMP:20261218T180001Z
+UID:menlopark-20261219-Middle-Grade-Tenth-Mistake@local-events
+DESCRIPTION:Check out our book group\, just for kids ages 6-12!\n\nAges: c
+ hildren\nSource: https://www.menlopark.gov/Government/Departments/Library-
+ and-Community-Services/Events/Events-for-children/20261219-Middle-Grade-Te
+ nth-Mistake\nLast synced: 2026-12-18 10:00 PST
+LOCATION:Menlo Park Library\, 800 Alma St.\, Menlo Park\, CA 94025
+URL:https://www.menlopark.gov/Government/Departments/Library-and-Community
+ -Services/Events/Events-for-children/20261219-Middle-Grade-Tenth-Mistake
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:[WS] MLK Day Redwoods\, Banana Slugs &amp\; Ocean Rocks
 DTSTART;TZID=America/Los_Angeles:20270118T103000
 DTEND;TZID=America/Los_Angeles:20270118T130000
-DTSTAMP:20261217T181403Z
+DTSTAMP:20261218T180001Z
 UID:bayareakidfun-18-mlk-day-redwood-banana-slugs-peninsula-20270118@local
  -events
 DESCRIPTION:An easy MLK Day hike near Woodside: a 1\,700-year-old redwood
@@ -1068,21 +1062,21 @@ DESCRIPTION:An easy MLK Day hike near Woodside: a 1\,700-year-old redwood
  s/p/1/18-mlk-day-redwood-banana-slugs-peninsula\nAggregator: bayareakidfun
  .com\n\nAges: Family-friendly (per bayareakidfun.com curation)\nSource: ht
  tps://familyadventuresquad.org/adventures/p/1/18-mlk-day-redwood-banana-sl
- ugs-peninsula\nLast synced: 2026-12-17 10:14 PST
+ ugs-peninsula\nLast synced: 2026-12-18 10:00 PST
 LOCATION:Woodside
 URL:https://familyadventuresquad.org/adventures/p/1/18-mlk-day-redwood-ban
  ana-slugs-peninsula
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[MP] Short Story Contest for Teens
-DTSTART;TZID=America/Los_Angeles:20261217T000000
-DTEND;TZID=America/Los_Angeles:20261217T010000
-DTSTAMP:20261217T181403Z
+DTSTART;TZID=America/Los_Angeles:20261218T000000
+DTEND;TZID=America/Los_Angeles:20261218T010000
+DTSTAMP:20261218T180001Z
 UID:menlopark_city-202612-20271-Teen-Short-Story@local-events
 DESCRIPTION:The Short Story Contest for Teens is back!\n\nAges: teens\nSou
  rce: https://www.menlopark.gov/Government/Departments/Library-and-Communit
  y-Services/Events/Events-for-adults/202612-20271-Teen-Short-Story\nLast sy
- nced: 2026-12-17 10:14 PST
+ nced: 2026-12-18 10:00 PST
 LOCATION:Menlo Park
 URL:https://www.menlopark.gov/Government/Departments/Library-and-Community
  -Services/Events/Events-for-adults/202612-20271-Teen-Short-Story
@@ -1091,24 +1085,38 @@ BEGIN:VEVENT
 SUMMARY:[MP] Teen Media Friday
 DTSTART;TZID=America/Los_Angeles:20261218T153000
 DTEND;TZID=America/Los_Angeles:20261218T173000
-DTSTAMP:20261217T181403Z
+DTSTAMP:20261218T180001Z
 UID:menlopark_city-202606-12-Teen-Media-Friday-Alma@local-events
 DESCRIPTION:Teens\, join us for movies or video games!\n\nAges: teens\nSou
  rce: https://www.menlopark.gov/Government/Departments/Library-and-Communit
  y-Services/Events/Events-for-adults/202606-12-Teen-Media-Friday-Alma\nLast
-  synced: 2026-12-17 10:14 PST
+  synced: 2026-12-18 10:00 PST
 LOCATION:Menlo Park Library\, 800 Alma St.\, Menlo Park\, CA 94025
 URL:https://www.menlopark.gov/Government/Departments/Library-and-Community
  -Services/Events/Events-for-adults/202606-12-Teen-Media-Friday-Alma
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:[MP] Tea and Tarot
+DTSTART;TZID=America/Los_Angeles:20261220T150000
+DTEND;TZID=America/Los_Angeles:20261220T160000
+DTSTAMP:20261218T180001Z
+UID:menlopark_city-202509-12-Tea-and-Tarot@local-events
+DESCRIPTION:Join us for tea and conversation around the tarot deck.\n\nAge
+ s: All ages / family\nSource: https://www.menlopark.gov/Government/Departm
+ ents/Library-and-Community-Services/Events/Events-for-adults/202509-12-Tea
+ -and-Tarot\nLast synced: 2026-12-18 10:00 PST
+LOCATION:Menlo Park Library\, 800 Alma St.\, Menlo Park\, CA 94025
+URL:https://www.menlopark.gov/Government/Departments/Library-and-Community
+ -Services/Events/Events-for-adults/202509-12-Tea-and-Tarot
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:[SC] Week of the Family
 DTSTART;TZID=America/Los_Angeles:20270122T000000
 DTEND;TZID=America/Los_Angeles:20270122T010000
-DTSTAMP:20261217T181403Z
+DTSTAMP:20261218T180001Z
 UID:sancarlos-1099@local-events
 DESCRIPTION:Ages: All ages\nSource: https://www.sancarlosweekofthefamily.o
- rg/\nLast synced: 2026-12-17 10:14 PST
+ rg/\nLast synced: 2026-12-18 10:00 PST
 LOCATION:San Carlos\, CA
 URL:https://www.sancarlosweekofthefamily.org/
 END:VEVENT
@@ -1116,7 +1124,7 @@ BEGIN:VEVENT
 SUMMARY:[SC] Youth Pancakes and Pickleball Tournament
 DTSTART;TZID=America/Los_Angeles:20270104T100000
 DTEND;TZID=America/Los_Angeles:20270104T140000
-DTSTAMP:20261217T181403Z
+DTSTAMP:20261218T180001Z
 UID:sancarlos-1196@local-events
 DESCRIPTION:Calling all Pickleball Players (Grades 4-5 &amp\; Grades 6-8)!
   The 4th Annual Pancakes &amp\; Pickleball Tournament will be held Monday
@@ -1125,7 +1133,7 @@ DESCRIPTION:Calling all Pickleball Players (Grades 4-5 &amp\; Grades 6-8)!
  oughout the tournament. Learn more and register for the tournament.\n\nAge
  s: All ages\nSource: https://anc.apm.activecommunities.com/sancarlos/activ
  ity/search?onlineSiteId=0&activity_select_param=2&activity_keyword=pancake
- s&viewMode=list\nLast synced: 2026-12-17 10:14 PST
+ s&viewMode=list\nLast synced: 2026-12-18 10:00 PST
 LOCATION:Youth Center (1001 Chestnut Street\, San Carlos\, CA 94070)
 URL:https://anc.apm.activecommunities.com/sancarlos/activity/search?online
  SiteId=0&activity_select_param=2&activity_keyword=pancakes&viewMode=list
@@ -1134,13 +1142,13 @@ BEGIN:VEVENT
 SUMMARY:[SC] Public Safety Fair
 DTSTART;TZID=America/Los_Angeles:20270314T090000
 DTEND;TZID=America/Los_Angeles:20270314T120000
-DTSTAMP:20261217T181403Z
+DTSTAMP:20261218T180001Z
 UID:sancarlos-1197@local-events
 DESCRIPTION:Your family will learn important information about preparing f
  or a disaster and staying safe in San Carlos\, and explore a variety of pu
  blic safety equipment like firetrucks and patrol cars.\n\nAges: All ages\n
  Source: https://www.cityofsancarlos.org/business_detail_T10_R25.php\nLast 
- synced: 2026-12-17 10:14 PST
+ synced: 2026-12-18 10:00 PST
 LOCATION:San Carlos Library Parking Lot
 URL:https://www.cityofsancarlos.org/business_detail_T10_R25.php
 END:VEVENT
@@ -1148,7 +1156,7 @@ BEGIN:VEVENT
 SUMMARY:[SC] Community Blood Drive
 DTSTART;TZID=America/Los_Angeles:20270220T100000
 DTEND;TZID=America/Los_Angeles:20270220T150000
-DTSTAMP:20261217T181403Z
+DTSTAMP:20261218T180001Z
 UID:sancarlos-1198@local-events
 DESCRIPTION:Join Our Community Blood Drive with Stanford Blood Center Make
   a lifesaving impact and be a hero in your community! We're excited to inv
@@ -1162,7 +1170,7 @@ DESCRIPTION:Join Our Community Blood Drive with Stanford Blood Center Make
  \;&nbsp\; Safe Environment:&nbsp\; Your health and safety are our top prio
  rities. We've implemented rigorous safety protocols to ensure a secure don
  ation\n\nAges: All ages\nSource: https://www.sbcdonor.org/donor/schedules/
- zip\nLast synced: 2026-12-17 10:14 PST
+ zip\nLast synced: 2026-12-18 10:00 PST
 LOCATION:Youth Center (1001 Chestnut Street\, San Carlos\, CA 94070)
 URL:https://www.sbcdonor.org/donor/schedules/zip
 END:VEVENT
@@ -1170,7 +1178,7 @@ BEGIN:VEVENT
 SUMMARY:[SC] Teen Wellness Retreat
 DTSTART;TZID=America/Los_Angeles:20270403T090000
 DTEND;TZID=America/Los_Angeles:20270403T140000
-DTSTAMP:20261217T181403Z
+DTSTAMP:20261218T180001Z
 UID:sancarlos-1199@local-events
 DESCRIPTION:The Teen Wellness Retreat\, in partnership with the City of Be
  lmont\, is a unique annual event that will provide teens with the space to
@@ -1185,7 +1193,7 @@ DESCRIPTION:The Teen Wellness Retreat\, in partnership with the City of Be
   take on any challenges thrown their way. The Teen Wellness Retreat is ava
  ilable to the tee\n\nAges: All ages\nSource: https://www.cityofsancarlos.o
  rg/city_hall/departments_and_divisions/parks_and_recreation/youth/teen_wel
- lness_retreat.php\nLast synced: 2026-12-17 10:14 PST
+ lness_retreat.php\nLast synced: 2026-12-18 10:00 PST
 LOCATION:Barrett Community Center (1835 Belburn Drive\, Belmont\, CA 94002
  )
 URL:https://www.cityofsancarlos.org/city_hall/departments_and_divisions/pa
@@ -1195,7 +1203,7 @@ BEGIN:VEVENT
 SUMMARY:[SC] Candyland Dance (Grades 6-8)
 DTSTART;TZID=America/Los_Angeles:20270312T190000
 DTEND;TZID=America/Los_Angeles:20270312T210000
-DTSTAMP:20261217T181403Z
+DTSTAMP:20261218T180001Z
 UID:sancarlos-1200@local-events
 DESCRIPTION:Join the Youth Center for the middle school Candyland Dance on
   Friday\, March 12 from 7:00 p.m. to 9:00 p.m. Featuring a DJ\, Photobooth
@@ -1203,7 +1211,7 @@ DESCRIPTION:Join the Youth Center for the middle school Candyland Dance on
  r child for this can't-miss dance by visiting cityofsancarlos.org/register
   .&nbsp\;\n\nAges: All ages\nSource: https://anc.apm.activecommunities.com
  /sancarlos/activity/search/detail/19989?onlineSiteId=0&from_original_cui=t
- rue\nLast synced: 2026-12-17 10:14 PST
+ rue\nLast synced: 2026-12-18 10:00 PST
 LOCATION:Youth Center (1001 Chestnut Street\, San Carlos\, CA 94070)
 URL:https://anc.apm.activecommunities.com/sancarlos/activity/search/detail
  /19989?onlineSiteId=0&from_original_cui=true
@@ -1212,7 +1220,7 @@ BEGIN:VEVENT
 SUMMARY:[SC] Glider Discovery
 DTSTART;TZID=America/Los_Angeles:20261220T110000
 DTEND;TZID=America/Los_Angeles:20261220T120000
-DTSTAMP:20261217T181403Z
+DTSTAMP:20261218T180001Z
 UID:hiller-10017530@local-events
 DESCRIPTION:Glider Discovery\n\nDiscover the world of flight in a special 
  outdoor family event!\n\nLearn the names of the different parts of the air
@@ -1224,7 +1232,7 @@ DESCRIPTION:Glider Discovery\n\nDiscover the world of flight in a special
  7\n\nGet your tickets\n\nThis Event is included with museum admission.\nM
  useum Members are Free. Just show your membership at the door.\n\nAges: Fa
  mily / kids\nSource: https://www.hiller.org/event/glider-discovery/2026-12
- -20/\nLast synced: 2026-12-17 10:14 PST
+ -20/\nLast synced: 2026-12-18 10:00 PST
 LOCATION:Hiller Aviation Museum\, 601 Skyway Rd.\, San Carlos
 URL:https://www.hiller.org/event/glider-discovery/2026-12-20/
 END:VEVENT
@@ -1232,7 +1240,7 @@ BEGIN:VEVENT
 SUMMARY:[SC] Open Cockpit Day
 DTSTART;TZID=America/Los_Angeles:20261226T100000
 DTEND;TZID=America/Los_Angeles:20261226T120000
-DTSTAMP:20261217T181403Z
+DTSTAMP:20261218T180001Z
 UID:hiller-282988@local-events
 DESCRIPTION:Open Cockpit Day\n\nEver wondered what it’s like to sit in t
  he pilot’s seat of a real airplane? Here’s your chance! Join us for an
@@ -1246,7 +1254,7 @@ DESCRIPTION:Open Cockpit Day\n\nEver wondered what it’s like to sit in t
  ’s like to fly these incredible machines.\n\nImagine sitting at the cont
  rols of a powerful military jet\, exploring the flight deck of a commercia
  l airliner\, or climbing…\n\nAges: Family / kids\nSource: https://www.hi
- ller.org/event/open-cockpit/\nLast synced: 2026-12-17 10:14 PST
+ ller.org/event/open-cockpit/\nLast synced: 2026-12-18 10:00 PST
 LOCATION:Hiller Aviation Museum\, 601 Skyway Rd.\, San Carlos
 URL:https://www.hiller.org/event/open-cockpit/
 END:VEVENT
@@ -1254,7 +1262,7 @@ BEGIN:VEVENT
 SUMMARY:[SC] Robot Roundup
 DTSTART;TZID=America/Los_Angeles:20261227T110000
 DTEND;TZID=America/Los_Angeles:20261227T120000
-DTSTAMP:20261217T181403Z
+DTSTAMP:20261218T180001Z
 UID:hiller-10017540@local-events
 DESCRIPTION:Line Tracing Robots\n\nExplore screen-free coding with line tr
  acing Ozobot Robots!\n\nWith Ozobot Color Code Magnets\, the magnet pieces
@@ -1268,7 +1276,7 @@ DESCRIPTION:Line Tracing Robots\n\nExplore screen-free coding with line tr
  recognition\, and logical reasoning. By arranging the magnets in different
   sequences\, they create coded tracks that instruct Ozobot how to move\, c
  hange speed\,…\n\nAges: All ages\nSource: https://www.hiller.org/event/r
- obot-roundup-2/2026-12-27/\nLast synced: 2026-12-17 10:14 PST
+ obot-roundup-2/2026-12-27/\nLast synced: 2026-12-18 10:00 PST
 LOCATION:Hiller Aviation Museum\, 601 Skyway Rd.\, San Carlos
 URL:https://www.hiller.org/event/robot-roundup-2/2026-12-27/
 END:VEVENT
@@ -1276,7 +1284,7 @@ BEGIN:VEVENT
 SUMMARY:[SC] Air Power Adventure
 DTSTART;TZID=America/Los_Angeles:20261228T110000
 DTEND;TZID=America/Los_Angeles:20261228T113000
-DTSTAMP:20261217T181403Z
+DTSTAMP:20261218T180001Z
 UID:hiller-293800@local-events
 DESCRIPTION:Air Power Adventure\n\nExperience the amazing power of Earth
  ’s atmosphere in a spectacular science demonstration!\n\nAir may be invi
@@ -1289,7 +1297,7 @@ DESCRIPTION:Air Power Adventure\n\nExperience the amazing power of Earth
  \nFriday December 26\, 2025\n\nGet your tickets\n\nThis Event is included
   with museum admission.\nMuseum Members are Free. Just show your membershi
  p at the door.\n\nAges: Family / kids\nSource: https://www.hiller.org/even
- t/air-power-adventure-2-2-3/\nLast synced: 2026-12-17 10:14 PST
+ t/air-power-adventure-2-2-3/\nLast synced: 2026-12-18 10:00 PST
 LOCATION:Hiller Aviation Museum\, 601 Skyway Rd.\, San Carlos
 URL:https://www.hiller.org/event/air-power-adventure-2-2-3/
 END:VEVENT
@@ -1297,7 +1305,7 @@ BEGIN:VEVENT
 SUMMARY:[SC] U-2 & T-38 Pilot
 DTSTART;TZID=America/Los_Angeles:20261229T110000
 DTEND;TZID=America/Los_Angeles:20261229T120000
-DTSTAMP:20261217T181403Z
+DTSTAMP:20261218T180001Z
 UID:hiller-293802@local-events
 DESCRIPTION:U-2 & T-38 Pilot \nJohn “Huggy” Huggins\nPresentation\nTu
  esday December 29\, 11AM\n\nAfter retiring from active duty in 2014\, Jon 
@@ -1309,7 +1317,7 @@ DESCRIPTION:U-2 & T-38 Pilot \nJohn “Huggy” Huggins\nPresentation\nTu
  popular air show announcer\, known for sharing his passion for aviation wi
  th audiences of all ages.\n\nPresentation is included with Museum admissio
  n.\n\nAges: Family / kids\nSource: https://www.hiller.org/event/u2-t38-pil
- ot/\nLast synced: 2026-12-17 10:14 PST
+ ot/\nLast synced: 2026-12-18 10:00 PST
 LOCATION:Hiller Aviation Museum\, 601 Skyway Rd.\, San Carlos
 URL:https://www.hiller.org/event/u2-t38-pilot/
 END:VEVENT
@@ -1317,7 +1325,7 @@ BEGIN:VEVENT
 SUMMARY:[SC] Happy Birds
 DTSTART;TZID=America/Los_Angeles:20261230T110000
 DTEND;TZID=America/Los_Angeles:20261230T120000
-DTSTAMP:20261217T181403Z
+DTSTAMP:20261218T180001Z
 UID:hiller-291009@local-events
 DESCRIPTION:Happy Birds\n\nThis elite team of parrots\, macaws\, and cocka
  toos takes wing for a dazzling performance featuring a mix of wild and tra
@@ -1331,7 +1339,7 @@ DESCRIPTION:Happy Birds\n\nThis elite team of parrots\, macaws\, and cocka
   included with Museum admission. Free for Museum members. 🌺🦜✈️\n
  \nUpcoming Dates\nWednesday December 30\, 2026 at 11 AM\n\nGet your ticket
  s\n\nThis Event is included with…\n\nAges: All ages\nSource: https://ww
- w.hiller.org/event/happy-birds/\nLast synced: 2026-12-17 10:14 PST
+ w.hiller.org/event/happy-birds/\nLast synced: 2026-12-18 10:00 PST
 LOCATION:Hiller Aviation Museum\, 601 Skyway Rd.\, San Carlos
 URL:https://www.hiller.org/event/happy-birds/
 END:VEVENT
@@ -1339,7 +1347,7 @@ BEGIN:VEVENT
 SUMMARY:[SC] Noon Year’s Eve
 DTSTART;TZID=America/Los_Angeles:20261231T100000
 DTEND;TZID=America/Los_Angeles:20261231T130000
-DTSTAMP:20261217T181403Z
+DTSTAMP:20261218T180001Z
 UID:hiller-283207@local-events
 DESCRIPTION:Noon Year’s Eve Celebration!\n\nThursday\, December 31\n10:0
  0 am – 1:00 pm\n\nKids and parents\, come celebrate the New Year with mu
@@ -1354,7 +1362,7 @@ DESCRIPTION:Noon Year’s Eve Celebration!\n\nThursday\, December 31\n10:0
  lick on the purchase tickets below\, then please log in to your account on
   the ticket page to see Membership…\n\nAges: Family / kids\nSource: http
  s://www.hiller.org/event/noon-years-eve-a-fun-event-kids/\nLast synced: 20
- 26-12-17 10:14 PST
+ 26-12-18 10:00 PST
 LOCATION:Hiller Aviation Museum\, 601 Skyway Rd.\, San Carlos
 URL:https://www.hiller.org/event/noon-years-eve-a-fun-event-kids/
 END:VEVENT
@@ -1362,7 +1370,7 @@ BEGIN:VEVENT
 SUMMARY:[SC] Glider Discovery
 DTSTART;TZID=America/Los_Angeles:20270103T110000
 DTEND;TZID=America/Los_Angeles:20270103T120000
-DTSTAMP:20261217T181403Z
+DTSTAMP:20261218T180001Z
 UID:hiller-10017595@local-events
 DESCRIPTION:Glider Discovery\n\nDiscover the world of flight in a special 
  outdoor family event!\n\nLearn the names of the different parts of the air
@@ -1374,7 +1382,7 @@ DESCRIPTION:Glider Discovery\n\nDiscover the world of flight in a special
  7\n\nGet your tickets\n\nThis Event is included with museum admission.\nM
  useum Members are Free. Just show your membership at the door.\n\nAges: Fa
  mily / kids\nSource: https://www.hiller.org/event/glider-discovery/2027-01
- -03/\nLast synced: 2026-12-17 10:14 PST
+ -03/\nLast synced: 2026-12-18 10:00 PST
 LOCATION:Hiller Aviation Museum\, 601 Skyway Rd.\, San Carlos
 URL:https://www.hiller.org/event/glider-discovery/2027-01-03/
 END:VEVENT
@@ -1382,7 +1390,7 @@ BEGIN:VEVENT
 SUMMARY:[SC] Starlab
 DTSTART;TZID=America/Los_Angeles:20270110T110000
 DTEND;TZID=America/Los_Angeles:20270110T113000
-DTSTAMP:20261217T181403Z
+DTSTAMP:20261218T180001Z
 UID:hiller-10017598@local-events
 DESCRIPTION:Starlab Planetarium\nSpecial 30-Minute Star Shows\n\nFor Adult
  s and Children Ages 5 and Up\nUpcoming Dates\nShows at 11 AM and 1 PM.\nSu
@@ -1396,7 +1404,7 @@ DESCRIPTION:Starlab Planetarium\nSpecial 30-Minute Star Shows\n\nFor Adult
  adult required for each child. Children age 2 and under are not recommende
  d. Participants must be able to crawl through a short tunnel with reduced 
  lighting to…\n\nAges: Family / kids\nSource: https://www.hiller.org/even
- t/starlab/2027-01-10/\nLast synced: 2026-12-17 10:14 PST
+ t/starlab/2027-01-10/\nLast synced: 2026-12-18 10:00 PST
 LOCATION:Hiller Aviation Museum\, 601 Skyway Rd.\, San Carlos
 URL:https://www.hiller.org/event/starlab/2027-01-10/
 END:VEVENT
@@ -1404,7 +1412,7 @@ BEGIN:VEVENT
 SUMMARY:[SC] Starlight Nights
 DTSTART;TZID=America/Los_Angeles:20270114T170000
 DTEND;TZID=America/Los_Angeles:20270114T190000
-DTSTAMP:20261217T181403Z
+DTSTAMP:20261218T180001Z
 UID:hiller-10017586@local-events
 DESCRIPTION:Starlight Nights\n\nFall and winter evenings come alive at the
   Hiller Aviation Museum’s Starlight Nights!  The museum and gift shop r
@@ -1418,7 +1426,7 @@ DESCRIPTION:Starlight Nights\n\nFall and winter evenings come alive at the
  \n\nThis Event is included with museum admission.\nMuseum Members are Fre
  e. Just show your membership at the door.\n\nAges: All ages\nSource: https
  ://www.hiller.org/event/starlight-nights/2027-01-14/\nLast synced: 2026-12
- -17 10:14 PST
+ -18 10:00 PST
 LOCATION:Hiller Aviation Museum\, 601 Skyway Rd.\, San Carlos
 URL:https://www.hiller.org/event/starlight-nights/2027-01-14/
 END:VEVENT
@@ -1426,7 +1434,7 @@ BEGIN:VEVENT
 SUMMARY:[SC] Scout Day
 DTSTART;TZID=America/Los_Angeles:20270117T100000
 DTEND;TZID=America/Los_Angeles:20270117T170000
-DTSTAMP:20261217T181403Z
+DTSTAMP:20261218T180001Z
 UID:hiller-10017549@local-events
 DESCRIPTION:Scout Day\n\nThe Hiller Aviation Museum provides complimentary
   admission to all BSA Scouts and Girl Scouts in uniform on Scout Days!  V
@@ -1440,7 +1448,7 @@ DESCRIPTION:Scout Day\n\nThe Hiller Aviation Museum provides complimentary
   aviation discovery.  Adult leaders in uniform or with Scout ID are also 
  admitted at no charge.  Standard admission fees apply for parents and sib
  lings (no charge…\n\nAges: All ages\nSource: https://www.hiller.org/even
- t/scout-day/2027-01-17/\nLast synced: 2026-12-17 10:14 PST
+ t/scout-day/2027-01-17/\nLast synced: 2026-12-18 10:00 PST
 LOCATION:Hiller Aviation Museum\, 601 Skyway Rd.\, San Carlos
 URL:https://www.hiller.org/event/scout-day/2027-01-17/
 END:VEVENT
@@ -1448,7 +1456,7 @@ BEGIN:VEVENT
 SUMMARY:[SC] Wind Racers
 DTSTART;TZID=America/Los_Angeles:20270117T110000
 DTEND;TZID=America/Los_Angeles:20270117T120000
-DTSTAMP:20261217T181403Z
+DTSTAMP:20261218T180001Z
 UID:hiller-10017605@local-events
 DESCRIPTION:Wind Racers\n\nHarness the power of the wind as you design\, b
  uild\, and race your own Wind Racer sail!\n\nExperiment with sails and cre
@@ -1459,7 +1467,7 @@ DESCRIPTION:Wind Racers\n\nHarness the power of the wind as you design\, b
  et your tickets\n\nThis Event is included with museum admission.\nMuseum 
  Members are Free. Just show your membership at the door.\n\nAges: All ages
  \nSource: https://www.hiller.org/event/wind-racers/2027-01-17/\nLast synce
- d: 2026-12-17 10:14 PST
+ d: 2026-12-18 10:00 PST
 LOCATION:Hiller Aviation Museum\, 601 Skyway Rd.\, San Carlos
 URL:https://www.hiller.org/event/wind-racers/2027-01-17/
 END:VEVENT
@@ -1467,7 +1475,7 @@ BEGIN:VEVENT
 SUMMARY:[SC] Straw Rocket Workshop
 DTSTART;TZID=America/Los_Angeles:20270124T110000
 DTEND;TZID=America/Los_Angeles:20270124T120000
-DTSTAMP:20261217T181403Z
+DTSTAMP:20261218T180001Z
 UID:hiller-10017602@local-events
 DESCRIPTION:Straw Rocket Workshop\n\nExplore the world of rocketry!\nEach 
  Air Rocket Blastoff features an introduction to rocketry and Newton’s Th
@@ -1479,7 +1487,7 @@ DESCRIPTION:Straw Rocket Workshop\n\nExplore the world of rocketry!\nEach
  24\, 2027\nSunday March 21\, 2027\n\nGet your tickets\n\nThis Event is in
  cluded with museum admission.\nMuseum Members are Free. Just show your mem
  bership at the door.\n\nAges: All ages\nSource: https://www.hiller.org/eve
- nt/straw-rocket-workshop-2/2027-01-24/\nLast synced: 2026-12-17 10:14 PST
+ nt/straw-rocket-workshop-2/2027-01-24/\nLast synced: 2026-12-18 10:00 PST
 LOCATION:Hiller Aviation Museum\, 601 Skyway Rd.\, San Carlos
 URL:https://www.hiller.org/event/straw-rocket-workshop-2/2027-01-24/
 END:VEVENT
@@ -1487,7 +1495,7 @@ BEGIN:VEVENT
 SUMMARY:[SC] Starlab
 DTSTART;TZID=America/Los_Angeles:20270130T110000
 DTEND;TZID=America/Los_Angeles:20270130T113000
-DTSTAMP:20261217T181403Z
+DTSTAMP:20261218T180001Z
 UID:hiller-10017599@local-events
 DESCRIPTION:Starlab Planetarium\nSpecial 30-Minute Star Shows\n\nFor Adult
  s and Children Ages 5 and Up\nUpcoming Dates\nShows at 11 AM and 1 PM.\nSu
@@ -1501,7 +1509,7 @@ DESCRIPTION:Starlab Planetarium\nSpecial 30-Minute Star Shows\n\nFor Adult
  adult required for each child. Children age 2 and under are not recommende
  d. Participants must be able to crawl through a short tunnel with reduced 
  lighting to…\n\nAges: Family / kids\nSource: https://www.hiller.org/even
- t/starlab/2027-01-30/\nLast synced: 2026-12-17 10:14 PST
+ t/starlab/2027-01-30/\nLast synced: 2026-12-18 10:00 PST
 LOCATION:Hiller Aviation Museum\, 601 Skyway Rd.\, San Carlos
 URL:https://www.hiller.org/event/starlab/2027-01-30/
 END:VEVENT
@@ -1509,7 +1517,7 @@ BEGIN:VEVENT
 SUMMARY:[SC] Virtual Reality
 DTSTART;TZID=America/Los_Angeles:20270131T110000
 DTEND;TZID=America/Los_Angeles:20270131T120000
-DTSTAMP:20261217T181403Z
+DTSTAMP:20261218T180001Z
 UID:hiller-291271@local-events
 DESCRIPTION:Virtual Reality Experience\n\nUpcoming Dates\nSunday January 3
  1\, 2027\n\nExperience immersive virtual reality adventures!\n From stepp
@@ -1523,7 +1531,7 @@ DESCRIPTION:Virtual Reality Experience\n\nUpcoming Dates\nSunday January 3
  Strip.\n\nShuttle Landing\nPilot the historic US space shuttle to an unpow
  ered landing at the Kennedy Space Center in Florida!\n\nAerobatic Flight\n
  Master the controls of…\n\nAges: All ages\nSource: https://www.hiller.or
- g/event/virtual-reality/\nLast synced: 2026-12-17 10:14 PST
+ g/event/virtual-reality/\nLast synced: 2026-12-18 10:00 PST
 LOCATION:Hiller Aviation Museum\, 601 Skyway Rd.\, San Carlos
 URL:https://www.hiller.org/event/virtual-reality/
 END:VEVENT
@@ -1531,7 +1539,7 @@ BEGIN:VEVENT
 SUMMARY:[SC] Aero Design Challenge (ADC)
 DTSTART;TZID=America/Los_Angeles:20270207T133000
 DTEND;TZID=America/Los_Angeles:20270207T160000
-DTSTAMP:20261217T181403Z
+DTSTAMP:20261218T180001Z
 UID:hiller-289528@local-events
 DESCRIPTION:Aero Design Challenge\nGrades 4-8\n\nAero Design Challenge is 
  an exploration into design and engineering. Each 2.5-hour program explores
@@ -1545,7 +1553,7 @@ DESCRIPTION:Aero Design Challenge\nGrades 4-8\n\nAero Design Challenge is
  um School Group Size of 30 Students Required\n\nFULLY BOOKED FOR 2024-2025
  .\nCheck back in September for the 2025-2026 school year theme and…\n\nA
  ges: All ages\nSource: https://www.hiller.org/event/adc/\nLast synced: 202
- 6-12-17 10:14 PST
+ 6-12-18 10:00 PST
 LOCATION:Hiller Aviation Museum\, 601 Skyway Rd.\, San Carlos
 URL:https://www.hiller.org/event/adc/
 END:VEVENT
@@ -1553,7 +1561,7 @@ BEGIN:VEVENT
 SUMMARY:[SC] Starlight Nights
 DTSTART;TZID=America/Los_Angeles:20270212T170000
 DTEND;TZID=America/Los_Angeles:20270212T190000
-DTSTAMP:20261217T181403Z
+DTSTAMP:20261218T180001Z
 UID:hiller-10017587@local-events
 DESCRIPTION:Starlight Nights\n\nFall and winter evenings come alive at the
   Hiller Aviation Museum’s Starlight Nights!  The museum and gift shop r
@@ -1567,7 +1575,7 @@ DESCRIPTION:Starlight Nights\n\nFall and winter evenings come alive at the
  \n\nThis Event is included with museum admission.\nMuseum Members are Fre
  e. Just show your membership at the door.\n\nAges: All ages\nSource: https
  ://www.hiller.org/event/starlight-nights/2027-02-12/\nLast synced: 2026-12
- -17 10:14 PST
+ -18 10:00 PST
 LOCATION:Hiller Aviation Museum\, 601 Skyway Rd.\, San Carlos
 URL:https://www.hiller.org/event/starlight-nights/2027-02-12/
 END:VEVENT
@@ -1575,7 +1583,7 @@ BEGIN:VEVENT
 SUMMARY:[SC] Helicopter Adventure
 DTSTART;TZID=America/Los_Angeles:20270221T110000
 DTEND;TZID=America/Los_Angeles:20270221T120000
-DTSTAMP:20261217T181403Z
+DTSTAMP:20261218T180001Z
 UID:hiller-10017597@local-events
 DESCRIPTION:Helicopter Adventure\n\nDiscover the world of vertical flight!
  \n\nEach Helicopter Adventure starts with an introduction to the developme
@@ -1587,7 +1595,7 @@ DESCRIPTION:Helicopter Adventure\n\nDiscover the world of vertical flight!
  ts\n\nThis Event is included with museum admission.\nMuseum Members are F
  ree. Just show your membership at the door.\n\nAges: All ages\nSource: htt
  ps://www.hiller.org/event/helicopter-adventure/2027-02-21/\nLast synced: 2
- 026-12-17 10:14 PST
+ 026-12-18 10:00 PST
 LOCATION:Hiller Aviation Museum\, 601 Skyway Rd.\, San Carlos
 URL:https://www.hiller.org/event/helicopter-adventure/2027-02-21/
 END:VEVENT
@@ -1595,7 +1603,7 @@ BEGIN:VEVENT
 SUMMARY:[SC] Starlab
 DTSTART;TZID=America/Los_Angeles:20270227T110000
 DTEND;TZID=America/Los_Angeles:20270227T113000
-DTSTAMP:20261217T181403Z
+DTSTAMP:20261218T180001Z
 UID:hiller-10017600@local-events
 DESCRIPTION:Starlab Planetarium\nSpecial 30-Minute Star Shows\n\nFor Adult
  s and Children Ages 5 and Up\nUpcoming Dates\nShows at 11 AM and 1 PM.\nSu
@@ -1609,7 +1617,7 @@ DESCRIPTION:Starlab Planetarium\nSpecial 30-Minute Star Shows\n\nFor Adult
  adult required for each child. Children age 2 and under are not recommende
  d. Participants must be able to crawl through a short tunnel with reduced 
  lighting to…\n\nAges: Family / kids\nSource: https://www.hiller.org/even
- t/starlab/2027-02-27/\nLast synced: 2026-12-17 10:14 PST
+ t/starlab/2027-02-27/\nLast synced: 2026-12-18 10:00 PST
 LOCATION:Hiller Aviation Museum\, 601 Skyway Rd.\, San Carlos
 URL:https://www.hiller.org/event/starlab/2027-02-27/
 END:VEVENT
@@ -1617,7 +1625,7 @@ BEGIN:VEVENT
 SUMMARY:[SC] Astrobiology\, Planetary Protection &  Searching for ET
 DTSTART;TZID=America/Los_Angeles:20270227T110000
 DTEND;TZID=America/Los_Angeles:20270227T120000
-DTSTAMP:20261217T181403Z
+DTSTAMP:20261218T180001Z
 UID:hiller-294524@local-events
 DESCRIPTION:Astrobiology\, Planetary Protection &  Searching for ET\nPlan
  ning Robotic & Human Missions in the Solar System \nBy DR. Margaret Race
@@ -1631,7 +1639,7 @@ DESCRIPTION:Astrobiology\, Planetary Protection &  Searching for ET\nPlan
  ilders actually consider  even MORE ideas about alien life– applying  
  cross-disciplinary notions about space travel  with  details about rocke
  t technology as well as actual data on…\n\nAges: All ages\nSource: https
- ://www.hiller.org/event/astro_planet_et/\nLast synced: 2026-12-17 10:14 PS
+ ://www.hiller.org/event/astro_planet_et/\nLast synced: 2026-12-18 10:00 PS
  T
 LOCATION:Hiller Aviation Museum\, 601 Skyway Rd.\, San Carlos
 URL:https://www.hiller.org/event/astro_planet_et/
@@ -1640,7 +1648,7 @@ BEGIN:VEVENT
 SUMMARY:[SC] Wind Racers
 DTSTART;TZID=America/Los_Angeles:20270228T110000
 DTEND;TZID=America/Los_Angeles:20270228T120000
-DTSTAMP:20261217T181403Z
+DTSTAMP:20261218T180001Z
 UID:hiller-10017606@local-events
 DESCRIPTION:Wind Racers\n\nHarness the power of the wind as you design\, b
  uild\, and race your own Wind Racer sail!\n\nExperiment with sails and cre
@@ -1651,7 +1659,7 @@ DESCRIPTION:Wind Racers\n\nHarness the power of the wind as you design\, b
  et your tickets\n\nThis Event is included with museum admission.\nMuseum 
  Members are Free. Just show your membership at the door.\n\nAges: All ages
  \nSource: https://www.hiller.org/event/wind-racers/2027-02-28/\nLast synce
- d: 2026-12-17 10:14 PST
+ d: 2026-12-18 10:00 PST
 LOCATION:Hiller Aviation Museum\, 601 Skyway Rd.\, San Carlos
 URL:https://www.hiller.org/event/wind-racers/2027-02-28/
 END:VEVENT
@@ -1659,7 +1667,7 @@ BEGIN:VEVENT
 SUMMARY:[SC] Glider Discovery
 DTSTART;TZID=America/Los_Angeles:20270307T110000
 DTEND;TZID=America/Los_Angeles:20270307T120000
-DTSTAMP:20261217T181403Z
+DTSTAMP:20261218T180001Z
 UID:hiller-10017596@local-events
 DESCRIPTION:Glider Discovery\n\nDiscover the world of flight in a special 
  outdoor family event!\n\nLearn the names of the different parts of the air
@@ -1671,7 +1679,7 @@ DESCRIPTION:Glider Discovery\n\nDiscover the world of flight in a special
  7\n\nGet your tickets\n\nThis Event is included with museum admission.\nM
  useum Members are Free. Just show your membership at the door.\n\nAges: Fa
  mily / kids\nSource: https://www.hiller.org/event/glider-discovery/2027-03
- -07/\nLast synced: 2026-12-17 10:14 PST
+ -07/\nLast synced: 2026-12-18 10:00 PST
 LOCATION:Hiller Aviation Museum\, 601 Skyway Rd.\, San Carlos
 URL:https://www.hiller.org/event/glider-discovery/2027-03-07/
 END:VEVENT
@@ -1679,7 +1687,7 @@ BEGIN:VEVENT
 SUMMARY:[SC] Paint-A-Plane
 DTSTART;TZID=America/Los_Angeles:20270314T100000
 DTEND;TZID=America/Los_Angeles:20270314T120000
-DTSTAMP:20261217T181403Z
+DTSTAMP:20261218T180001Z
 UID:hiller-292903@local-events
 DESCRIPTION:Paint-A-Plane\n\nJoin the excitement with special activities j
  ust for kids!  Paint-A-Plane\, Aircraft checkouts\, cockpit exploration\,
@@ -1693,8 +1701,8 @@ DESCRIPTION:Paint-A-Plane\n\nJoin the excitement with special activities j
  n Cockpit Aircraft\n\n**Weather Dependent\n\nHalloween Paint-A-Plane\nOcto
  ber\nSaturday October 23\, 2027\nSunday October 24\, 2027\n\nVertical Wind
   Tunnels & Ghosticopters\nSpecial Spooky…\n\nAges: Family / kids\nSource
- : https://www.hiller.org/event/paint-a-plane/\nLast synced: 2026-12-17 10:
- 14 PST
+ : https://www.hiller.org/event/paint-a-plane/\nLast synced: 2026-12-18 10:
+ 00 PST
 LOCATION:Hiller Aviation Museum\, 601 Skyway Rd.\, San Carlos
 URL:https://www.hiller.org/event/paint-a-plane/
 END:VEVENT
@@ -1702,7 +1710,7 @@ BEGIN:VEVENT
 SUMMARY:[SC] The Great Leprechaun Landing
 DTSTART;TZID=America/Los_Angeles:20270315T100000
 DTEND;TZID=America/Los_Angeles:20270315T120000
-DTSTAMP:20261217T181403Z
+DTSTAMP:20261218T180001Z
 UID:hiller-282297@local-events
 DESCRIPTION:The Great Leprechaun Landing​\n\nSomething GREEN is coming i
  n for a landing at the Hiller Aviation Museum!\n\n \n\nCelebrate St. Patr
@@ -1716,7 +1724,7 @@ DESCRIPTION:The Great Leprechaun Landing​\n\nSomething GREEN is coming i
  lebration for the entire family.\n\nEvent included with Museum admission.
  \n\nChildren wearing green receive a special toy to commemorate the occasi
  on!\n\nMake your plans to join…\n\nAges: Family / kids\nSource: https://
- www.hiller.org/event/leprechaun/\nLast synced: 2026-12-17 10:14 PST
+ www.hiller.org/event/leprechaun/\nLast synced: 2026-12-18 10:00 PST
 LOCATION:Hiller Aviation Museum\, 601 Skyway Rd.\, San Carlos
 URL:https://www.hiller.org/event/leprechaun/
 END:VEVENT
@@ -1724,7 +1732,7 @@ BEGIN:VEVENT
 SUMMARY:[SC] Starlab
 DTSTART;TZID=America/Los_Angeles:20270320T110000
 DTEND;TZID=America/Los_Angeles:20270320T113000
-DTSTAMP:20261217T181403Z
+DTSTAMP:20261218T180001Z
 UID:hiller-10017601@local-events
 DESCRIPTION:Starlab Planetarium\nSpecial 30-Minute Star Shows\n\nFor Adult
  s and Children Ages 5 and Up\nUpcoming Dates\nShows at 11 AM and 1 PM.\nSu
@@ -1738,7 +1746,7 @@ DESCRIPTION:Starlab Planetarium\nSpecial 30-Minute Star Shows\n\nFor Adult
  adult required for each child. Children age 2 and under are not recommende
  d. Participants must be able to crawl through a short tunnel with reduced 
  lighting to…\n\nAges: Family / kids\nSource: https://www.hiller.org/even
- t/starlab/2027-03-20/\nLast synced: 2026-12-17 10:14 PST
+ t/starlab/2027-03-20/\nLast synced: 2026-12-18 10:00 PST
 LOCATION:Hiller Aviation Museum\, 601 Skyway Rd.\, San Carlos
 URL:https://www.hiller.org/event/starlab/2027-03-20/
 END:VEVENT
@@ -1746,7 +1754,7 @@ BEGIN:VEVENT
 SUMMARY:[SC] Straw Rocket Workshop
 DTSTART;TZID=America/Los_Angeles:20270321T110000
 DTEND;TZID=America/Los_Angeles:20270321T120000
-DTSTAMP:20261217T181403Z
+DTSTAMP:20261218T180001Z
 UID:hiller-10017603@local-events
 DESCRIPTION:Straw Rocket Workshop\n\nExplore the world of rocketry!\nEach 
  Air Rocket Blastoff features an introduction to rocketry and Newton’s Th
@@ -1758,7 +1766,7 @@ DESCRIPTION:Straw Rocket Workshop\n\nExplore the world of rocketry!\nEach
  24\, 2027\nSunday March 21\, 2027\n\nGet your tickets\n\nThis Event is in
  cluded with museum admission.\nMuseum Members are Free. Just show your mem
  bership at the door.\n\nAges: All ages\nSource: https://www.hiller.org/eve
- nt/straw-rocket-workshop-2/2027-03-21/\nLast synced: 2026-12-17 10:14 PST
+ nt/straw-rocket-workshop-2/2027-03-21/\nLast synced: 2026-12-18 10:00 PST
 LOCATION:Hiller Aviation Museum\, 601 Skyway Rd.\, San Carlos
 URL:https://www.hiller.org/event/straw-rocket-workshop-2/2027-03-21/
 END:VEVENT
@@ -1766,7 +1774,7 @@ BEGIN:VEVENT
 SUMMARY:[SC] Easter Bunny Arrives by Helicopter!
 DTSTART;TZID=America/Los_Angeles:20270327T100000
 DTEND;TZID=America/Los_Angeles:20270327T120000
-DTSTAMP:20261217T181403Z
+DTSTAMP:20261218T180001Z
 UID:hiller-282336@local-events
 DESCRIPTION:Family fun for Kids on the San Francisco Peninsula\n\nEaster B
  unny Arrives by Helicopter!\n\nThe following activities are from 10 am –
@@ -1780,8 +1788,8 @@ DESCRIPTION:Family fun for Kids on the San Francisco Peninsula\n\nEaster B
   on Saturday\, March 27\, from 10 AM to 12 PM for a morning filled with co
  lorful surprises\, festive activities\, and plenty of springtime fun!\n\nT
  he Easter Bunny makes a…\n\nAges: Family / kids\nSource: https://www.hil
- ler.org/event/easter-bunny-arrives-by-helicopter/\nLast synced: 2026-12-17
-  10:14 PST
+ ler.org/event/easter-bunny-arrives-by-helicopter/\nLast synced: 2026-12-18
+  10:00 PST
 LOCATION:Hiller Aviation Museum\, 601 Skyway Rd.\, San Carlos
 URL:https://www.hiller.org/event/easter-bunny-arrives-by-helicopter/
 END:VEVENT
@@ -1789,7 +1797,7 @@ BEGIN:VEVENT
 SUMMARY:[SC] Wind Racers
 DTSTART;TZID=America/Los_Angeles:20270425T110000
 DTEND;TZID=America/Los_Angeles:20270425T120000
-DTSTAMP:20261217T181403Z
+DTSTAMP:20261218T180001Z
 UID:hiller-10017607@local-events
 DESCRIPTION:Wind Racers\n\nHarness the power of the wind as you design\, b
  uild\, and race your own Wind Racer sail!\n\nExperiment with sails and cre
@@ -1800,7 +1808,7 @@ DESCRIPTION:Wind Racers\n\nHarness the power of the wind as you design\, b
  et your tickets\n\nThis Event is included with museum admission.\nMuseum 
  Members are Free. Just show your membership at the door.\n\nAges: All ages
  \nSource: https://www.hiller.org/event/wind-racers/2027-04-25/\nLast synce
- d: 2026-12-17 10:14 PST
+ d: 2026-12-18 10:00 PST
 LOCATION:Hiller Aviation Museum\, 601 Skyway Rd.\, San Carlos
 URL:https://www.hiller.org/event/wind-racers/2027-04-25/
 END:VEVENT
@@ -1808,7 +1816,7 @@ BEGIN:VEVENT
 SUMMARY:[SC] Scout Day
 DTSTART;TZID=America/Los_Angeles:20270502T100000
 DTEND;TZID=America/Los_Angeles:20270502T170000
-DTSTAMP:20261217T181403Z
+DTSTAMP:20261218T180001Z
 UID:hiller-10017550@local-events
 DESCRIPTION:Scout Day\n\nThe Hiller Aviation Museum provides complimentary
   admission to all BSA Scouts and Girl Scouts in uniform on Scout Days!  V
@@ -1822,7 +1830,7 @@ DESCRIPTION:Scout Day\n\nThe Hiller Aviation Museum provides complimentary
   aviation discovery.  Adult leaders in uniform or with Scout ID are also 
  admitted at no charge.  Standard admission fees apply for parents and sib
  lings (no charge…\n\nAges: All ages\nSource: https://www.hiller.org/even
- t/scout-day/2027-05-02/\nLast synced: 2026-12-17 10:14 PST
+ t/scout-day/2027-05-02/\nLast synced: 2026-12-18 10:00 PST
 LOCATION:Hiller Aviation Museum\, 601 Skyway Rd.\, San Carlos
 URL:https://www.hiller.org/event/scout-day/2027-05-02/
 END:VEVENT
@@ -1830,12 +1838,12 @@ BEGIN:VEVENT
 SUMMARY:[LAH] Archery
 DTSTART;TZID=America/Los_Angeles:20261219T110000
 DTEND;TZID=America/Los_Angeles:20261219T120000
-DTSTAMP:20261217T181403Z
+DTSTAMP:20261218T180001Z
 UID:hiddenvilla-460-202612191100@local-events
 DESCRIPTION:Hidden Villa program.\n\nSource: https://www.hiddenvilla.org/p
  rograms/catalog/460-archery/region-HV/\n\nAges: Family / all ages\nRegistr
  ation: required\nSource: https://www.hiddenvilla.org/programs/catalog/460-
- archery/region-HV/\nLast synced: 2026-12-17 10:14 PST
+ archery/region-HV/\nLast synced: 2026-12-18 10:00 PST
 LOCATION:Hidden Villa\, 26870 Moody Road\, Los Altos Hills\, CA 94022
 URL:https://www.hiddenvilla.org/programs/catalog/460-archery/region-HV/
 END:VEVENT
@@ -1843,12 +1851,12 @@ BEGIN:VEVENT
 SUMMARY:[LAH] Archery
 DTSTART;TZID=America/Los_Angeles:20261219T130000
 DTEND;TZID=America/Los_Angeles:20261219T140000
-DTSTAMP:20261217T181403Z
+DTSTAMP:20261218T180001Z
 UID:hiddenvilla-460-202612191300@local-events
 DESCRIPTION:Hidden Villa program.\n\nSource: https://www.hiddenvilla.org/p
  rograms/catalog/460-archery/region-HV/\n\nAges: Family / all ages\nRegistr
  ation: required\nSource: https://www.hiddenvilla.org/programs/catalog/460-
- archery/region-HV/\nLast synced: 2026-12-17 10:14 PST
+ archery/region-HV/\nLast synced: 2026-12-18 10:00 PST
 LOCATION:Hidden Villa\, 26870 Moody Road\, Los Altos Hills\, CA 94022
 URL:https://www.hiddenvilla.org/programs/catalog/460-archery/region-HV/
 END:VEVENT
@@ -1856,12 +1864,12 @@ BEGIN:VEVENT
 SUMMARY:[LAH] Archery
 DTSTART;TZID=America/Los_Angeles:20270109T110000
 DTEND;TZID=America/Los_Angeles:20270109T120000
-DTSTAMP:20261217T181403Z
+DTSTAMP:20261218T180001Z
 UID:hiddenvilla-460-202701091100@local-events
 DESCRIPTION:Hidden Villa program.\n\nSource: https://www.hiddenvilla.org/p
  rograms/catalog/460-archery/region-HV/\n\nAges: Family / all ages\nRegistr
  ation: required\nSource: https://www.hiddenvilla.org/programs/catalog/460-
- archery/region-HV/\nLast synced: 2026-12-17 10:14 PST
+ archery/region-HV/\nLast synced: 2026-12-18 10:00 PST
 LOCATION:Hidden Villa\, 26870 Moody Road\, Los Altos Hills\, CA 94022
 URL:https://www.hiddenvilla.org/programs/catalog/460-archery/region-HV/
 END:VEVENT
@@ -1869,12 +1877,12 @@ BEGIN:VEVENT
 SUMMARY:[LAH] Archery
 DTSTART;TZID=America/Los_Angeles:20270109T130000
 DTEND;TZID=America/Los_Angeles:20270109T140000
-DTSTAMP:20261217T181403Z
+DTSTAMP:20261218T180001Z
 UID:hiddenvilla-460-202701091300@local-events
 DESCRIPTION:Hidden Villa program.\n\nSource: https://www.hiddenvilla.org/p
  rograms/catalog/460-archery/region-HV/\n\nAges: Family / all ages\nRegistr
  ation: required\nSource: https://www.hiddenvilla.org/programs/catalog/460-
- archery/region-HV/\nLast synced: 2026-12-17 10:14 PST
+ archery/region-HV/\nLast synced: 2026-12-18 10:00 PST
 LOCATION:Hidden Villa\, 26870 Moody Road\, Los Altos Hills\, CA 94022
 URL:https://www.hiddenvilla.org/programs/catalog/460-archery/region-HV/
 END:VEVENT
@@ -1882,12 +1890,12 @@ BEGIN:VEVENT
 SUMMARY:[LAH] Archery
 DTSTART;TZID=America/Los_Angeles:20270123T110000
 DTEND;TZID=America/Los_Angeles:20270123T120000
-DTSTAMP:20261217T181403Z
+DTSTAMP:20261218T180001Z
 UID:hiddenvilla-460-202701231100@local-events
 DESCRIPTION:Hidden Villa program.\n\nSource: https://www.hiddenvilla.org/p
  rograms/catalog/460-archery/region-HV/\n\nAges: Family / all ages\nRegistr
  ation: required\nSource: https://www.hiddenvilla.org/programs/catalog/460-
- archery/region-HV/\nLast synced: 2026-12-17 10:14 PST
+ archery/region-HV/\nLast synced: 2026-12-18 10:00 PST
 LOCATION:Hidden Villa\, 26870 Moody Road\, Los Altos Hills\, CA 94022
 URL:https://www.hiddenvilla.org/programs/catalog/460-archery/region-HV/
 END:VEVENT
@@ -1895,12 +1903,12 @@ BEGIN:VEVENT
 SUMMARY:[LAH] Archery
 DTSTART;TZID=America/Los_Angeles:20270123T130000
 DTEND;TZID=America/Los_Angeles:20270123T140000
-DTSTAMP:20261217T181403Z
+DTSTAMP:20261218T180001Z
 UID:hiddenvilla-460-202701231300@local-events
 DESCRIPTION:Hidden Villa program.\n\nSource: https://www.hiddenvilla.org/p
  rograms/catalog/460-archery/region-HV/\n\nAges: Family / all ages\nRegistr
  ation: required\nSource: https://www.hiddenvilla.org/programs/catalog/460-
- archery/region-HV/\nLast synced: 2026-12-17 10:14 PST
+ archery/region-HV/\nLast synced: 2026-12-18 10:00 PST
 LOCATION:Hidden Villa\, 26870 Moody Road\, Los Altos Hills\, CA 94022
 URL:https://www.hiddenvilla.org/programs/catalog/460-archery/region-HV/
 END:VEVENT
@@ -1908,12 +1916,12 @@ BEGIN:VEVENT
 SUMMARY:[LAH] Archery
 DTSTART;TZID=America/Los_Angeles:20270206T110000
 DTEND;TZID=America/Los_Angeles:20270206T120000
-DTSTAMP:20261217T181403Z
+DTSTAMP:20261218T180001Z
 UID:hiddenvilla-460-202702061100@local-events
 DESCRIPTION:Hidden Villa program.\n\nSource: https://www.hiddenvilla.org/p
  rograms/catalog/460-archery/region-HV/\n\nAges: Family / all ages\nRegistr
  ation: required\nSource: https://www.hiddenvilla.org/programs/catalog/460-
- archery/region-HV/\nLast synced: 2026-12-17 10:14 PST
+ archery/region-HV/\nLast synced: 2026-12-18 10:00 PST
 LOCATION:Hidden Villa\, 26870 Moody Road\, Los Altos Hills\, CA 94022
 URL:https://www.hiddenvilla.org/programs/catalog/460-archery/region-HV/
 END:VEVENT
@@ -1921,12 +1929,12 @@ BEGIN:VEVENT
 SUMMARY:[LAH] Archery
 DTSTART;TZID=America/Los_Angeles:20270220T110000
 DTEND;TZID=America/Los_Angeles:20270220T120000
-DTSTAMP:20261217T181403Z
+DTSTAMP:20261218T180001Z
 UID:hiddenvilla-460-202702201100@local-events
 DESCRIPTION:Hidden Villa program.\n\nSource: https://www.hiddenvilla.org/p
  rograms/catalog/460-archery/region-HV/\n\nAges: Family / all ages\nRegistr
  ation: required\nSource: https://www.hiddenvilla.org/programs/catalog/460-
- archery/region-HV/\nLast synced: 2026-12-17 10:14 PST
+ archery/region-HV/\nLast synced: 2026-12-18 10:00 PST
 LOCATION:Hidden Villa\, 26870 Moody Road\, Los Altos Hills\, CA 94022
 URL:https://www.hiddenvilla.org/programs/catalog/460-archery/region-HV/
 END:VEVENT
@@ -1934,13 +1942,13 @@ BEGIN:VEVENT
 SUMMARY:[LAH] Winter Drop In Programs
 DTSTART;TZID=America/Los_Angeles:20261219T130000
 DTEND;TZID=America/Los_Angeles:20261219T150000
-DTSTAMP:20261217T181403Z
+DTSTAMP:20261218T180001Z
 UID:hiddenvilla-572-202612191300@local-events
 DESCRIPTION:Hidden Villa program.\n\nSource: https://www.hiddenvilla.org/p
  rograms/catalog/572-winter-drop-in-programs/region-HV/\n\nAges: Family / a
  ll ages\nRegistration: required\nSource: https://www.hiddenvilla.org/progr
  ams/catalog/572-winter-drop-in-programs/region-HV/\nLast synced: 2026-12-1
- 7 10:14 PST
+ 8 10:00 PST
 LOCATION:Hidden Villa\, 26870 Moody Road\, Los Altos Hills\, CA 94022
 URL:https://www.hiddenvilla.org/programs/catalog/572-winter-drop-in-progra
  ms/region-HV/
@@ -1949,13 +1957,13 @@ BEGIN:VEVENT
 SUMMARY:[LAH] Winter Drop In Programs
 DTSTART;TZID=America/Los_Angeles:20261221T100000
 DTEND;TZID=America/Los_Angeles:20261221T120000
-DTSTAMP:20261217T181403Z
+DTSTAMP:20261218T180001Z
 UID:hiddenvilla-572-202612211000@local-events
 DESCRIPTION:Hidden Villa program.\n\nSource: https://www.hiddenvilla.org/p
  rograms/catalog/572-winter-drop-in-programs/region-HV/\n\nAges: Family / a
  ll ages\nRegistration: required\nSource: https://www.hiddenvilla.org/progr
  ams/catalog/572-winter-drop-in-programs/region-HV/\nLast synced: 2026-12-1
- 7 10:14 PST
+ 8 10:00 PST
 LOCATION:Hidden Villa\, 26870 Moody Road\, Los Altos Hills\, CA 94022
 URL:https://www.hiddenvilla.org/programs/catalog/572-winter-drop-in-progra
  ms/region-HV/
@@ -1964,13 +1972,13 @@ BEGIN:VEVENT
 SUMMARY:[LAH] Winter Drop In Programs
 DTSTART;TZID=America/Los_Angeles:20261221T130000
 DTEND;TZID=America/Los_Angeles:20261221T150000
-DTSTAMP:20261217T181403Z
+DTSTAMP:20261218T180001Z
 UID:hiddenvilla-572-202612211300@local-events
 DESCRIPTION:Hidden Villa program.\n\nSource: https://www.hiddenvilla.org/p
  rograms/catalog/572-winter-drop-in-programs/region-HV/\n\nAges: Family / a
  ll ages\nRegistration: required\nSource: https://www.hiddenvilla.org/progr
  ams/catalog/572-winter-drop-in-programs/region-HV/\nLast synced: 2026-12-1
- 7 10:14 PST
+ 8 10:00 PST
 LOCATION:Hidden Villa\, 26870 Moody Road\, Los Altos Hills\, CA 94022
 URL:https://www.hiddenvilla.org/programs/catalog/572-winter-drop-in-progra
  ms/region-HV/
@@ -1979,13 +1987,13 @@ BEGIN:VEVENT
 SUMMARY:[LAH] Winter Drop In Programs
 DTSTART;TZID=America/Los_Angeles:20261222T100000
 DTEND;TZID=America/Los_Angeles:20261222T120000
-DTSTAMP:20261217T181403Z
+DTSTAMP:20261218T180001Z
 UID:hiddenvilla-572-202612221000@local-events
 DESCRIPTION:Hidden Villa program.\n\nSource: https://www.hiddenvilla.org/p
  rograms/catalog/572-winter-drop-in-programs/region-HV/\n\nAges: Family / a
  ll ages\nRegistration: required\nSource: https://www.hiddenvilla.org/progr
  ams/catalog/572-winter-drop-in-programs/region-HV/\nLast synced: 2026-12-1
- 7 10:14 PST
+ 8 10:00 PST
 LOCATION:Hidden Villa\, 26870 Moody Road\, Los Altos Hills\, CA 94022
 URL:https://www.hiddenvilla.org/programs/catalog/572-winter-drop-in-progra
  ms/region-HV/
@@ -1994,13 +2002,13 @@ BEGIN:VEVENT
 SUMMARY:[LAH] Winter Drop In Programs
 DTSTART;TZID=America/Los_Angeles:20261222T130000
 DTEND;TZID=America/Los_Angeles:20261222T150000
-DTSTAMP:20261217T181403Z
+DTSTAMP:20261218T180001Z
 UID:hiddenvilla-572-202612221300@local-events
 DESCRIPTION:Hidden Villa program.\n\nSource: https://www.hiddenvilla.org/p
  rograms/catalog/572-winter-drop-in-programs/region-HV/\n\nAges: Family / a
  ll ages\nRegistration: required\nSource: https://www.hiddenvilla.org/progr
  ams/catalog/572-winter-drop-in-programs/region-HV/\nLast synced: 2026-12-1
- 7 10:14 PST
+ 8 10:00 PST
 LOCATION:Hidden Villa\, 26870 Moody Road\, Los Altos Hills\, CA 94022
 URL:https://www.hiddenvilla.org/programs/catalog/572-winter-drop-in-progra
  ms/region-HV/
@@ -2009,13 +2017,13 @@ BEGIN:VEVENT
 SUMMARY:[LAH] Winter Drop In Programs
 DTSTART;TZID=America/Los_Angeles:20261223T100000
 DTEND;TZID=America/Los_Angeles:20261223T120000
-DTSTAMP:20261217T181403Z
+DTSTAMP:20261218T180001Z
 UID:hiddenvilla-572-202612231000@local-events
 DESCRIPTION:Hidden Villa program.\n\nSource: https://www.hiddenvilla.org/p
  rograms/catalog/572-winter-drop-in-programs/region-HV/\n\nAges: Family / a
  ll ages\nRegistration: required\nSource: https://www.hiddenvilla.org/progr
  ams/catalog/572-winter-drop-in-programs/region-HV/\nLast synced: 2026-12-1
- 7 10:14 PST
+ 8 10:00 PST
 LOCATION:Hidden Villa\, 26870 Moody Road\, Los Altos Hills\, CA 94022
 URL:https://www.hiddenvilla.org/programs/catalog/572-winter-drop-in-progra
  ms/region-HV/
@@ -2024,13 +2032,13 @@ BEGIN:VEVENT
 SUMMARY:[LAH] Winter Drop In Programs
 DTSTART;TZID=America/Los_Angeles:20261223T130000
 DTEND;TZID=America/Los_Angeles:20261223T150000
-DTSTAMP:20261217T181403Z
+DTSTAMP:20261218T180001Z
 UID:hiddenvilla-572-202612231300@local-events
 DESCRIPTION:Hidden Villa program.\n\nSource: https://www.hiddenvilla.org/p
  rograms/catalog/572-winter-drop-in-programs/region-HV/\n\nAges: Family / a
  ll ages\nRegistration: required\nSource: https://www.hiddenvilla.org/progr
  ams/catalog/572-winter-drop-in-programs/region-HV/\nLast synced: 2026-12-1
- 7 10:14 PST
+ 8 10:00 PST
 LOCATION:Hidden Villa\, 26870 Moody Road\, Los Altos Hills\, CA 94022
 URL:https://www.hiddenvilla.org/programs/catalog/572-winter-drop-in-progra
  ms/region-HV/
@@ -2039,84 +2047,28 @@ BEGIN:VEVENT
 SUMMARY:[LAH] Winter Drop In Programs
 DTSTART;TZID=America/Los_Angeles:20270215T130000
 DTEND;TZID=America/Los_Angeles:20270215T150000
-DTSTAMP:20261217T181403Z
+DTSTAMP:20261218T180001Z
 UID:hiddenvilla-572-202702151300@local-events
 DESCRIPTION:Hidden Villa program.\n\nSource: https://www.hiddenvilla.org/p
  rograms/catalog/572-winter-drop-in-programs/region-HV/\n\nAges: Family / a
  ll ages\nRegistration: required\nSource: https://www.hiddenvilla.org/progr
  ams/catalog/572-winter-drop-in-programs/region-HV/\nLast synced: 2026-12-1
- 7 10:14 PST
+ 8 10:00 PST
 LOCATION:Hidden Villa\, 26870 Moody Road\, Los Altos Hills\, CA 94022
 URL:https://www.hiddenvilla.org/programs/catalog/572-winter-drop-in-progra
  ms/region-HV/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[LAH] Weekend Farm Tour
-DTSTART;TZID=America/Los_Angeles:20261220T100000
-DTEND;TZID=America/Los_Angeles:20261220T113000
-DTSTAMP:20261217T181403Z
-UID:hiddenvilla-372-202612201000@local-events
-DESCRIPTION:Hidden Villa program.\n\nSource: https://www.hiddenvilla.org/p
- rograms/catalog/372-weekend-farm-tour/region-HV/\n\nAges: Family / all age
- s\nRegistration: required\nSource: https://www.hiddenvilla.org/programs/ca
- talog/372-weekend-farm-tour/region-HV/\nLast synced: 2026-12-17 10:14 PST
-LOCATION:Hidden Villa\, 26870 Moody Road\, Los Altos Hills\, CA 94022
-URL:https://www.hiddenvilla.org/programs/catalog/372-weekend-farm-tour/reg
- ion-HV/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[LAH] Weekend Farm Tour
-DTSTART;TZID=America/Los_Angeles:20270116T100000
-DTEND;TZID=America/Los_Angeles:20270116T113000
-DTSTAMP:20261217T181403Z
-UID:hiddenvilla-372-202701161000@local-events
-DESCRIPTION:Hidden Villa program.\n\nSource: https://www.hiddenvilla.org/p
- rograms/catalog/372-weekend-farm-tour/region-HV/\n\nAges: Family / all age
- s\nRegistration: required\nSource: https://www.hiddenvilla.org/programs/ca
- talog/372-weekend-farm-tour/region-HV/\nLast synced: 2026-12-17 10:14 PST
-LOCATION:Hidden Villa\, 26870 Moody Road\, Los Altos Hills\, CA 94022
-URL:https://www.hiddenvilla.org/programs/catalog/372-weekend-farm-tour/reg
- ion-HV/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[LAH] Weekend Farm Tour
-DTSTART;TZID=America/Los_Angeles:20270124T100000
-DTEND;TZID=America/Los_Angeles:20270124T113000
-DTSTAMP:20261217T181403Z
-UID:hiddenvilla-372-202701241000@local-events
-DESCRIPTION:Hidden Villa program.\n\nSource: https://www.hiddenvilla.org/p
- rograms/catalog/372-weekend-farm-tour/region-HV/\n\nAges: Family / all age
- s\nRegistration: required\nSource: https://www.hiddenvilla.org/programs/ca
- talog/372-weekend-farm-tour/region-HV/\nLast synced: 2026-12-17 10:14 PST
-LOCATION:Hidden Villa\, 26870 Moody Road\, Los Altos Hills\, CA 94022
-URL:https://www.hiddenvilla.org/programs/catalog/372-weekend-farm-tour/reg
- ion-HV/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[LAH] Weekend Farm Tour
-DTSTART;TZID=America/Los_Angeles:20270124T130000
-DTEND;TZID=America/Los_Angeles:20270124T143000
-DTSTAMP:20261217T181403Z
-UID:hiddenvilla-372-202701241300@local-events
-DESCRIPTION:Hidden Villa program.\n\nSource: https://www.hiddenvilla.org/p
- rograms/catalog/372-weekend-farm-tour/region-HV/\n\nAges: Family / all age
- s\nRegistration: required\nSource: https://www.hiddenvilla.org/programs/ca
- talog/372-weekend-farm-tour/region-HV/\nLast synced: 2026-12-17 10:14 PST
-LOCATION:Hidden Villa\, 26870 Moody Road\, Los Altos Hills\, CA 94022
-URL:https://www.hiddenvilla.org/programs/catalog/372-weekend-farm-tour/reg
- ion-HV/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:[LAH] Umoja Pranayama: Breathwork Fundamentals
 DTSTART;TZID=America/Los_Angeles:20261220T130000
 DTEND;TZID=America/Los_Angeles:20261220T143000
-DTSTAMP:20261217T181403Z
+DTSTAMP:20261218T180001Z
 UID:hiddenvilla-515-202612201300@local-events
 DESCRIPTION:Hidden Villa program.\n\nSource: https://www.hiddenvilla.org/p
  rograms/catalog/515-umoja-pranayama-breathwork-fundamentals/region-HV/\n\n
  Ages: Family / all ages\nRegistration: required\nSource: https://www.hidde
  nvilla.org/programs/catalog/515-umoja-pranayama-breathwork-fundamentals/re
- gion-HV/\nLast synced: 2026-12-17 10:14 PST
+ gion-HV/\nLast synced: 2026-12-18 10:00 PST
 LOCATION:Hidden Villa\, 26870 Moody Road\, Los Altos Hills\, CA 94022
 URL:https://www.hiddenvilla.org/programs/catalog/515-umoja-pranayama-breat
  hwork-fundamentals/region-HV/
@@ -2125,13 +2077,13 @@ BEGIN:VEVENT
 SUMMARY:[LAH] Umoja Pranayama: Breathwork Fundamentals
 DTSTART;TZID=America/Los_Angeles:20270117T130000
 DTEND;TZID=America/Los_Angeles:20270117T143000
-DTSTAMP:20261217T181403Z
+DTSTAMP:20261218T180001Z
 UID:hiddenvilla-515-202701171300@local-events
 DESCRIPTION:Hidden Villa program.\n\nSource: https://www.hiddenvilla.org/p
  rograms/catalog/515-umoja-pranayama-breathwork-fundamentals/region-HV/\n\n
  Ages: Family / all ages\nRegistration: required\nSource: https://www.hidde
  nvilla.org/programs/catalog/515-umoja-pranayama-breathwork-fundamentals/re
- gion-HV/\nLast synced: 2026-12-17 10:14 PST
+ gion-HV/\nLast synced: 2026-12-18 10:00 PST
 LOCATION:Hidden Villa\, 26870 Moody Road\, Los Altos Hills\, CA 94022
 URL:https://www.hiddenvilla.org/programs/catalog/515-umoja-pranayama-breat
  hwork-fundamentals/region-HV/
@@ -2140,13 +2092,13 @@ BEGIN:VEVENT
 SUMMARY:[LAH] Umoja Pranayama: Breathwork Fundamentals
 DTSTART;TZID=America/Los_Angeles:20270221T130000
 DTEND;TZID=America/Los_Angeles:20270221T143000
-DTSTAMP:20261217T181403Z
+DTSTAMP:20261218T180001Z
 UID:hiddenvilla-515-202702211300@local-events
 DESCRIPTION:Hidden Villa program.\n\nSource: https://www.hiddenvilla.org/p
  rograms/catalog/515-umoja-pranayama-breathwork-fundamentals/region-HV/\n\n
  Ages: Family / all ages\nRegistration: required\nSource: https://www.hidde
  nvilla.org/programs/catalog/515-umoja-pranayama-breathwork-fundamentals/re
- gion-HV/\nLast synced: 2026-12-17 10:14 PST
+ gion-HV/\nLast synced: 2026-12-18 10:00 PST
 LOCATION:Hidden Villa\, 26870 Moody Road\, Los Altos Hills\, CA 94022
 URL:https://www.hiddenvilla.org/programs/catalog/515-umoja-pranayama-breat
  hwork-fundamentals/region-HV/
@@ -2155,12 +2107,12 @@ BEGIN:VEVENT
 SUMMARY:[LAH] Public Farm Tour
 DTSTART;TZID=America/Los_Angeles:20261221T100000
 DTEND;TZID=America/Los_Angeles:20261221T113000
-DTSTAMP:20261217T181403Z
+DTSTAMP:20261218T180001Z
 UID:hiddenvilla-574-202612211000@local-events
 DESCRIPTION:Hidden Villa program.\n\nSource: https://www.hiddenvilla.org/p
  rograms/catalog/574-public-farm-tour/region-HV/\n\nAges: Family / all ages
  \nRegistration: required\nSource: https://www.hiddenvilla.org/programs/cat
- alog/574-public-farm-tour/region-HV/\nLast synced: 2026-12-17 10:14 PST
+ alog/574-public-farm-tour/region-HV/\nLast synced: 2026-12-18 10:00 PST
 LOCATION:Hidden Villa\, 26870 Moody Road\, Los Altos Hills\, CA 94022
 URL:https://www.hiddenvilla.org/programs/catalog/574-public-farm-tour/regi
  on-HV/
@@ -2169,12 +2121,12 @@ BEGIN:VEVENT
 SUMMARY:[LAH] Public Farm Tour
 DTSTART;TZID=America/Los_Angeles:20261221T130000
 DTEND;TZID=America/Los_Angeles:20261221T143000
-DTSTAMP:20261217T181403Z
+DTSTAMP:20261218T180001Z
 UID:hiddenvilla-574-202612211300@local-events
 DESCRIPTION:Hidden Villa program.\n\nSource: https://www.hiddenvilla.org/p
  rograms/catalog/574-public-farm-tour/region-HV/\n\nAges: Family / all ages
  \nRegistration: required\nSource: https://www.hiddenvilla.org/programs/cat
- alog/574-public-farm-tour/region-HV/\nLast synced: 2026-12-17 10:14 PST
+ alog/574-public-farm-tour/region-HV/\nLast synced: 2026-12-18 10:00 PST
 LOCATION:Hidden Villa\, 26870 Moody Road\, Los Altos Hills\, CA 94022
 URL:https://www.hiddenvilla.org/programs/catalog/574-public-farm-tour/regi
  on-HV/
@@ -2183,12 +2135,12 @@ BEGIN:VEVENT
 SUMMARY:[LAH] Public Farm Tour
 DTSTART;TZID=America/Los_Angeles:20261222T100000
 DTEND;TZID=America/Los_Angeles:20261222T113000
-DTSTAMP:20261217T181403Z
+DTSTAMP:20261218T180001Z
 UID:hiddenvilla-574-202612221000@local-events
 DESCRIPTION:Hidden Villa program.\n\nSource: https://www.hiddenvilla.org/p
  rograms/catalog/574-public-farm-tour/region-HV/\n\nAges: Family / all ages
  \nRegistration: required\nSource: https://www.hiddenvilla.org/programs/cat
- alog/574-public-farm-tour/region-HV/\nLast synced: 2026-12-17 10:14 PST
+ alog/574-public-farm-tour/region-HV/\nLast synced: 2026-12-18 10:00 PST
 LOCATION:Hidden Villa\, 26870 Moody Road\, Los Altos Hills\, CA 94022
 URL:https://www.hiddenvilla.org/programs/catalog/574-public-farm-tour/regi
  on-HV/
@@ -2197,12 +2149,12 @@ BEGIN:VEVENT
 SUMMARY:[LAH] Public Farm Tour
 DTSTART;TZID=America/Los_Angeles:20261222T130000
 DTEND;TZID=America/Los_Angeles:20261222T143000
-DTSTAMP:20261217T181403Z
+DTSTAMP:20261218T180001Z
 UID:hiddenvilla-574-202612221300@local-events
 DESCRIPTION:Hidden Villa program.\n\nSource: https://www.hiddenvilla.org/p
  rograms/catalog/574-public-farm-tour/region-HV/\n\nAges: Family / all ages
  \nRegistration: required\nSource: https://www.hiddenvilla.org/programs/cat
- alog/574-public-farm-tour/region-HV/\nLast synced: 2026-12-17 10:14 PST
+ alog/574-public-farm-tour/region-HV/\nLast synced: 2026-12-18 10:00 PST
 LOCATION:Hidden Villa\, 26870 Moody Road\, Los Altos Hills\, CA 94022
 URL:https://www.hiddenvilla.org/programs/catalog/574-public-farm-tour/regi
  on-HV/
@@ -2211,12 +2163,12 @@ BEGIN:VEVENT
 SUMMARY:[LAH] Public Farm Tour
 DTSTART;TZID=America/Los_Angeles:20261223T100000
 DTEND;TZID=America/Los_Angeles:20261223T113000
-DTSTAMP:20261217T181403Z
+DTSTAMP:20261218T180001Z
 UID:hiddenvilla-574-202612231000@local-events
 DESCRIPTION:Hidden Villa program.\n\nSource: https://www.hiddenvilla.org/p
  rograms/catalog/574-public-farm-tour/region-HV/\n\nAges: Family / all ages
  \nRegistration: required\nSource: https://www.hiddenvilla.org/programs/cat
- alog/574-public-farm-tour/region-HV/\nLast synced: 2026-12-17 10:14 PST
+ alog/574-public-farm-tour/region-HV/\nLast synced: 2026-12-18 10:00 PST
 LOCATION:Hidden Villa\, 26870 Moody Road\, Los Altos Hills\, CA 94022
 URL:https://www.hiddenvilla.org/programs/catalog/574-public-farm-tour/regi
  on-HV/
@@ -2225,12 +2177,12 @@ BEGIN:VEVENT
 SUMMARY:[LAH] Public Farm Tour
 DTSTART;TZID=America/Los_Angeles:20261223T130000
 DTEND;TZID=America/Los_Angeles:20261223T143000
-DTSTAMP:20261217T181403Z
+DTSTAMP:20261218T180001Z
 UID:hiddenvilla-574-202612231300@local-events
 DESCRIPTION:Hidden Villa program.\n\nSource: https://www.hiddenvilla.org/p
  rograms/catalog/574-public-farm-tour/region-HV/\n\nAges: Family / all ages
  \nRegistration: required\nSource: https://www.hiddenvilla.org/programs/cat
- alog/574-public-farm-tour/region-HV/\nLast synced: 2026-12-17 10:14 PST
+ alog/574-public-farm-tour/region-HV/\nLast synced: 2026-12-18 10:00 PST
 LOCATION:Hidden Villa\, 26870 Moody Road\, Los Altos Hills\, CA 94022
 URL:https://www.hiddenvilla.org/programs/catalog/574-public-farm-tour/regi
  on-HV/
@@ -2239,12 +2191,12 @@ BEGIN:VEVENT
 SUMMARY:[LAH] Public Farm Tour
 DTSTART;TZID=America/Los_Angeles:20270215T100000
 DTEND;TZID=America/Los_Angeles:20270215T113000
-DTSTAMP:20261217T181403Z
+DTSTAMP:20261218T180001Z
 UID:hiddenvilla-574-202702151000@local-events
 DESCRIPTION:Hidden Villa program.\n\nSource: https://www.hiddenvilla.org/p
  rograms/catalog/574-public-farm-tour/region-HV/\n\nAges: Family / all ages
  \nRegistration: required\nSource: https://www.hiddenvilla.org/programs/cat
- alog/574-public-farm-tour/region-HV/\nLast synced: 2026-12-17 10:14 PST
+ alog/574-public-farm-tour/region-HV/\nLast synced: 2026-12-18 10:00 PST
 LOCATION:Hidden Villa\, 26870 Moody Road\, Los Altos Hills\, CA 94022
 URL:https://www.hiddenvilla.org/programs/catalog/574-public-farm-tour/regi
  on-HV/
@@ -2253,12 +2205,12 @@ BEGIN:VEVENT
 SUMMARY:[LAH] Public Farm Tour
 DTSTART;TZID=America/Los_Angeles:20270215T130000
 DTEND;TZID=America/Los_Angeles:20270215T143000
-DTSTAMP:20261217T181403Z
+DTSTAMP:20261218T180001Z
 UID:hiddenvilla-574-202702151300@local-events
 DESCRIPTION:Hidden Villa program.\n\nSource: https://www.hiddenvilla.org/p
  rograms/catalog/574-public-farm-tour/region-HV/\n\nAges: Family / all ages
  \nRegistration: required\nSource: https://www.hiddenvilla.org/programs/cat
- alog/574-public-farm-tour/region-HV/\nLast synced: 2026-12-17 10:14 PST
+ alog/574-public-farm-tour/region-HV/\nLast synced: 2026-12-18 10:00 PST
 LOCATION:Hidden Villa\, 26870 Moody Road\, Los Altos Hills\, CA 94022
 URL:https://www.hiddenvilla.org/programs/catalog/574-public-farm-tour/regi
  on-HV/
@@ -2267,12 +2219,12 @@ BEGIN:VEVENT
 SUMMARY:[LAH] Fungus Fundamentals
 DTSTART;TZID=America/Los_Angeles:20270116T100000
 DTEND;TZID=America/Los_Angeles:20270116T120000
-DTSTAMP:20261217T181403Z
+DTSTAMP:20261218T180001Z
 UID:hiddenvilla-477-202701161000@local-events
 DESCRIPTION:Hidden Villa program.\n\nSource: https://www.hiddenvilla.org/p
  rograms/catalog/477-fungus-fundamentals/region-HV/\n\nAges: Family / all a
  ges\nRegistration: required\nSource: https://www.hiddenvilla.org/programs/
- catalog/477-fungus-fundamentals/region-HV/\nLast synced: 2026-12-17 10:14 
+ catalog/477-fungus-fundamentals/region-HV/\nLast synced: 2026-12-18 10:00 
  PST
 LOCATION:Hidden Villa\, 26870 Moody Road\, Los Altos Hills\, CA 94022
 URL:https://www.hiddenvilla.org/programs/catalog/477-fungus-fundamentals/r
@@ -2282,28 +2234,70 @@ BEGIN:VEVENT
 SUMMARY:[LAH] Fungus Fundamentals
 DTSTART;TZID=America/Los_Angeles:20270213T100000
 DTEND;TZID=America/Los_Angeles:20270213T120000
-DTSTAMP:20261217T181403Z
+DTSTAMP:20261218T180001Z
 UID:hiddenvilla-477-202702131000@local-events
 DESCRIPTION:Hidden Villa program.\n\nSource: https://www.hiddenvilla.org/p
  rograms/catalog/477-fungus-fundamentals/region-HV/\n\nAges: Family / all a
  ges\nRegistration: required\nSource: https://www.hiddenvilla.org/programs/
- catalog/477-fungus-fundamentals/region-HV/\nLast synced: 2026-12-17 10:14 
+ catalog/477-fungus-fundamentals/region-HV/\nLast synced: 2026-12-18 10:00 
  PST
 LOCATION:Hidden Villa\, 26870 Moody Road\, Los Altos Hills\, CA 94022
 URL:https://www.hiddenvilla.org/programs/catalog/477-fungus-fundamentals/r
  egion-HV/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:[LAH] Weekend Farm Tour
+DTSTART;TZID=America/Los_Angeles:20270116T100000
+DTEND;TZID=America/Los_Angeles:20270116T113000
+DTSTAMP:20261218T180001Z
+UID:hiddenvilla-372-202701161000@local-events
+DESCRIPTION:Hidden Villa program.\n\nSource: https://www.hiddenvilla.org/p
+ rograms/catalog/372-weekend-farm-tour/region-HV/\n\nAges: Family / all age
+ s\nRegistration: required\nSource: https://www.hiddenvilla.org/programs/ca
+ talog/372-weekend-farm-tour/region-HV/\nLast synced: 2026-12-18 10:00 PST
+LOCATION:Hidden Villa\, 26870 Moody Road\, Los Altos Hills\, CA 94022
+URL:https://www.hiddenvilla.org/programs/catalog/372-weekend-farm-tour/reg
+ ion-HV/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[LAH] Weekend Farm Tour
+DTSTART;TZID=America/Los_Angeles:20270124T100000
+DTEND;TZID=America/Los_Angeles:20270124T113000
+DTSTAMP:20261218T180001Z
+UID:hiddenvilla-372-202701241000@local-events
+DESCRIPTION:Hidden Villa program.\n\nSource: https://www.hiddenvilla.org/p
+ rograms/catalog/372-weekend-farm-tour/region-HV/\n\nAges: Family / all age
+ s\nRegistration: required\nSource: https://www.hiddenvilla.org/programs/ca
+ talog/372-weekend-farm-tour/region-HV/\nLast synced: 2026-12-18 10:00 PST
+LOCATION:Hidden Villa\, 26870 Moody Road\, Los Altos Hills\, CA 94022
+URL:https://www.hiddenvilla.org/programs/catalog/372-weekend-farm-tour/reg
+ ion-HV/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[LAH] Weekend Farm Tour
+DTSTART;TZID=America/Los_Angeles:20270124T130000
+DTEND;TZID=America/Los_Angeles:20270124T143000
+DTSTAMP:20261218T180001Z
+UID:hiddenvilla-372-202701241300@local-events
+DESCRIPTION:Hidden Villa program.\n\nSource: https://www.hiddenvilla.org/p
+ rograms/catalog/372-weekend-farm-tour/region-HV/\n\nAges: Family / all age
+ s\nRegistration: required\nSource: https://www.hiddenvilla.org/programs/ca
+ talog/372-weekend-farm-tour/region-HV/\nLast synced: 2026-12-18 10:00 PST
+LOCATION:Hidden Villa\, 26870 Moody Road\, Los Altos Hills\, CA 94022
+URL:https://www.hiddenvilla.org/programs/catalog/372-weekend-farm-tour/reg
+ ion-HV/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:[LAH] Behind-the-Scenes with the Farmer
 DTSTART;TZID=America/Los_Angeles:20270117T150000
 DTEND;TZID=America/Los_Angeles:20270117T163000
-DTSTAMP:20261217T181403Z
+DTSTAMP:20261218T180001Z
 UID:hiddenvilla-565-202701171500@local-events
 DESCRIPTION:Hidden Villa program.\n\nSource: https://www.hiddenvilla.org/p
  rograms/catalog/565-behind-the-scenes-with-the-farmer/region-HV/\n\nAges: 
  Family / all ages\nRegistration: required\nSource: https://www.hiddenvilla
  .org/programs/catalog/565-behind-the-scenes-with-the-farmer/region-HV/\nLa
- st synced: 2026-12-17 10:14 PST
+ st synced: 2026-12-18 10:00 PST
 LOCATION:Hidden Villa\, 26870 Moody Road\, Los Altos Hills\, CA 94022
 URL:https://www.hiddenvilla.org/programs/catalog/565-behind-the-scenes-wit
  h-the-farmer/region-HV/
@@ -2312,12 +2306,12 @@ BEGIN:VEVENT
 SUMMARY:[LAH] Dig In!
 DTSTART;TZID=America/Los_Angeles:20270125T153000
 DTEND;TZID=America/Los_Angeles:20270125T170000
-DTSTAMP:20261217T181403Z
+DTSTAMP:20261218T180001Z
 UID:hiddenvilla-573-202701251530@local-events
 DESCRIPTION:Hidden Villa program.\n\nSource: https://www.hiddenvilla.org/p
  rograms/catalog/573-dig-in/region-HV/\n\nAges: Family / all ages\nRegistra
  tion: required\nSource: https://www.hiddenvilla.org/programs/catalog/573-d
- ig-in/region-HV/\nLast synced: 2026-12-17 10:14 PST
+ ig-in/region-HV/\nLast synced: 2026-12-18 10:00 PST
 LOCATION:Hidden Villa\, 26870 Moody Road\, Los Altos Hills\, CA 94022
 URL:https://www.hiddenvilla.org/programs/catalog/573-dig-in/region-HV/
 END:VEVENT
@@ -2325,12 +2319,12 @@ BEGIN:VEVENT
 SUMMARY:[LAH] Fungus Walks
 DTSTART;TZID=America/Los_Angeles:20270130T100000
 DTEND;TZID=America/Los_Angeles:20270130T120000
-DTSTAMP:20261217T181403Z
+DTSTAMP:20261218T180001Z
 UID:hiddenvilla-478-202701301000@local-events
 DESCRIPTION:Hidden Villa program.\n\nSource: https://www.hiddenvilla.org/p
  rograms/catalog/478-fungus-walks/region-HV/\n\nAges: Family / all ages\nRe
  gistration: required\nSource: https://www.hiddenvilla.org/programs/catalog
- /478-fungus-walks/region-HV/\nLast synced: 2026-12-17 10:14 PST
+ /478-fungus-walks/region-HV/\nLast synced: 2026-12-18 10:00 PST
 LOCATION:Hidden Villa\, 26870 Moody Road\, Los Altos Hills\, CA 94022
 URL:https://www.hiddenvilla.org/programs/catalog/478-fungus-walks/region-H
  V/
@@ -2339,12 +2333,12 @@ BEGIN:VEVENT
 SUMMARY:[LAH] Fungus Walks
 DTSTART;TZID=America/Los_Angeles:20270220T100000
 DTEND;TZID=America/Los_Angeles:20270220T120000
-DTSTAMP:20261217T181403Z
+DTSTAMP:20261218T180001Z
 UID:hiddenvilla-478-202702201000@local-events
 DESCRIPTION:Hidden Villa program.\n\nSource: https://www.hiddenvilla.org/p
  rograms/catalog/478-fungus-walks/region-HV/\n\nAges: Family / all ages\nRe
  gistration: required\nSource: https://www.hiddenvilla.org/programs/catalog
- /478-fungus-walks/region-HV/\nLast synced: 2026-12-17 10:14 PST
+ /478-fungus-walks/region-HV/\nLast synced: 2026-12-18 10:00 PST
 LOCATION:Hidden Villa\, 26870 Moody Road\, Los Altos Hills\, CA 94022
 URL:https://www.hiddenvilla.org/programs/catalog/478-fungus-walks/region-H
  V/
@@ -2353,12 +2347,12 @@ BEGIN:VEVENT
 SUMMARY:[LAH] Lamb Yoga
 DTSTART;TZID=America/Los_Angeles:20270131T100000
 DTEND;TZID=America/Los_Angeles:20270131T111500
-DTSTAMP:20261217T181403Z
+DTSTAMP:20261218T180001Z
 UID:hiddenvilla-40-202701311000@local-events
 DESCRIPTION:Hidden Villa program.\n\nSource: https://www.hiddenvilla.org/p
  rograms/catalog/40-lamb-yoga/region-HV/\n\nAges: Family / all ages\nRegist
  ration: required\nSource: https://www.hiddenvilla.org/programs/catalog/40-
- lamb-yoga/region-HV/\nLast synced: 2026-12-17 10:14 PST
+ lamb-yoga/region-HV/\nLast synced: 2026-12-18 10:00 PST
 LOCATION:Hidden Villa\, 26870 Moody Road\, Los Altos Hills\, CA 94022
 URL:https://www.hiddenvilla.org/programs/catalog/40-lamb-yoga/region-HV/
 END:VEVENT
@@ -2366,12 +2360,12 @@ BEGIN:VEVENT
 SUMMARY:[LAH] Lamb Yoga
 DTSTART;TZID=America/Los_Angeles:20270228T100000
 DTEND;TZID=America/Los_Angeles:20270228T111500
-DTSTAMP:20261217T181403Z
+DTSTAMP:20261218T180001Z
 UID:hiddenvilla-40-202702281000@local-events
 DESCRIPTION:Hidden Villa program.\n\nSource: https://www.hiddenvilla.org/p
  rograms/catalog/40-lamb-yoga/region-HV/\n\nAges: Family / all ages\nRegist
  ration: required\nSource: https://www.hiddenvilla.org/programs/catalog/40-
- lamb-yoga/region-HV/\nLast synced: 2026-12-17 10:14 PST
+ lamb-yoga/region-HV/\nLast synced: 2026-12-18 10:00 PST
 LOCATION:Hidden Villa\, 26870 Moody Road\, Los Altos Hills\, CA 94022
 URL:https://www.hiddenvilla.org/programs/catalog/40-lamb-yoga/region-HV/
 END:VEVENT
@@ -2379,12 +2373,12 @@ BEGIN:VEVENT
 SUMMARY:[LAH] Lamb Yoga
 DTSTART;TZID=America/Los_Angeles:20270328T100000
 DTEND;TZID=America/Los_Angeles:20270328T111500
-DTSTAMP:20261217T181403Z
+DTSTAMP:20261218T180001Z
 UID:hiddenvilla-40-202703281000@local-events
 DESCRIPTION:Hidden Villa program.\n\nSource: https://www.hiddenvilla.org/p
  rograms/catalog/40-lamb-yoga/region-HV/\n\nAges: Family / all ages\nRegist
  ration: required\nSource: https://www.hiddenvilla.org/programs/catalog/40-
- lamb-yoga/region-HV/\nLast synced: 2026-12-17 10:14 PST
+ lamb-yoga/region-HV/\nLast synced: 2026-12-18 10:00 PST
 LOCATION:Hidden Villa\, 26870 Moody Road\, Los Altos Hills\, CA 94022
 URL:https://www.hiddenvilla.org/programs/catalog/40-lamb-yoga/region-HV/
 END:VEVENT
@@ -2392,12 +2386,12 @@ BEGIN:VEVENT
 SUMMARY:[LAH] Lamb Yoga
 DTSTART;TZID=America/Los_Angeles:20270425T100000
 DTEND;TZID=America/Los_Angeles:20270425T111500
-DTSTAMP:20261217T181403Z
+DTSTAMP:20261218T180001Z
 UID:hiddenvilla-40-202704251000@local-events
 DESCRIPTION:Hidden Villa program.\n\nSource: https://www.hiddenvilla.org/p
  rograms/catalog/40-lamb-yoga/region-HV/\n\nAges: Family / all ages\nRegist
  ration: required\nSource: https://www.hiddenvilla.org/programs/catalog/40-
- lamb-yoga/region-HV/\nLast synced: 2026-12-17 10:14 PST
+ lamb-yoga/region-HV/\nLast synced: 2026-12-18 10:00 PST
 LOCATION:Hidden Villa\, 26870 Moody Road\, Los Altos Hills\, CA 94022
 URL:https://www.hiddenvilla.org/programs/catalog/40-lamb-yoga/region-HV/
 END:VEVENT
@@ -2405,12 +2399,12 @@ BEGIN:VEVENT
 SUMMARY:[LAH] Lamb Yoga
 DTSTART;TZID=America/Los_Angeles:20270523T100000
 DTEND;TZID=America/Los_Angeles:20270523T111500
-DTSTAMP:20261217T181403Z
+DTSTAMP:20261218T180001Z
 UID:hiddenvilla-40-202705231000@local-events
 DESCRIPTION:Hidden Villa program.\n\nSource: https://www.hiddenvilla.org/p
  rograms/catalog/40-lamb-yoga/region-HV/\n\nAges: Family / all ages\nRegist
  ration: required\nSource: https://www.hiddenvilla.org/programs/catalog/40-
- lamb-yoga/region-HV/\nLast synced: 2026-12-17 10:14 PST
+ lamb-yoga/region-HV/\nLast synced: 2026-12-18 10:00 PST
 LOCATION:Hidden Villa\, 26870 Moody Road\, Los Altos Hills\, CA 94022
 URL:https://www.hiddenvilla.org/programs/catalog/40-lamb-yoga/region-HV/
 END:VEVENT
@@ -2418,12 +2412,12 @@ BEGIN:VEVENT
 SUMMARY:[LAH] Camp for Grown Ups
 DTSTART;TZID=America/Los_Angeles:20270205T160000
 DTEND;TZID=America/Los_Angeles:20270206T120000
-DTSTAMP:20261217T181403Z
+DTSTAMP:20261218T180001Z
 UID:hiddenvilla-571-202702051600@local-events
 DESCRIPTION:Hidden Villa program.\n\nSource: https://www.hiddenvilla.org/p
  rograms/catalog/571-camp-for-grown-ups/region-HV/\n\nAges: Family / all ag
  es\nRegistration: required\nSource: https://www.hiddenvilla.org/programs/c
- atalog/571-camp-for-grown-ups/region-HV/\nLast synced: 2026-12-17 10:14 PS
+ atalog/571-camp-for-grown-ups/region-HV/\nLast synced: 2026-12-18 10:00 PS
  T
 LOCATION:Hidden Villa\, 26870 Moody Road\, Los Altos Hills\, CA 94022
 URL:https://www.hiddenvilla.org/programs/catalog/571-camp-for-grown-ups/re
@@ -2433,13 +2427,13 @@ BEGIN:VEVENT
 SUMMARY:[LAH] Make a Wild Salad! Foraging Basics
 DTSTART;TZID=America/Los_Angeles:20270306T100000
 DTEND;TZID=America/Los_Angeles:20270306T120000
-DTSTAMP:20261217T181403Z
+DTSTAMP:20261218T180001Z
 UID:hiddenvilla-481-202703061000@local-events
 DESCRIPTION:Hidden Villa program.\n\nSource: https://www.hiddenvilla.org/p
  rograms/catalog/481-make-a-wild-salad-foraging-basics/region-HV/\n\nAges: 
  Family / all ages\nRegistration: required\nSource: https://www.hiddenvilla
  .org/programs/catalog/481-make-a-wild-salad-foraging-basics/region-HV/\nLa
- st synced: 2026-12-17 10:14 PST
+ st synced: 2026-12-18 10:00 PST
 LOCATION:Hidden Villa\, 26870 Moody Road\, Los Altos Hills\, CA 94022
 URL:https://www.hiddenvilla.org/programs/catalog/481-make-a-wild-salad-for
  aging-basics/region-HV/
@@ -2448,13 +2442,13 @@ BEGIN:VEVENT
 SUMMARY:[LAH] Make a Wild Salad! Foraging Basics
 DTSTART;TZID=America/Los_Angeles:20270327T100000
 DTEND;TZID=America/Los_Angeles:20270327T120000
-DTSTAMP:20261217T181403Z
+DTSTAMP:20261218T180001Z
 UID:hiddenvilla-481-202703271000@local-events
 DESCRIPTION:Hidden Villa program.\n\nSource: https://www.hiddenvilla.org/p
  rograms/catalog/481-make-a-wild-salad-foraging-basics/region-HV/\n\nAges: 
  Family / all ages\nRegistration: required\nSource: https://www.hiddenvilla
  .org/programs/catalog/481-make-a-wild-salad-foraging-basics/region-HV/\nLa
- st synced: 2026-12-17 10:14 PST
+ st synced: 2026-12-18 10:00 PST
 LOCATION:Hidden Villa\, 26870 Moody Road\, Los Altos Hills\, CA 94022
 URL:https://www.hiddenvilla.org/programs/catalog/481-make-a-wild-salad-for
  aging-basics/region-HV/
@@ -2463,12 +2457,12 @@ BEGIN:VEVENT
 SUMMARY:[LAH] Birds & Nests
 DTSTART;TZID=America/Los_Angeles:20270501T100000
 DTEND;TZID=America/Los_Angeles:20270501T120000
-DTSTAMP:20261217T181403Z
+DTSTAMP:20261218T180001Z
 UID:hiddenvilla-439-202705011000@local-events
 DESCRIPTION:Hidden Villa program.\n\nSource: https://www.hiddenvilla.org/p
  rograms/catalog/439-birds-nests/region-HV/\n\nAges: Family / all ages\nReg
  istration: required\nSource: https://www.hiddenvilla.org/programs/catalog/
- 439-birds-nests/region-HV/\nLast synced: 2026-12-17 10:14 PST
+ 439-birds-nests/region-HV/\nLast synced: 2026-12-18 10:00 PST
 LOCATION:Hidden Villa\, 26870 Moody Road\, Los Altos Hills\, CA 94022
 URL:https://www.hiddenvilla.org/programs/catalog/439-birds-nests/region-HV
  /
@@ -2477,13 +2471,13 @@ BEGIN:VEVENT
 SUMMARY:[LAH] Meet the Herptiles: Reptiles\, Amphibians and More!
 DTSTART;TZID=America/Los_Angeles:20270529T100000
 DTEND;TZID=America/Los_Angeles:20270529T120000
-DTSTAMP:20261217T181403Z
+DTSTAMP:20261218T180001Z
 UID:hiddenvilla-504-202705291000@local-events
 DESCRIPTION:Hidden Villa program.\n\nSource: https://www.hiddenvilla.org/p
  rograms/catalog/504-meet-the-herptiles-reptiles-amphibians-and-more/region
  -HV/\n\nAges: Family / all ages\nRegistration: required\nSource: https://w
  ww.hiddenvilla.org/programs/catalog/504-meet-the-herptiles-reptiles-amphib
- ians-and-more/region-HV/\nLast synced: 2026-12-17 10:14 PST
+ ians-and-more/region-HV/\nLast synced: 2026-12-18 10:00 PST
 LOCATION:Hidden Villa\, 26870 Moody Road\, Los Altos Hills\, CA 94022
 URL:https://www.hiddenvilla.org/programs/catalog/504-meet-the-herptiles-re
  ptiles-amphibians-and-more/region-HV/
