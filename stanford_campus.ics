@@ -8,183 +8,10 @@ X-WR-CALNAME:Stanford Campus Events
 X-PUBLISHED-TTL:PT1H
 X-WR-TIMEZONE:America/Los_Angeles
 BEGIN:VEVENT
-SUMMARY:[Department of Special Collections / Stanford University Libraries
- ] A Vision of Paris: The Roxane Debuisson Collection at Stanford
-DTSTART;TZID=America/Los_Angeles:20261219T100000
-DTEND;TZID=America/Los_Angeles:20261219T180000
-DTSTAMP:20261219T172940Z
-UID:stanford_campus-localist-53861575489955-53861575547388@local-events
-DESCRIPTION:Stanford University Libraries presents A Vision of Paris: the 
- Roxane Debuisson Collection at Stanford\, on view in the Peterson Gallery 
- and Munger Rotunda of the Cecil H. Green Library from September 22\, 2026 
- to January 24\, 2027. \n\nRoxane Debuisson (1927–2018) dedicated sixty y
- ears to documenting the transformation of the city of Paris during the nin
- eteenth century.  If Roxane Debuisson could not stop the changes she saw u
- nderway in the late 20th century\, she could at least preserve the city’
- s ea\n\nAges: All ages\nLast synced: 2026-12-19 09:29 PST
-LOCATION:Green Library\, Bing Wing
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[Cantor Arts] In Focus: Asian American Art from the Collection
-DTSTART;TZID=America/Los_Angeles:20261219T100000
-DTEND;TZID=America/Los_Angeles:20261219T170000
-DTSTAMP:20261219T172940Z
-UID:stanford_campus-localist-53552587390086-53552587489533@local-events
-DESCRIPTION:In Focus: Asian American Art from the Collection showcases rec
- ent acquisitions made through the Cantor’s Asian American Art Initiative
-  (AAAI)\, offering a glimpse into one of the fastest-growing areas of the 
- museum’s collection. Many of the works on view are being presented for t
- he first time.\n\nFounded in 2018 by Stanford art history professor Marci 
- Kwon and Cantor associate curator of modern and contemporary art Aleesa Pi
- tchamarn Alexander\, the AAAI is one of the nation's leading museum initia
- ti\n\nAges: All ages\nSource: https://museum.stanford.edu/exhibitions/focu
- s-asian-american-art-collection\nLast synced: 2026-12-19 09:29 PST
-LOCATION:Cantor Arts Center
-URL:https://museum.stanford.edu/exhibitions/focus-asian-american-art-colle
- ction
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[Anderson Collection at Stanford University] Patty Chang: surfacin
- g
-DTSTART;TZID=America/Los_Angeles:20261219T110000
-DTEND;TZID=America/Los_Angeles:20261219T170000
-DTSTAMP:20261219T172940Z
-UID:stanford_campus-localist-54417960016807-54418093116708@local-events
-DESCRIPTION:Event Details:\n\nIn surfacing\, Patty Chang engages the ocean
-  as a physical\, geopolitical\, and symbolic space\, inviting you to consi
- der the work of collection and recollection. Chang’s multimedia sculptur
- al practice brings together archaeological remains from Point Alones Chine
- se Fishing Village (now the site of Stanford’s Hopkins Marine Station)\,
-  fish specimens from Harvard’s Museum of Comparative Zoology\, and archi
- val materials documenting the lives of Chinese fisher families on the Mont
- erey Pen\n\nAges: All ages\nSource: https://anderson.stanford.edu/exhibiti
- ons/patty-chang-surfacing/\nLast synced: 2026-12-19 09:29 PST
-LOCATION:Anderson Collection
-URL:https://anderson.stanford.edu/exhibitions/patty-chang-surfacing/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[Cantor Arts] Gallery Conversations | JANE!
-DTSTART;TZID=America/Los_Angeles:20261219T140000
-DTEND;TZID=America/Los_Angeles:20261219T150000
-DTSTAMP:20261219T172940Z
-UID:stanford_campus-localist-53818764048938-53818815601776@local-events
-DESCRIPTION:Join us for casual in-gallery conversations in our special exh
- ibition\, JANE!\, facilitated by our Museum Engagement Guides. Enjoy a spo
- tlight tour focusining on a single object\, followed by an open conversati
- on. \n\nCurated by Associate Curator of European Art\, Patrick R. Crowley
- \, JANE! celebrates the aesthetic and affective excesses of Jane Stanford
- \, the Gilded Age founder and matriarch of Stanford University. Bringing t
- ogether precious keepsakes\, souvenirs\, archaeological detritus\, and spo
- oky mes\n\nAges: All ages\nSource: https://museum.stanford.edu/exhibitions
- /jane\nLast synced: 2026-12-19 09:29 PST
-LOCATION:Cantor Arts Center
-URL:https://museum.stanford.edu/exhibitions/jane
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[Stanford University Libraries] Green Library Book Display: Family
-  Sagas
-DTSTART;TZID=America/Los_Angeles:20261219T150000
-DTEND;TZID=America/Los_Angeles:20261219T160000
-DTSTAMP:20261219T172940Z
-UID:stanford_campus-localist-54605101054693-54605101125375@local-events
-DESCRIPTION:Green Library's latest book display features books and stories
-  about family sagas. All books are available to check out.\n\nAges: All ag
- es\nLast synced: 2026-12-19 09:29 PST
-LOCATION:Hohbach Hall
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[Department of Psychiatry] A CLINICAL RESEARCH STUDY PROGRAM FOR M
- AJOR DEPRESSIVE DISORDER (MDD)
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261220
-DTSTAMP:20261219T172940Z
-UID:stanford_campus-localist-51827589730708-54781751063734@local-events
-DESCRIPTION:A CLINICAL RESEARCH STUDY PROGRAM FOR MAJOR DEPRESSIVE DISORDE
- R (MDD)\nIf your current antidepressant medication(s) is/are not adequatel
- y improving symptoms of your MDD\, you may be eligible for the AMPA PROGRA
- M. This program is researching an investigational drug to see if it is saf
- e and whether it improves symptoms of MDD when taken with your current ant
- idepressant medication(s).\n\nTo find out more\, please contact the Depres
- sion Research Clinic:\n   Maureen Chang\n   650-725-4620\n   mhchang@stanf
- or\n\nAges: All ages\nSource: https://med.stanford.edu/drc/research.html\n
- Last synced: 2026-12-19 09:29 PST
-URL:https://med.stanford.edu/drc/research.html
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[Stanford] California Current: Art and Histories from the Bay Area
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261220
-DTSTAMP:20261219T172940Z
-UID:stanford_campus-localist-54470477504285-54470477559623@local-events
-DESCRIPTION:How does a community stay rooted in a region that’s constant
- ly changing? California Current invites you to consider this question and 
- others through its more than 60 works — many on view for the first time 
- — that explore the interplay between Bay Area history\, art\, and artist
- s over the past century.\n\nTitled after the major cold-water current that
-  runs the length of the West Coast of North America\, California Current b
- rings together paintings\, sculptures\, works on paper\, photographs\, and
-  time-bas\n\nAges: All ages\nLast synced: 2026-12-19 09:29 PST
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[Cantor Arts] JANE! An intimate exploration of Gilded Age excess 
-  and the enigmatic life and death of Jane Stanford
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261220
-DTSTAMP:20261219T172940Z
-UID:stanford_campus-localist-52880326677126-52880513861516@local-events
-DESCRIPTION:Curated by Associate Curator of European Art\, Patrick R. Crow
- ley\, JANE! celebrates the aesthetic and affective excesses of Jane Stanfo
- rd\, the Gilded Age founder and matriarch of Stanford University. Bringing
-  together precious keepsakes\, souvenirs\, archaeological detritus\, and s
- pooky messages from beyond the grave\, the exhibition reveals the campy un
- derside of a familiar biography and perhaps an even more familiar murder m
- ystery.\n\nFrom her elegant French gowns to a colossal painting of her jew
- els\n\nAges: All ages\nSource: https://museum.stanford.edu/exhibitions/jan
- e\nLast synced: 2026-12-19 09:29 PST
-LOCATION:Cantor Arts Center
-URL:https://museum.stanford.edu/exhibitions/jane
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[Cantor Arts] Solid Pictures: Photosculpture and the Making of Mod
- ern Likeness
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261220
-DTSTAMP:20261219T172940Z
-UID:stanford_campus-localist-52881097589713-52881097650224@local-events
-DESCRIPTION:Before 3D printing\, there was photosculpture. Curated by Patr
- ick R. Crowley\, Associate Curator of European Art\, Solid Pictures is the
-  first major exhibition to explore these largely overlooked objects first 
- conceived in 1859 by the twenty-nine-year-old French artist and inventor F
- rançois Willème. Employing projection technologies and mechanical instru
- ments\, Willème and his team of operators translated photographic negativ
- es into solid figures across a variety of media\, aiming to create afforda
- bl\n\nAges: All ages\nSource: https://museum.stanford.edu/exhibitions/soli
- d-pictures\nLast synced: 2026-12-19 09:29 PST
-LOCATION:Cantor Arts Center
-URL:https://museum.stanford.edu/exhibitions/solid-pictures
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[Stanford University Libraries] Text Machines: Scarlet Thread of t
- he Digital Order (1883-2026)
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261220
-DTSTAMP:20261219T172940Z
-UID:stanford_campus-localist-53251159287291-53251159461574@local-events
-DESCRIPTION:Stanford Libraries now holds an 1883 edition of a rare book\,
-  Les laboureurs: poème tiré de Jocelyn\, whose pages (text and ornamen
- ts) were entirely woven on a Jacquard loom by the firm of silk merchant Jo
- seph-Alphonse Henry. This exhibition explores the cultural contexts and ma
- terial conditions of Les laboureurs’ production\, and considers parall
- els between technology-driven global change in the late nineteenth century
-  and in our current day. The exhibition includes microscope images reveali
- ng the\n\nAges: All ages\nLast synced: 2026-12-19 09:29 PST
-LOCATION:Green Library\, Bing Wing
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:[Cantor Arts] In Focus: Asian American Art from the Collection
 DTSTART;TZID=America/Los_Angeles:20261220T100000
 DTEND;TZID=America/Los_Angeles:20261220T170000
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-localist-53552587390086-53552587490558@local-events
 DESCRIPTION:In Focus: Asian American Art from the Collection showcases rec
  ent acquisitions made through the Cantor’s Asian American Art Initiative
@@ -194,7 +21,7 @@ DESCRIPTION:In Focus: Asian American Art from the Collection showcases rec
  Kwon and Cantor associate curator of modern and contemporary art Aleesa Pi
  tchamarn Alexander\, the AAAI is one of the nation's leading museum initia
  ti\n\nAges: All ages\nSource: https://museum.stanford.edu/exhibitions/focu
- s-asian-american-art-collection\nLast synced: 2026-12-19 09:29 PST
+ s-asian-american-art-collection\nLast synced: 2026-12-20 09:37 PST
 LOCATION:Cantor Arts Center
 URL:https://museum.stanford.edu/exhibitions/focus-asian-american-art-colle
  ction
@@ -204,11 +31,11 @@ SUMMARY:[Office of Substance Use Programs Education & Resources (SUPER)] A
  l-Anon Sunday Meeting
 DTSTART;TZID=America/Los_Angeles:20261220T110000
 DTEND;TZID=America/Los_Angeles:20261220T120000
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-localist-50773809491799-54162417733195@local-events
 DESCRIPTION:Weekly Al-Anon Sunday meeting at Rogers House.  Al-Anon is a f
  ellowship of people who have been affected by the substance abuse of a lov
- ed one.\n\nAges: All ages\nLast synced: 2026-12-19 09:29 PST
+ ed one.\n\nAges: All ages\nLast synced: 2026-12-20 09:37 PST
 LOCATION:Rogers House
 END:VEVENT
 BEGIN:VEVENT
@@ -216,7 +43,7 @@ SUMMARY:[Anderson Collection at Stanford University] Patty Chang: surfacin
  g
 DTSTART;TZID=America/Los_Angeles:20261220T110000
 DTEND;TZID=America/Los_Angeles:20261220T170000
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-localist-54417960016807-54418093117733@local-events
 DESCRIPTION:Event Details:\n\nIn surfacing\, Patty Chang engages the ocean
   as a physical\, geopolitical\, and symbolic space\, inviting you to consi
@@ -226,7 +53,7 @@ DESCRIPTION:Event Details:\n\nIn surfacing\, Patty Chang engages the ocean
   fish specimens from Harvard’s Museum of Comparative Zoology\, and archi
  val materials documenting the lives of Chinese fisher families on the Mont
  erey Pen\n\nAges: All ages\nSource: https://anderson.stanford.edu/exhibiti
- ons/patty-chang-surfacing/\nLast synced: 2026-12-19 09:29 PST
+ ons/patty-chang-surfacing/\nLast synced: 2026-12-20 09:37 PST
 LOCATION:Anderson Collection
 URL:https://anderson.stanford.edu/exhibitions/patty-chang-surfacing/
 END:VEVENT
@@ -235,7 +62,7 @@ SUMMARY:[Department of Special Collections / Stanford University Libraries
  ] A Vision of Paris: The Roxane Debuisson Collection at Stanford
 DTSTART;TZID=America/Los_Angeles:20261220T120000
 DTEND;TZID=America/Los_Angeles:20261220T180000
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-localist-53861575489955-53861575548413@local-events
 DESCRIPTION:Stanford University Libraries presents A Vision of Paris: the 
  Roxane Debuisson Collection at Stanford\, on view in the Peterson Gallery 
@@ -244,14 +71,14 @@ DESCRIPTION:Stanford University Libraries presents A Vision of Paris: the
  ears to documenting the transformation of the city of Paris during the nin
  eteenth century.  If Roxane Debuisson could not stop the changes she saw u
  nderway in the late 20th century\, she could at least preserve the city’
- s ea\n\nAges: All ages\nLast synced: 2026-12-19 09:29 PST
+ s ea\n\nAges: All ages\nLast synced: 2026-12-20 09:37 PST
 LOCATION:Green Library\, Bing Wing
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[Cantor Arts] Gallery Conversations | JANE!
 DTSTART;TZID=America/Los_Angeles:20261220T140000
 DTEND;TZID=America/Los_Angeles:20261220T150000
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-localist-53818764048938-53818815603825@local-events
 DESCRIPTION:Join us for casual in-gallery conversations in our special exh
  ibition\, JANE!\, facilitated by our Museum Engagement Guides. Enjoy a spo
@@ -261,7 +88,7 @@ DESCRIPTION:Join us for casual in-gallery conversations in our special exh
  \, the Gilded Age founder and matriarch of Stanford University. Bringing t
  ogether precious keepsakes\, souvenirs\, archaeological detritus\, and spo
  oky mes\n\nAges: All ages\nSource: https://museum.stanford.edu/exhibitions
- /jane\nLast synced: 2026-12-19 09:29 PST
+ /jane\nLast synced: 2026-12-20 09:37 PST
 LOCATION:Cantor Arts Center
 URL:https://museum.stanford.edu/exhibitions/jane
 END:VEVENT
@@ -270,11 +97,11 @@ SUMMARY:[Stanford University Libraries] Green Library Book Display: Family
   Sagas
 DTSTART;TZID=America/Los_Angeles:20261220T150000
 DTEND;TZID=America/Los_Angeles:20261220T160000
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-localist-54605101054693-54605101127424@local-events
 DESCRIPTION:Green Library's latest book display features books and stories
   about family sagas. All books are available to check out.\n\nAges: All ag
- es\nLast synced: 2026-12-19 09:29 PST
+ es\nLast synced: 2026-12-20 09:37 PST
 LOCATION:Hohbach Hall
 END:VEVENT
 BEGIN:VEVENT
@@ -282,7 +109,7 @@ SUMMARY:[Department of Psychiatry] A CLINICAL RESEARCH STUDY PROGRAM FOR M
  AJOR DEPRESSIVE DISORDER (MDD)
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261221
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-localist-51827589730708-54781751066807@local-events
 DESCRIPTION:A CLINICAL RESEARCH STUDY PROGRAM FOR MAJOR DEPRESSIVE DISORDE
  R (MDD)\nIf your current antidepressant medication(s) is/are not adequatel
@@ -292,14 +119,14 @@ DESCRIPTION:A CLINICAL RESEARCH STUDY PROGRAM FOR MAJOR DEPRESSIVE DISORDE
  idepressant medication(s).\n\nTo find out more\, please contact the Depres
  sion Research Clinic:\n   Maureen Chang\n   650-725-4620\n   mhchang@stanf
  or\n\nAges: All ages\nSource: https://med.stanford.edu/drc/research.html\n
- Last synced: 2026-12-19 09:29 PST
+ Last synced: 2026-12-20 09:37 PST
 URL:https://med.stanford.edu/drc/research.html
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[Stanford] California Current: Art and Histories from the Bay Area
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261221
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-localist-54470477504285-54470477560648@local-events
 DESCRIPTION:How does a community stay rooted in a region that’s constant
  ly changing? California Current invites you to consider this question and 
@@ -308,14 +135,14 @@ DESCRIPTION:How does a community stay rooted in a region that’s constant
  s over the past century.\n\nTitled after the major cold-water current that
   runs the length of the West Coast of North America\, California Current b
  rings together paintings\, sculptures\, works on paper\, photographs\, and
-  time-bas\n\nAges: All ages\nLast synced: 2026-12-19 09:29 PST
+  time-bas\n\nAges: All ages\nLast synced: 2026-12-20 09:37 PST
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[Cantor Arts] JANE! An intimate exploration of Gilded Age excess 
   and the enigmatic life and death of Jane Stanford
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261221
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-localist-52880326677126-52880513862541@local-events
 DESCRIPTION:Curated by Associate Curator of European Art\, Patrick R. Crow
  ley\, JANE! celebrates the aesthetic and affective excesses of Jane Stanfo
@@ -325,7 +152,7 @@ DESCRIPTION:Curated by Associate Curator of European Art\, Patrick R. Crow
  derside of a familiar biography and perhaps an even more familiar murder m
  ystery.\n\nFrom her elegant French gowns to a colossal painting of her jew
  els\n\nAges: All ages\nSource: https://museum.stanford.edu/exhibitions/jan
- e\nLast synced: 2026-12-19 09:29 PST
+ e\nLast synced: 2026-12-20 09:37 PST
 LOCATION:Cantor Arts Center
 URL:https://museum.stanford.edu/exhibitions/jane
 END:VEVENT
@@ -334,7 +161,7 @@ SUMMARY:[Cantor Arts] Solid Pictures: Photosculpture and the Making of Mod
  ern Likeness
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261221
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-localist-52881097589713-52881097651249@local-events
 DESCRIPTION:Before 3D printing\, there was photosculpture. Curated by Patr
  ick R. Crowley\, Associate Curator of European Art\, Solid Pictures is the
@@ -344,7 +171,7 @@ DESCRIPTION:Before 3D printing\, there was photosculpture. Curated by Patr
  ments\, Willème and his team of operators translated photographic negativ
  es into solid figures across a variety of media\, aiming to create afforda
  bl\n\nAges: All ages\nSource: https://museum.stanford.edu/exhibitions/soli
- d-pictures\nLast synced: 2026-12-19 09:29 PST
+ d-pictures\nLast synced: 2026-12-20 09:37 PST
 LOCATION:Cantor Arts Center
 URL:https://museum.stanford.edu/exhibitions/solid-pictures
 END:VEVENT
@@ -353,7 +180,7 @@ SUMMARY:[Stanford University Libraries] Text Machines: Scarlet Thread of t
  he Digital Order (1883-2026)
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261221
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-localist-53251159287291-53251159462599@local-events
 DESCRIPTION:Stanford Libraries now holds an 1883 edition of a rare book\,
   Les laboureurs: poème tiré de Jocelyn\, whose pages (text and ornamen
@@ -362,7 +189,7 @@ DESCRIPTION:Stanford Libraries now holds an 1883 edition of a rare book\,
  terial conditions of Les laboureurs’ production\, and considers parall
  els between technology-driven global change in the late nineteenth century
   and in our current day. The exhibition includes microscope images reveali
- ng the\n\nAges: All ages\nLast synced: 2026-12-19 09:29 PST
+ ng the\n\nAges: All ages\nLast synced: 2026-12-20 09:37 PST
 LOCATION:Green Library\, Bing Wing
 END:VEVENT
 BEGIN:VEVENT
@@ -370,7 +197,7 @@ SUMMARY:[Department of Special Collections / Stanford University Libraries
  ] A Vision of Paris: The Roxane Debuisson Collection at Stanford
 DTSTART;TZID=America/Los_Angeles:20261221T100000
 DTEND;TZID=America/Los_Angeles:20261221T180000
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-localist-53861575489955-53861575548414@local-events
 DESCRIPTION:Stanford University Libraries presents A Vision of Paris: the 
  Roxane Debuisson Collection at Stanford\, on view in the Peterson Gallery 
@@ -379,14 +206,14 @@ DESCRIPTION:Stanford University Libraries presents A Vision of Paris: the
  ears to documenting the transformation of the city of Paris during the nin
  eteenth century.  If Roxane Debuisson could not stop the changes she saw u
  nderway in the late 20th century\, she could at least preserve the city’
- s ea\n\nAges: All ages\nLast synced: 2026-12-19 09:29 PST
+ s ea\n\nAges: All ages\nLast synced: 2026-12-20 09:37 PST
 LOCATION:Green Library\, Bing Wing
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[Cantor Arts] In Focus: Asian American Art from the Collection
 DTSTART;TZID=America/Los_Angeles:20261221T110000
 DTEND;TZID=America/Los_Angeles:20261221T180000
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-localist-53552587390086-53552587490559@local-events
 DESCRIPTION:In Focus: Asian American Art from the Collection showcases rec
  ent acquisitions made through the Cantor’s Asian American Art Initiative
@@ -396,7 +223,7 @@ DESCRIPTION:In Focus: Asian American Art from the Collection showcases rec
  Kwon and Cantor associate curator of modern and contemporary art Aleesa Pi
  tchamarn Alexander\, the AAAI is one of the nation's leading museum initia
  ti\n\nAges: All ages\nSource: https://museum.stanford.edu/exhibitions/focu
- s-asian-american-art-collection\nLast synced: 2026-12-19 09:29 PST
+ s-asian-american-art-collection\nLast synced: 2026-12-20 09:37 PST
 LOCATION:Cantor Arts Center
 URL:https://museum.stanford.edu/exhibitions/focus-asian-american-art-colle
  ction
@@ -406,7 +233,7 @@ SUMMARY:[Anderson Collection at Stanford University] Patty Chang: surfacin
  g
 DTSTART;TZID=America/Los_Angeles:20261221T110000
 DTEND;TZID=America/Los_Angeles:20261221T170000
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-localist-54417960016807-54418093118758@local-events
 DESCRIPTION:Event Details:\n\nIn surfacing\, Patty Chang engages the ocean
   as a physical\, geopolitical\, and symbolic space\, inviting you to consi
@@ -416,7 +243,7 @@ DESCRIPTION:Event Details:\n\nIn surfacing\, Patty Chang engages the ocean
   fish specimens from Harvard’s Museum of Comparative Zoology\, and archi
  val materials documenting the lives of Chinese fisher families on the Mont
  erey Pen\n\nAges: All ages\nSource: https://anderson.stanford.edu/exhibiti
- ons/patty-chang-surfacing/\nLast synced: 2026-12-19 09:29 PST
+ ons/patty-chang-surfacing/\nLast synced: 2026-12-20 09:37 PST
 LOCATION:Anderson Collection
 URL:https://anderson.stanford.edu/exhibitions/patty-chang-surfacing/
 END:VEVENT
@@ -425,11 +252,11 @@ SUMMARY:[Stanford University Libraries] Green Library Book Display: Family
   Sagas
 DTSTART;TZID=America/Los_Angeles:20261221T150000
 DTEND;TZID=America/Los_Angeles:20261221T160000
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-localist-54605101054693-54605101129473@local-events
 DESCRIPTION:Green Library's latest book display features books and stories
   about family sagas. All books are available to check out.\n\nAges: All ag
- es\nLast synced: 2026-12-19 09:29 PST
+ es\nLast synced: 2026-12-20 09:37 PST
 LOCATION:Hohbach Hall
 END:VEVENT
 BEGIN:VEVENT
@@ -437,7 +264,7 @@ SUMMARY:[Department of Psychiatry] A CLINICAL RESEARCH STUDY PROGRAM FOR M
  AJOR DEPRESSIVE DISORDER (MDD)
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261222
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-localist-51827589730708-54781751071928@local-events
 DESCRIPTION:A CLINICAL RESEARCH STUDY PROGRAM FOR MAJOR DEPRESSIVE DISORDE
  R (MDD)\nIf your current antidepressant medication(s) is/are not adequatel
@@ -447,7 +274,7 @@ DESCRIPTION:A CLINICAL RESEARCH STUDY PROGRAM FOR MAJOR DEPRESSIVE DISORDE
  idepressant medication(s).\n\nTo find out more\, please contact the Depres
  sion Research Clinic:\n   Maureen Chang\n   650-725-4620\n   mhchang@stanf
  or\n\nAges: All ages\nSource: https://med.stanford.edu/drc/research.html\n
- Last synced: 2026-12-19 09:29 PST
+ Last synced: 2026-12-20 09:37 PST
 URL:https://med.stanford.edu/drc/research.html
 END:VEVENT
 BEGIN:VEVENT
@@ -455,7 +282,7 @@ SUMMARY:[Stanford University Libraries] Text Machines: Scarlet Thread of t
  he Digital Order (1883-2026)
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261222
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-localist-53251159287291-53251159463624@local-events
 DESCRIPTION:Stanford Libraries now holds an 1883 edition of a rare book\,
   Les laboureurs: poème tiré de Jocelyn\, whose pages (text and ornamen
@@ -464,7 +291,7 @@ DESCRIPTION:Stanford Libraries now holds an 1883 edition of a rare book\,
  terial conditions of Les laboureurs’ production\, and considers parall
  els between technology-driven global change in the late nineteenth century
   and in our current day. The exhibition includes microscope images reveali
- ng the\n\nAges: All ages\nLast synced: 2026-12-19 09:29 PST
+ ng the\n\nAges: All ages\nLast synced: 2026-12-20 09:37 PST
 LOCATION:Green Library\, Bing Wing
 END:VEVENT
 BEGIN:VEVENT
@@ -472,7 +299,7 @@ SUMMARY:[Department of Special Collections / Stanford University Libraries
  ] A Vision of Paris: The Roxane Debuisson Collection at Stanford
 DTSTART;TZID=America/Los_Angeles:20261222T100000
 DTEND;TZID=America/Los_Angeles:20261222T180000
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-localist-53861575489955-53861575549439@local-events
 DESCRIPTION:Stanford University Libraries presents A Vision of Paris: the 
  Roxane Debuisson Collection at Stanford\, on view in the Peterson Gallery 
@@ -481,7 +308,7 @@ DESCRIPTION:Stanford University Libraries presents A Vision of Paris: the
  ears to documenting the transformation of the city of Paris during the nin
  eteenth century.  If Roxane Debuisson could not stop the changes she saw u
  nderway in the late 20th century\, she could at least preserve the city’
- s ea\n\nAges: All ages\nLast synced: 2026-12-19 09:29 PST
+ s ea\n\nAges: All ages\nLast synced: 2026-12-20 09:37 PST
 LOCATION:Green Library\, Bing Wing
 END:VEVENT
 BEGIN:VEVENT
@@ -489,7 +316,7 @@ SUMMARY:[Department of Psychiatry] A CLINICAL RESEARCH STUDY PROGRAM FOR M
  AJOR DEPRESSIVE DISORDER (MDD)
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261223
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-localist-51827589730708-54781751076025@local-events
 DESCRIPTION:A CLINICAL RESEARCH STUDY PROGRAM FOR MAJOR DEPRESSIVE DISORDE
  R (MDD)\nIf your current antidepressant medication(s) is/are not adequatel
@@ -499,7 +326,7 @@ DESCRIPTION:A CLINICAL RESEARCH STUDY PROGRAM FOR MAJOR DEPRESSIVE DISORDE
  idepressant medication(s).\n\nTo find out more\, please contact the Depres
  sion Research Clinic:\n   Maureen Chang\n   650-725-4620\n   mhchang@stanf
  or\n\nAges: All ages\nSource: https://med.stanford.edu/drc/research.html\n
- Last synced: 2026-12-19 09:29 PST
+ Last synced: 2026-12-20 09:37 PST
 URL:https://med.stanford.edu/drc/research.html
 END:VEVENT
 BEGIN:VEVENT
@@ -507,7 +334,7 @@ SUMMARY:[Stanford University Libraries] Text Machines: Scarlet Thread of t
  he Digital Order (1883-2026)
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261223
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-localist-53251159287291-54728266152004@local-events
 DESCRIPTION:Stanford Libraries now holds an 1883 edition of a rare book\,
   Les laboureurs: poème tiré de Jocelyn\, whose pages (text and ornamen
@@ -516,14 +343,14 @@ DESCRIPTION:Stanford Libraries now holds an 1883 edition of a rare book\,
  terial conditions of Les laboureurs’ production\, and considers parall
  els between technology-driven global change in the late nineteenth century
   and in our current day. The exhibition includes microscope images reveali
- ng the\n\nAges: All ages\nLast synced: 2026-12-19 09:29 PST
+ ng the\n\nAges: All ages\nLast synced: 2026-12-20 09:37 PST
 LOCATION:Green Library\, Bing Wing
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[Stanford Athletics] Stanford Football Poinsettia Bowl Game
 DTSTART;TZID=America/Los_Angeles:20261223T163000
 DTEND;TZID=America/Los_Angeles:20261223T173000
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-localist-54736679828812-54736679829837@local-events
 DESCRIPTION:Stanford football is bowl-bound for the first time since 2018!
   Join the Cardinal at the Poinsettia Bowl in San Diego\, CA on Wednesday\,
@@ -531,7 +358,7 @@ DESCRIPTION:Stanford football is bowl-bound for the first time since 2018!
  ickets today and help us paint San Diego in Cardinal!\n\nAges: All ages\nS
  ource: https://gostanford.com/stanford-football-bowl-central?utm_source=so
  ther&utm_medium=button_1A2LUS&utm_campaign=football_postseason_sales_orego
- nstate_\nLast synced: 2026-12-19 09:29 PST
+ nstate_\nLast synced: 2026-12-20 09:37 PST
 LOCATION:Snapdragon Stadium
 URL:https://gostanford.com/stanford-football-bowl-central?utm_source=sothe
  r&utm_medium=button_1A2LUS&utm_campaign=football_postseason_sales_oregonst
@@ -542,7 +369,7 @@ SUMMARY:[Department of Psychiatry] A CLINICAL RESEARCH STUDY PROGRAM FOR M
  AJOR DEPRESSIVE DISORDER (MDD)
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261224
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-localist-51827589730708-54781751080122@local-events
 DESCRIPTION:A CLINICAL RESEARCH STUDY PROGRAM FOR MAJOR DEPRESSIVE DISORDE
  R (MDD)\nIf your current antidepressant medication(s) is/are not adequatel
@@ -552,7 +379,7 @@ DESCRIPTION:A CLINICAL RESEARCH STUDY PROGRAM FOR MAJOR DEPRESSIVE DISORDE
  idepressant medication(s).\n\nTo find out more\, please contact the Depres
  sion Research Clinic:\n   Maureen Chang\n   650-725-4620\n   mhchang@stanf
  or\n\nAges: All ages\nSource: https://med.stanford.edu/drc/research.html\n
- Last synced: 2026-12-19 09:29 PST
+ Last synced: 2026-12-20 09:37 PST
 URL:https://med.stanford.edu/drc/research.html
 END:VEVENT
 BEGIN:VEVENT
@@ -560,7 +387,7 @@ SUMMARY:[Cantor Arts] Solid Pictures: Photosculpture and the Making of Mod
  ern Likeness
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261224
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-localist-52881097589713-52881097654324@local-events
 DESCRIPTION:Before 3D printing\, there was photosculpture. Curated by Patr
  ick R. Crowley\, Associate Curator of European Art\, Solid Pictures is the
@@ -570,7 +397,7 @@ DESCRIPTION:Before 3D printing\, there was photosculpture. Curated by Patr
  ments\, Willème and his team of operators translated photographic negativ
  es into solid figures across a variety of media\, aiming to create afforda
  bl\n\nAges: All ages\nSource: https://museum.stanford.edu/exhibitions/soli
- d-pictures\nLast synced: 2026-12-19 09:29 PST
+ d-pictures\nLast synced: 2026-12-20 09:37 PST
 LOCATION:Cantor Arts Center
 URL:https://museum.stanford.edu/exhibitions/solid-pictures
 END:VEVENT
@@ -579,7 +406,7 @@ SUMMARY:[Stanford University Libraries] Text Machines: Scarlet Thread of t
  he Digital Order (1883-2026)
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261224
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-localist-53251159287291-54728266156101@local-events
 DESCRIPTION:Stanford Libraries now holds an 1883 edition of a rare book\,
   Les laboureurs: poème tiré de Jocelyn\, whose pages (text and ornamen
@@ -588,14 +415,14 @@ DESCRIPTION:Stanford Libraries now holds an 1883 edition of a rare book\,
  terial conditions of Les laboureurs’ production\, and considers parall
  els between technology-driven global change in the late nineteenth century
   and in our current day. The exhibition includes microscope images reveali
- ng the\n\nAges: All ages\nLast synced: 2026-12-19 09:29 PST
+ ng the\n\nAges: All ages\nLast synced: 2026-12-20 09:37 PST
 LOCATION:Green Library\, Bing Wing
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[Cantor Arts] In Focus: Asian American Art from the Collection
 DTSTART;TZID=America/Los_Angeles:20261224T110000
 DTEND;TZID=America/Los_Angeles:20261224T180000
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-localist-53552587390086-53552616987128@local-events
 DESCRIPTION:In Focus: Asian American Art from the Collection showcases rec
  ent acquisitions made through the Cantor’s Asian American Art Initiative
@@ -605,7 +432,7 @@ DESCRIPTION:In Focus: Asian American Art from the Collection showcases rec
  Kwon and Cantor associate curator of modern and contemporary art Aleesa Pi
  tchamarn Alexander\, the AAAI is one of the nation's leading museum initia
  ti\n\nAges: All ages\nSource: https://museum.stanford.edu/exhibitions/focu
- s-asian-american-art-collection\nLast synced: 2026-12-19 09:29 PST
+ s-asian-american-art-collection\nLast synced: 2026-12-20 09:37 PST
 LOCATION:Cantor Arts Center
 URL:https://museum.stanford.edu/exhibitions/focus-asian-american-art-colle
  ction
@@ -615,7 +442,7 @@ SUMMARY:[Office for Religious & Spiritual Life] Ecumenical Christmas Eve F
  amily Service
 DTSTART;TZID=America/Los_Angeles:20261224T160000
 DTEND;TZID=America/Los_Angeles:20261224T170000
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-localist-54567995742373-54567995742374@local-events
 DESCRIPTION:Join us at Stanford Memorial Church for a festive\, family-fri
  endly Christmas Eve service for all ages!\n\nThe service will feature the 
@@ -625,7 +452,7 @@ DESCRIPTION:Join us at Stanford Memorial Church for a festive\, family-fri
  00 p.m.\n\nTOY AND BOOK DONATIONS\nIf you are able\, please bring new\, un
  wrapped toys and books to be distributed to local children at a community 
  event hoste\n\nAges: All ages\nSource: https://orsl.stanford.edu/winter-ho
- lidays-services-and-events\nLast synced: 2026-12-19 09:29 PST
+ lidays-services-and-events\nLast synced: 2026-12-20 09:37 PST
 LOCATION:Memorial Church
 URL:https://orsl.stanford.edu/winter-holidays-services-and-events
 END:VEVENT
@@ -634,7 +461,7 @@ SUMMARY:[Office for Religious & Spiritual Life] Ecumenical Christmas Eve C
  andlelight Service
 DTSTART;TZID=America/Los_Angeles:20261224T200000
 DTEND;TZID=America/Los_Angeles:20261224T210000
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-localist-54568069555064-54568069557113@local-events
 DESCRIPTION:Join us at Stanford Memorial Church for an elegant Christmas E
  ve Ecumenical Christian service filled with candlelight and beautiful holi
@@ -643,7 +470,7 @@ DESCRIPTION:Join us at Stanford Memorial Church for an elegant Christmas E
  us Christ of Latter-day Saints\, under the direction of Kristen Bodine Sco
  tt.\n\nAdmission is free\, and seating is available on a first-come\, firs
  t-served basis. All are welcome!\nDoors open at 7:15 p.m.\, and the servic
- e b\n\nAges: All ages\nLast synced: 2026-12-19 09:29 PST
+ e b\n\nAges: All ages\nLast synced: 2026-12-20 09:37 PST
 LOCATION:Memorial Church
 END:VEVENT
 BEGIN:VEVENT
@@ -651,7 +478,7 @@ SUMMARY:[Department of Psychiatry] A CLINICAL RESEARCH STUDY PROGRAM FOR M
  AJOR DEPRESSIVE DISORDER (MDD)
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261225
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-localist-51827589730708-54781751083195@local-events
 DESCRIPTION:A CLINICAL RESEARCH STUDY PROGRAM FOR MAJOR DEPRESSIVE DISORDE
  R (MDD)\nIf your current antidepressant medication(s) is/are not adequatel
@@ -661,7 +488,7 @@ DESCRIPTION:A CLINICAL RESEARCH STUDY PROGRAM FOR MAJOR DEPRESSIVE DISORDE
  idepressant medication(s).\n\nTo find out more\, please contact the Depres
  sion Research Clinic:\n   Maureen Chang\n   650-725-4620\n   mhchang@stanf
  or\n\nAges: All ages\nSource: https://med.stanford.edu/drc/research.html\n
- Last synced: 2026-12-19 09:29 PST
+ Last synced: 2026-12-20 09:37 PST
 URL:https://med.stanford.edu/drc/research.html
 END:VEVENT
 BEGIN:VEVENT
@@ -669,7 +496,7 @@ SUMMARY:[Cantor Arts] Solid Pictures: Photosculpture and the Making of Mod
  ern Likeness
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261225
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-localist-52881097589713-52881097654325@local-events
 DESCRIPTION:Before 3D printing\, there was photosculpture. Curated by Patr
  ick R. Crowley\, Associate Curator of European Art\, Solid Pictures is the
@@ -679,7 +506,7 @@ DESCRIPTION:Before 3D printing\, there was photosculpture. Curated by Patr
  ments\, Willème and his team of operators translated photographic negativ
  es into solid figures across a variety of media\, aiming to create afforda
  bl\n\nAges: All ages\nSource: https://museum.stanford.edu/exhibitions/soli
- d-pictures\nLast synced: 2026-12-19 09:29 PST
+ d-pictures\nLast synced: 2026-12-20 09:37 PST
 LOCATION:Cantor Arts Center
 URL:https://museum.stanford.edu/exhibitions/solid-pictures
 END:VEVENT
@@ -688,7 +515,7 @@ SUMMARY:[Stanford University Libraries] Text Machines: Scarlet Thread of t
  he Digital Order (1883-2026)
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261225
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-localist-53251159287291-54728266163270@local-events
 DESCRIPTION:Stanford Libraries now holds an 1883 edition of a rare book\,
   Les laboureurs: poème tiré de Jocelyn\, whose pages (text and ornamen
@@ -697,7 +524,7 @@ DESCRIPTION:Stanford Libraries now holds an 1883 edition of a rare book\,
  terial conditions of Les laboureurs’ production\, and considers parall
  els between technology-driven global change in the late nineteenth century
   and in our current day. The exhibition includes microscope images reveali
- ng the\n\nAges: All ages\nLast synced: 2026-12-19 09:29 PST
+ ng the\n\nAges: All ages\nLast synced: 2026-12-20 09:37 PST
 LOCATION:Green Library\, Bing Wing
 END:VEVENT
 BEGIN:VEVENT
@@ -705,10 +532,10 @@ SUMMARY:[Office of Substance Use Programs Education & Resources (SUPER)] A
  ll Recovery Meeting
 DTSTART;TZID=America/Los_Angeles:20261225T170000
 DTEND;TZID=America/Los_Angeles:20261225T180000
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-localist-54162496651254-54162496668674@local-events
 DESCRIPTION:Weekly All Recovery Meeting at The Well House\n\nAges: All age
- s\nLast synced: 2026-12-19 09:29 PST
+ s\nLast synced: 2026-12-20 09:37 PST
 LOCATION:The Well House
 END:VEVENT
 BEGIN:VEVENT
@@ -716,7 +543,7 @@ SUMMARY:[Department of Psychiatry] A CLINICAL RESEARCH STUDY PROGRAM FOR M
  AJOR DEPRESSIVE DISORDER (MDD)
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261226
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-localist-51827589730708-54781751086268@local-events
 DESCRIPTION:A CLINICAL RESEARCH STUDY PROGRAM FOR MAJOR DEPRESSIVE DISORDE
  R (MDD)\nIf your current antidepressant medication(s) is/are not adequatel
@@ -726,14 +553,14 @@ DESCRIPTION:A CLINICAL RESEARCH STUDY PROGRAM FOR MAJOR DEPRESSIVE DISORDE
  idepressant medication(s).\n\nTo find out more\, please contact the Depres
  sion Research Clinic:\n   Maureen Chang\n   650-725-4620\n   mhchang@stanf
  or\n\nAges: All ages\nSource: https://med.stanford.edu/drc/research.html\n
- Last synced: 2026-12-19 09:29 PST
+ Last synced: 2026-12-20 09:37 PST
 URL:https://med.stanford.edu/drc/research.html
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[Stanford] California Current: Art and Histories from the Bay Area
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261226
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-localist-54470477504285-54470477565773@local-events
 DESCRIPTION:How does a community stay rooted in a region that’s constant
  ly changing? California Current invites you to consider this question and 
@@ -742,14 +569,14 @@ DESCRIPTION:How does a community stay rooted in a region that’s constant
  s over the past century.\n\nTitled after the major cold-water current that
   runs the length of the West Coast of North America\, California Current b
  rings together paintings\, sculptures\, works on paper\, photographs\, and
-  time-bas\n\nAges: All ages\nLast synced: 2026-12-19 09:29 PST
+  time-bas\n\nAges: All ages\nLast synced: 2026-12-20 09:37 PST
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[Cantor Arts] JANE! An intimate exploration of Gilded Age excess 
   and the enigmatic life and death of Jane Stanford
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261226
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-localist-52880326677126-52880513867666@local-events
 DESCRIPTION:Curated by Associate Curator of European Art\, Patrick R. Crow
  ley\, JANE! celebrates the aesthetic and affective excesses of Jane Stanfo
@@ -759,7 +586,7 @@ DESCRIPTION:Curated by Associate Curator of European Art\, Patrick R. Crow
  derside of a familiar biography and perhaps an even more familiar murder m
  ystery.\n\nFrom her elegant French gowns to a colossal painting of her jew
  els\n\nAges: All ages\nSource: https://museum.stanford.edu/exhibitions/jan
- e\nLast synced: 2026-12-19 09:29 PST
+ e\nLast synced: 2026-12-20 09:37 PST
 LOCATION:Cantor Arts Center
 URL:https://museum.stanford.edu/exhibitions/jane
 END:VEVENT
@@ -768,7 +595,7 @@ SUMMARY:[Cantor Arts] Solid Pictures: Photosculpture and the Making of Mod
  ern Likeness
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261226
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-localist-52881097589713-52881097655350@local-events
 DESCRIPTION:Before 3D printing\, there was photosculpture. Curated by Patr
  ick R. Crowley\, Associate Curator of European Art\, Solid Pictures is the
@@ -778,7 +605,7 @@ DESCRIPTION:Before 3D printing\, there was photosculpture. Curated by Patr
  ments\, Willème and his team of operators translated photographic negativ
  es into solid figures across a variety of media\, aiming to create afforda
  bl\n\nAges: All ages\nSource: https://museum.stanford.edu/exhibitions/soli
- d-pictures\nLast synced: 2026-12-19 09:29 PST
+ d-pictures\nLast synced: 2026-12-20 09:37 PST
 LOCATION:Cantor Arts Center
 URL:https://museum.stanford.edu/exhibitions/solid-pictures
 END:VEVENT
@@ -787,7 +614,7 @@ SUMMARY:[Stanford University Libraries] Text Machines: Scarlet Thread of t
  he Digital Order (1883-2026)
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261226
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-localist-53251159287291-54728266168391@local-events
 DESCRIPTION:Stanford Libraries now holds an 1883 edition of a rare book\,
   Les laboureurs: poème tiré de Jocelyn\, whose pages (text and ornamen
@@ -796,14 +623,14 @@ DESCRIPTION:Stanford Libraries now holds an 1883 edition of a rare book\,
  terial conditions of Les laboureurs’ production\, and considers parall
  els between technology-driven global change in the late nineteenth century
   and in our current day. The exhibition includes microscope images reveali
- ng the\n\nAges: All ages\nLast synced: 2026-12-19 09:29 PST
+ ng the\n\nAges: All ages\nLast synced: 2026-12-20 09:37 PST
 LOCATION:Green Library\, Bing Wing
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[Cantor Arts] In Focus: Asian American Art from the Collection
 DTSTART;TZID=America/Los_Angeles:20261226T100000
 DTEND;TZID=America/Los_Angeles:20261226T170000
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-localist-53552587390086-53552587491584@local-events
 DESCRIPTION:In Focus: Asian American Art from the Collection showcases rec
  ent acquisitions made through the Cantor’s Asian American Art Initiative
@@ -813,7 +640,7 @@ DESCRIPTION:In Focus: Asian American Art from the Collection showcases rec
  Kwon and Cantor associate curator of modern and contemporary art Aleesa Pi
  tchamarn Alexander\, the AAAI is one of the nation's leading museum initia
  ti\n\nAges: All ages\nSource: https://museum.stanford.edu/exhibitions/focu
- s-asian-american-art-collection\nLast synced: 2026-12-19 09:29 PST
+ s-asian-american-art-collection\nLast synced: 2026-12-20 09:37 PST
 LOCATION:Cantor Arts Center
 URL:https://museum.stanford.edu/exhibitions/focus-asian-american-art-colle
  ction
@@ -823,7 +650,7 @@ SUMMARY:[Anderson Collection at Stanford University] Patty Chang: surfacin
  g
 DTSTART;TZID=America/Los_Angeles:20261226T110000
 DTEND;TZID=America/Los_Angeles:20261226T170000
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-localist-54417960016807-54418093122856@local-events
 DESCRIPTION:Event Details:\n\nIn surfacing\, Patty Chang engages the ocean
   as a physical\, geopolitical\, and symbolic space\, inviting you to consi
@@ -833,7 +660,7 @@ DESCRIPTION:Event Details:\n\nIn surfacing\, Patty Chang engages the ocean
   fish specimens from Harvard’s Museum of Comparative Zoology\, and archi
  val materials documenting the lives of Chinese fisher families on the Mont
  erey Pen\n\nAges: All ages\nSource: https://anderson.stanford.edu/exhibiti
- ons/patty-chang-surfacing/\nLast synced: 2026-12-19 09:29 PST
+ ons/patty-chang-surfacing/\nLast synced: 2026-12-20 09:37 PST
 LOCATION:Anderson Collection
 URL:https://anderson.stanford.edu/exhibitions/patty-chang-surfacing/
 END:VEVENT
@@ -841,7 +668,7 @@ BEGIN:VEVENT
 SUMMARY:[Cantor Arts] Public Tour |  Auguste Rodin
 DTSTART;TZID=America/Los_Angeles:20261226T113000
 DTEND;TZID=America/Los_Angeles:20261226T123000
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-localist-53694822395653-54508400409840@local-events
 DESCRIPTION:Join us for a tour of our indoor and outdoor Rodin Sculptures!
   Our collection spans three galleries\, an outdoor sculpture garden\, and 
@@ -850,14 +677,14 @@ DESCRIPTION:Join us for a tour of our indoor and outdoor Rodin Sculptures!
  Rodin (France\, 1840–1917)\, The Age of Bronze (L’Âge d’airain)\, 1
  875-1876. Bronze\, cast c. 1920. Gift of the B. Gerald Cantor Collection\,
   1983.300\n\nPublic Tours: Fridays and Saturdays at 11:30am \n\nAdmission 
- Info\n\nTours do\n\nAges: All ages\nLast synced: 2026-12-19 09:29 PST
+ Info\n\nTours do\n\nAges: All ages\nLast synced: 2026-12-20 09:37 PST
 LOCATION:Cantor Arts Center
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[Cantor Arts] Gallery Conversations | JANE!
 DTSTART;TZID=America/Los_Angeles:20261226T140000
 DTEND;TZID=America/Los_Angeles:20261226T150000
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-localist-53818764048938-53818815604851@local-events
 DESCRIPTION:Join us for casual in-gallery conversations in our special exh
  ibition\, JANE!\, facilitated by our Museum Engagement Guides. Enjoy a spo
@@ -867,7 +694,7 @@ DESCRIPTION:Join us for casual in-gallery conversations in our special exh
  \, the Gilded Age founder and matriarch of Stanford University. Bringing t
  ogether precious keepsakes\, souvenirs\, archaeological detritus\, and spo
  oky mes\n\nAges: All ages\nSource: https://museum.stanford.edu/exhibitions
- /jane\nLast synced: 2026-12-19 09:29 PST
+ /jane\nLast synced: 2026-12-20 09:37 PST
 LOCATION:Cantor Arts Center
 URL:https://museum.stanford.edu/exhibitions/jane
 END:VEVENT
@@ -876,7 +703,7 @@ SUMMARY:[Department of Psychiatry] A CLINICAL RESEARCH STUDY PROGRAM FOR M
  AJOR DEPRESSIVE DISORDER (MDD)
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261227
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-localist-51827589730708-54781751091389@local-events
 DESCRIPTION:A CLINICAL RESEARCH STUDY PROGRAM FOR MAJOR DEPRESSIVE DISORDE
  R (MDD)\nIf your current antidepressant medication(s) is/are not adequatel
@@ -886,14 +713,14 @@ DESCRIPTION:A CLINICAL RESEARCH STUDY PROGRAM FOR MAJOR DEPRESSIVE DISORDE
  idepressant medication(s).\n\nTo find out more\, please contact the Depres
  sion Research Clinic:\n   Maureen Chang\n   650-725-4620\n   mhchang@stanf
  or\n\nAges: All ages\nSource: https://med.stanford.edu/drc/research.html\n
- Last synced: 2026-12-19 09:29 PST
+ Last synced: 2026-12-20 09:37 PST
 URL:https://med.stanford.edu/drc/research.html
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[Stanford] California Current: Art and Histories from the Bay Area
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261227
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-localist-54470477504285-54470477567822@local-events
 DESCRIPTION:How does a community stay rooted in a region that’s constant
  ly changing? California Current invites you to consider this question and 
@@ -902,14 +729,14 @@ DESCRIPTION:How does a community stay rooted in a region that’s constant
  s over the past century.\n\nTitled after the major cold-water current that
   runs the length of the West Coast of North America\, California Current b
  rings together paintings\, sculptures\, works on paper\, photographs\, and
-  time-bas\n\nAges: All ages\nLast synced: 2026-12-19 09:29 PST
+  time-bas\n\nAges: All ages\nLast synced: 2026-12-20 09:37 PST
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[Cantor Arts] JANE! An intimate exploration of Gilded Age excess 
   and the enigmatic life and death of Jane Stanford
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261227
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-localist-52880326677126-52880513869715@local-events
 DESCRIPTION:Curated by Associate Curator of European Art\, Patrick R. Crow
  ley\, JANE! celebrates the aesthetic and affective excesses of Jane Stanfo
@@ -919,7 +746,7 @@ DESCRIPTION:Curated by Associate Curator of European Art\, Patrick R. Crow
  derside of a familiar biography and perhaps an even more familiar murder m
  ystery.\n\nFrom her elegant French gowns to a colossal painting of her jew
  els\n\nAges: All ages\nSource: https://museum.stanford.edu/exhibitions/jan
- e\nLast synced: 2026-12-19 09:29 PST
+ e\nLast synced: 2026-12-20 09:37 PST
 LOCATION:Cantor Arts Center
 URL:https://museum.stanford.edu/exhibitions/jane
 END:VEVENT
@@ -928,7 +755,7 @@ SUMMARY:[Cantor Arts] Solid Pictures: Photosculpture and the Making of Mod
  ern Likeness
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261227
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-localist-52881097589713-52881097656375@local-events
 DESCRIPTION:Before 3D printing\, there was photosculpture. Curated by Patr
  ick R. Crowley\, Associate Curator of European Art\, Solid Pictures is the
@@ -938,7 +765,7 @@ DESCRIPTION:Before 3D printing\, there was photosculpture. Curated by Patr
  ments\, Willème and his team of operators translated photographic negativ
  es into solid figures across a variety of media\, aiming to create afforda
  bl\n\nAges: All ages\nSource: https://museum.stanford.edu/exhibitions/soli
- d-pictures\nLast synced: 2026-12-19 09:29 PST
+ d-pictures\nLast synced: 2026-12-20 09:37 PST
 LOCATION:Cantor Arts Center
 URL:https://museum.stanford.edu/exhibitions/solid-pictures
 END:VEVENT
@@ -947,7 +774,7 @@ SUMMARY:[Stanford University Libraries] Text Machines: Scarlet Thread of t
  he Digital Order (1883-2026)
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261227
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-localist-53251159287291-54728266172488@local-events
 DESCRIPTION:Stanford Libraries now holds an 1883 edition of a rare book\,
   Les laboureurs: poème tiré de Jocelyn\, whose pages (text and ornamen
@@ -956,14 +783,14 @@ DESCRIPTION:Stanford Libraries now holds an 1883 edition of a rare book\,
  terial conditions of Les laboureurs’ production\, and considers parall
  els between technology-driven global change in the late nineteenth century
   and in our current day. The exhibition includes microscope images reveali
- ng the\n\nAges: All ages\nLast synced: 2026-12-19 09:29 PST
+ ng the\n\nAges: All ages\nLast synced: 2026-12-20 09:37 PST
 LOCATION:Green Library\, Bing Wing
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[Cantor Arts] In Focus: Asian American Art from the Collection
 DTSTART;TZID=America/Los_Angeles:20261227T100000
 DTEND;TZID=America/Los_Angeles:20261227T170000
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-localist-53552587390086-53552587492609@local-events
 DESCRIPTION:In Focus: Asian American Art from the Collection showcases rec
  ent acquisitions made through the Cantor’s Asian American Art Initiative
@@ -973,7 +800,7 @@ DESCRIPTION:In Focus: Asian American Art from the Collection showcases rec
  Kwon and Cantor associate curator of modern and contemporary art Aleesa Pi
  tchamarn Alexander\, the AAAI is one of the nation's leading museum initia
  ti\n\nAges: All ages\nSource: https://museum.stanford.edu/exhibitions/focu
- s-asian-american-art-collection\nLast synced: 2026-12-19 09:29 PST
+ s-asian-american-art-collection\nLast synced: 2026-12-20 09:37 PST
 LOCATION:Cantor Arts Center
 URL:https://museum.stanford.edu/exhibitions/focus-asian-american-art-colle
  ction
@@ -983,11 +810,11 @@ SUMMARY:[Office of Substance Use Programs Education & Resources (SUPER)] A
  l-Anon Sunday Meeting
 DTSTART;TZID=America/Los_Angeles:20261227T110000
 DTEND;TZID=America/Los_Angeles:20261227T120000
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-localist-50773809491799-54162417735244@local-events
 DESCRIPTION:Weekly Al-Anon Sunday meeting at Rogers House.  Al-Anon is a f
  ellowship of people who have been affected by the substance abuse of a lov
- ed one.\n\nAges: All ages\nLast synced: 2026-12-19 09:29 PST
+ ed one.\n\nAges: All ages\nLast synced: 2026-12-20 09:37 PST
 LOCATION:Rogers House
 END:VEVENT
 BEGIN:VEVENT
@@ -995,7 +822,7 @@ SUMMARY:[Anderson Collection at Stanford University] Patty Chang: surfacin
  g
 DTSTART;TZID=America/Los_Angeles:20261227T110000
 DTEND;TZID=America/Los_Angeles:20261227T170000
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-localist-54417960016807-54418093124905@local-events
 DESCRIPTION:Event Details:\n\nIn surfacing\, Patty Chang engages the ocean
   as a physical\, geopolitical\, and symbolic space\, inviting you to consi
@@ -1005,7 +832,7 @@ DESCRIPTION:Event Details:\n\nIn surfacing\, Patty Chang engages the ocean
   fish specimens from Harvard’s Museum of Comparative Zoology\, and archi
  val materials documenting the lives of Chinese fisher families on the Mont
  erey Pen\n\nAges: All ages\nSource: https://anderson.stanford.edu/exhibiti
- ons/patty-chang-surfacing/\nLast synced: 2026-12-19 09:29 PST
+ ons/patty-chang-surfacing/\nLast synced: 2026-12-20 09:37 PST
 LOCATION:Anderson Collection
 URL:https://anderson.stanford.edu/exhibitions/patty-chang-surfacing/
 END:VEVENT
@@ -1013,7 +840,7 @@ BEGIN:VEVENT
 SUMMARY:[Cantor Arts] Gallery Conversations | JANE!
 DTSTART;TZID=America/Los_Angeles:20261227T140000
 DTEND;TZID=America/Los_Angeles:20261227T150000
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-localist-53818764048938-53818815605876@local-events
 DESCRIPTION:Join us for casual in-gallery conversations in our special exh
  ibition\, JANE!\, facilitated by our Museum Engagement Guides. Enjoy a spo
@@ -1023,7 +850,7 @@ DESCRIPTION:Join us for casual in-gallery conversations in our special exh
  \, the Gilded Age founder and matriarch of Stanford University. Bringing t
  ogether precious keepsakes\, souvenirs\, archaeological detritus\, and spo
  oky mes\n\nAges: All ages\nSource: https://museum.stanford.edu/exhibitions
- /jane\nLast synced: 2026-12-19 09:29 PST
+ /jane\nLast synced: 2026-12-20 09:37 PST
 LOCATION:Cantor Arts Center
 URL:https://museum.stanford.edu/exhibitions/jane
 END:VEVENT
@@ -1032,7 +859,7 @@ SUMMARY:[Department of Psychiatry] A CLINICAL RESEARCH STUDY PROGRAM FOR M
  AJOR DEPRESSIVE DISORDER (MDD)
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261228
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-localist-51827589730708-54781751096510@local-events
 DESCRIPTION:A CLINICAL RESEARCH STUDY PROGRAM FOR MAJOR DEPRESSIVE DISORDE
  R (MDD)\nIf your current antidepressant medication(s) is/are not adequatel
@@ -1042,14 +869,210 @@ DESCRIPTION:A CLINICAL RESEARCH STUDY PROGRAM FOR MAJOR DEPRESSIVE DISORDE
  idepressant medication(s).\n\nTo find out more\, please contact the Depres
  sion Research Clinic:\n   Maureen Chang\n   650-725-4620\n   mhchang@stanf
  or\n\nAges: All ages\nSource: https://med.stanford.edu/drc/research.html\n
- Last synced: 2026-12-19 09:29 PST
+ Last synced: 2026-12-20 09:37 PST
 URL:https://med.stanford.edu/drc/research.html
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Stanford] California Current: Art and Histories from the Bay Area
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261228
+DTSTAMP:20261220T173741Z
+UID:stanford_campus-localist-54470477504285-54470477569871@local-events
+DESCRIPTION:How does a community stay rooted in a region that’s constant
+ ly changing? California Current invites you to consider this question and 
+ others through its more than 60 works — many on view for the first time 
+ — that explore the interplay between Bay Area history\, art\, and artist
+ s over the past century.\n\nTitled after the major cold-water current that
+  runs the length of the West Coast of North America\, California Current b
+ rings together paintings\, sculptures\, works on paper\, photographs\, and
+  time-bas\n\nAges: All ages\nLast synced: 2026-12-20 09:37 PST
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Cantor Arts] JANE! An intimate exploration of Gilded Age excess 
+  and the enigmatic life and death of Jane Stanford
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261228
+DTSTAMP:20261220T173741Z
+UID:stanford_campus-localist-52880326677126-52880513870740@local-events
+DESCRIPTION:Curated by Associate Curator of European Art\, Patrick R. Crow
+ ley\, JANE! celebrates the aesthetic and affective excesses of Jane Stanfo
+ rd\, the Gilded Age founder and matriarch of Stanford University. Bringing
+  together precious keepsakes\, souvenirs\, archaeological detritus\, and s
+ pooky messages from beyond the grave\, the exhibition reveals the campy un
+ derside of a familiar biography and perhaps an even more familiar murder m
+ ystery.\n\nFrom her elegant French gowns to a colossal painting of her jew
+ els\n\nAges: All ages\nSource: https://museum.stanford.edu/exhibitions/jan
+ e\nLast synced: 2026-12-20 09:37 PST
+LOCATION:Cantor Arts Center
+URL:https://museum.stanford.edu/exhibitions/jane
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Cantor Arts] Solid Pictures: Photosculpture and the Making of Mod
+ ern Likeness
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261228
+DTSTAMP:20261220T173741Z
+UID:stanford_campus-localist-52881097589713-52881097657400@local-events
+DESCRIPTION:Before 3D printing\, there was photosculpture. Curated by Patr
+ ick R. Crowley\, Associate Curator of European Art\, Solid Pictures is the
+  first major exhibition to explore these largely overlooked objects first 
+ conceived in 1859 by the twenty-nine-year-old French artist and inventor F
+ rançois Willème. Employing projection technologies and mechanical instru
+ ments\, Willème and his team of operators translated photographic negativ
+ es into solid figures across a variety of media\, aiming to create afforda
+ bl\n\nAges: All ages\nSource: https://museum.stanford.edu/exhibitions/soli
+ d-pictures\nLast synced: 2026-12-20 09:37 PST
+LOCATION:Cantor Arts Center
+URL:https://museum.stanford.edu/exhibitions/solid-pictures
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Stanford University Libraries] Text Machines: Scarlet Thread of t
+ he Digital Order (1883-2026)
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261228
+DTSTAMP:20261220T173741Z
+UID:stanford_campus-localist-53251159287291-54728266177609@local-events
+DESCRIPTION:Stanford Libraries now holds an 1883 edition of a rare book\,
+  Les laboureurs: poème tiré de Jocelyn\, whose pages (text and ornamen
+ ts) were entirely woven on a Jacquard loom by the firm of silk merchant Jo
+ seph-Alphonse Henry. This exhibition explores the cultural contexts and ma
+ terial conditions of Les laboureurs’ production\, and considers parall
+ els between technology-driven global change in the late nineteenth century
+  and in our current day. The exhibition includes microscope images reveali
+ ng the\n\nAges: All ages\nLast synced: 2026-12-20 09:37 PST
+LOCATION:Green Library\, Bing Wing
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Department of Special Collections / Stanford University Libraries
+ ] A Vision of Paris: The Roxane Debuisson Collection at Stanford
+DTSTART;TZID=America/Los_Angeles:20261228T100000
+DTEND;TZID=America/Los_Angeles:20261228T180000
+DTSTAMP:20261220T173741Z
+UID:stanford_campus-localist-53861575489955-53861575552517@local-events
+DESCRIPTION:Stanford University Libraries presents A Vision of Paris: the 
+ Roxane Debuisson Collection at Stanford\, on view in the Peterson Gallery 
+ and Munger Rotunda of the Cecil H. Green Library from September 22\, 2026 
+ to January 24\, 2027. \n\nRoxane Debuisson (1927–2018) dedicated sixty y
+ ears to documenting the transformation of the city of Paris during the nin
+ eteenth century.  If Roxane Debuisson could not stop the changes she saw u
+ nderway in the late 20th century\, she could at least preserve the city’
+ s ea\n\nAges: All ages\nLast synced: 2026-12-20 09:37 PST
+LOCATION:Green Library\, Bing Wing
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Cantor Arts] In Focus: Asian American Art from the Collection
+DTSTART;TZID=America/Los_Angeles:20261228T110000
+DTEND;TZID=America/Los_Angeles:20261228T180000
+DTSTAMP:20261220T173741Z
+UID:stanford_campus-localist-53552587390086-53552587493634@local-events
+DESCRIPTION:In Focus: Asian American Art from the Collection showcases rec
+ ent acquisitions made through the Cantor’s Asian American Art Initiative
+  (AAAI)\, offering a glimpse into one of the fastest-growing areas of the 
+ museum’s collection. Many of the works on view are being presented for t
+ he first time.\n\nFounded in 2018 by Stanford art history professor Marci 
+ Kwon and Cantor associate curator of modern and contemporary art Aleesa Pi
+ tchamarn Alexander\, the AAAI is one of the nation's leading museum initia
+ ti\n\nAges: All ages\nSource: https://museum.stanford.edu/exhibitions/focu
+ s-asian-american-art-collection\nLast synced: 2026-12-20 09:37 PST
+LOCATION:Cantor Arts Center
+URL:https://museum.stanford.edu/exhibitions/focus-asian-american-art-colle
+ ction
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Anderson Collection at Stanford University] Patty Chang: surfacin
+ g
+DTSTART;TZID=America/Los_Angeles:20261228T110000
+DTEND;TZID=America/Los_Angeles:20261228T170000
+DTSTAMP:20261220T173741Z
+UID:stanford_campus-localist-54417960016807-54418093125930@local-events
+DESCRIPTION:Event Details:\n\nIn surfacing\, Patty Chang engages the ocean
+  as a physical\, geopolitical\, and symbolic space\, inviting you to consi
+ der the work of collection and recollection. Chang’s multimedia sculptur
+ al practice brings together archaeological remains from Point Alones Chine
+ se Fishing Village (now the site of Stanford’s Hopkins Marine Station)\,
+  fish specimens from Harvard’s Museum of Comparative Zoology\, and archi
+ val materials documenting the lives of Chinese fisher families on the Mont
+ erey Pen\n\nAges: All ages\nSource: https://anderson.stanford.edu/exhibiti
+ ons/patty-chang-surfacing/\nLast synced: 2026-12-20 09:37 PST
+LOCATION:Anderson Collection
+URL:https://anderson.stanford.edu/exhibitions/patty-chang-surfacing/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Department of Psychiatry] A CLINICAL RESEARCH STUDY PROGRAM FOR M
+ AJOR DEPRESSIVE DISORDER (MDD)
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261229
+DTSTAMP:20261220T173741Z
+UID:stanford_campus-localist-51827589730708-54781751100607@local-events
+DESCRIPTION:A CLINICAL RESEARCH STUDY PROGRAM FOR MAJOR DEPRESSIVE DISORDE
+ R (MDD)\nIf your current antidepressant medication(s) is/are not adequatel
+ y improving symptoms of your MDD\, you may be eligible for the AMPA PROGRA
+ M. This program is researching an investigational drug to see if it is saf
+ e and whether it improves symptoms of MDD when taken with your current ant
+ idepressant medication(s).\n\nTo find out more\, please contact the Depres
+ sion Research Clinic:\n   Maureen Chang\n   650-725-4620\n   mhchang@stanf
+ or\n\nAges: All ages\nSource: https://med.stanford.edu/drc/research.html\n
+ Last synced: 2026-12-20 09:37 PST
+URL:https://med.stanford.edu/drc/research.html
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Cantor Arts] Solid Pictures: Photosculpture and the Making of Mod
+ ern Likeness
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261229
+DTSTAMP:20261220T173741Z
+UID:stanford_campus-localist-52881097589713-52881097657401@local-events
+DESCRIPTION:Before 3D printing\, there was photosculpture. Curated by Patr
+ ick R. Crowley\, Associate Curator of European Art\, Solid Pictures is the
+  first major exhibition to explore these largely overlooked objects first 
+ conceived in 1859 by the twenty-nine-year-old French artist and inventor F
+ rançois Willème. Employing projection technologies and mechanical instru
+ ments\, Willème and his team of operators translated photographic negativ
+ es into solid figures across a variety of media\, aiming to create afforda
+ bl\n\nAges: All ages\nSource: https://museum.stanford.edu/exhibitions/soli
+ d-pictures\nLast synced: 2026-12-20 09:37 PST
+LOCATION:Cantor Arts Center
+URL:https://museum.stanford.edu/exhibitions/solid-pictures
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Stanford University Libraries] Text Machines: Scarlet Thread of t
+ he Digital Order (1883-2026)
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261229
+DTSTAMP:20261220T173741Z
+UID:stanford_campus-localist-53251159287291-54728266182730@local-events
+DESCRIPTION:Stanford Libraries now holds an 1883 edition of a rare book\,
+  Les laboureurs: poème tiré de Jocelyn\, whose pages (text and ornamen
+ ts) were entirely woven on a Jacquard loom by the firm of silk merchant Jo
+ seph-Alphonse Henry. This exhibition explores the cultural contexts and ma
+ terial conditions of Les laboureurs’ production\, and considers parall
+ els between technology-driven global change in the late nineteenth century
+  and in our current day. The exhibition includes microscope images reveali
+ ng the\n\nAges: All ages\nLast synced: 2026-12-20 09:37 PST
+LOCATION:Green Library\, Bing Wing
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Department of Special Collections / Stanford University Libraries
+ ] A Vision of Paris: The Roxane Debuisson Collection at Stanford
+DTSTART;TZID=America/Los_Angeles:20261229T100000
+DTEND;TZID=America/Los_Angeles:20261229T180000
+DTSTAMP:20261220T173741Z
+UID:stanford_campus-localist-53861575489955-53861575553542@local-events
+DESCRIPTION:Stanford University Libraries presents A Vision of Paris: the 
+ Roxane Debuisson Collection at Stanford\, on view in the Peterson Gallery 
+ and Munger Rotunda of the Cecil H. Green Library from September 22\, 2026 
+ to January 24\, 2027. \n\nRoxane Debuisson (1927–2018) dedicated sixty y
+ ears to documenting the transformation of the city of Paris during the nin
+ eteenth century.  If Roxane Debuisson could not stop the changes she saw u
+ nderway in the late 20th century\, she could at least preserve the city’
+ s ea\n\nAges: All ages\nLast synced: 2026-12-20 09:37 PST
+LOCATION:Green Library\, Bing Wing
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[Stanford Law] Christmas (Christian)
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-law-10003178-1798156800-1798243199@law.stanford.edu-20
  26-12-25T00:00:00-08:00@local-events
 DESCRIPTION:Stanford has long supported faculty\, students\, and staff in 
@@ -1060,7 +1083,7 @@ DESCRIPTION:Stanford has long supported faculty\, students\, and staff in
  eginning of each academic year. For any questions or concerns\, please con
  tact the Office for Religious Life. \n\nYou can find a comprehensive listi
  n\n\nAges: All ages\nSource: https://law.stanford.edu/event/christmas/\nLa
- st synced: 2026-12-19 09:29 PST
+ st synced: 2026-12-20 09:37 PST
 LOCATION:CA
 URL:https://law.stanford.edu/event/christmas/
 END:VEVENT
@@ -1068,7 +1091,7 @@ BEGIN:VEVENT
 SUMMARY:[Stanford Law] Kwanzaa (Pan-African)
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20270102
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-law-10003179-1798243200-1798847999@law.stanford.edu-20
  26-12-26T00:00:00-08:00@local-events
 DESCRIPTION:Stanford has long supported faculty\, students\, and staff in 
@@ -1079,7 +1102,7 @@ DESCRIPTION:Stanford has long supported faculty\, students\, and staff in
  eginning of each academic year. For any questions or concerns\, please con
  tact the Office for Religious Life. \n\nYou can find a comprehensive listi
  n\n\nAges: All ages\nSource: https://law.stanford.edu/event/kwanzaa/\nLast
-  synced: 2026-12-19 09:29 PST
+  synced: 2026-12-20 09:37 PST
 LOCATION:CA
 URL:https://law.stanford.edu/event/kwanzaa/
 END:VEVENT
@@ -1087,12 +1110,12 @@ BEGIN:VEVENT
 SUMMARY:[Stanford Law] First Day of Classes
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-law-10002812-1799020800-1799107199@law.stanford.edu-20
  27-01-04T00:00:00-08:00@local-events
 DESCRIPTION:https://law.stanford.edu/event/first-day-of-classes-3/\n\nAges
  : All ages\nSource: https://law.stanford.edu/event/first-day-of-classes-3/
- \nLast synced: 2026-12-19 09:29 PST
+ \nLast synced: 2026-12-20 09:37 PST
 LOCATION:CA
 URL:https://law.stanford.edu/event/first-day-of-classes-3/
 END:VEVENT
@@ -1100,12 +1123,12 @@ BEGIN:VEVENT
 SUMMARY:[Stanford Law] Last day to annul Winter Registration
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-law-10003203-1799020800-1799107199@law.stanford.edu-20
  27-01-04T00:00:00-08:00@local-events
 DESCRIPTION:https://law.stanford.edu/event/last-day-to-annul-winter-regist
  ration/\n\nAges: All ages\nSource: https://law.stanford.edu/event/last-day
- -to-annul-winter-registration/\nLast synced: 2026-12-19 09:29 PST
+ -to-annul-winter-registration/\nLast synced: 2026-12-20 09:37 PST
 LOCATION:CA
 URL:https://law.stanford.edu/event/last-day-to-annul-winter-registration/
 END:VEVENT
@@ -1113,7 +1136,7 @@ BEGIN:VEVENT
 SUMMARY:[Stanford Law] #SLSSocial Monday Breakfast
 DTSTART;TZID=America/Los_Angeles:20270104T080000
 DTEND;TZID=America/Los_Angeles:20270104T100000
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-law-10003624-1799049600-1799056800@law.stanford.edu-20
  27-01-04T08:00:00-08:00@local-events
 DESCRIPTION:Join the SLS community for coffee\, breakfast\, and conversati
@@ -1121,7 +1144,7 @@ DESCRIPTION:Join the SLS community for coffee\, breakfast\, and conversati
  ature a Breakfast Buffet!\n\nhttps://law.stanford.edu/event/slssocial-mond
  ay-breakfast/\n\nThis is a Stanford Law School community event.\n\nAges: A
  ll ages\nSource: https://law.stanford.edu/event/slssocial-monday-breakfast
- /\nLast synced: 2026-12-19 09:29 PST
+ /\nLast synced: 2026-12-20 09:37 PST
 LOCATION:@ SLS: Russo Commons – Student Law Lounge\, 559 Nathan Abbott W
  ay\, Stanford\, CA\, 94305-8610\, United States
 URL:https://law.stanford.edu/event/slssocial-monday-breakfast/
@@ -1130,7 +1153,7 @@ BEGIN:VEVENT
 SUMMARY:[Stanford Law] Epiphany/Theophany (Christian)
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-law-10003180-1799193600-1799279999@law.stanford.edu-20
  27-01-06T00:00:00-08:00@local-events
 DESCRIPTION:Stanford has long supported faculty\, students\, and staff in 
@@ -1141,7 +1164,7 @@ DESCRIPTION:Stanford has long supported faculty\, students\, and staff in
  eginning of each academic year. For any questions or concerns\, please con
  tact the Office for Religious Life. \n\nYou can find a comprehensive listi
  n\n\nAges: All ages\nSource: https://law.stanford.edu/event/epiphany-theop
- hany/\nLast synced: 2026-12-19 09:29 PST
+ hany/\nLast synced: 2026-12-20 09:37 PST
 LOCATION:CA
 URL:https://law.stanford.edu/event/epiphany-theophany/
 END:VEVENT
@@ -1150,7 +1173,7 @@ SUMMARY:[Stanford Law] #SLSSocial Afternoon Social: Guest Host Professor B
  uzz Thompson
 DTSTART;TZID=America/Los_Angeles:20270106T153000
 DTEND;TZID=America/Los_Angeles:20270106T170000
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-law-10003629-1799249400-1799254800@law.stanford.edu-20
  27-01-06T15:30:00-08:00@local-events
 DESCRIPTION:In a conversation with Tess Turner\, JD/MS ’27\, get to know
@@ -1159,7 +1182,7 @@ DESCRIPTION:In a conversation with Tess Turner\, JD/MS ’27\, get to know
  d around the world. Hear what inspires him!\n\nhttps://law.stanford.edu/ev
  ent/slssocial-afternoon-social-6/\n\nThis is a Stanford Law School communi
  ty event.\n\nAges: All ages\nSource: https://law.stanford.edu/event/slssoc
- ial-afternoon-social-6/\nLast synced: 2026-12-19 09:29 PST
+ ial-afternoon-social-6/\nLast synced: 2026-12-20 09:37 PST
 LOCATION:@ SLS: Crocker Garden\, Crown Quadrangle\, 559 Nathan Abbott Way
  \, Stanford\, CA\, 94305-8610\, United States
 URL:https://law.stanford.edu/event/slssocial-afternoon-social-6/
@@ -1170,7 +1193,7 @@ SUMMARY:[Stanford Law] AI Initiative Speaker Series – The Case for Admin
  ool
 DTSTART;TZID=America/Los_Angeles:20270107T124500
 DTEND;TZID=America/Los_Angeles:20270107T140000
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-law-10003618-1799325900-1799330400@law.stanford.edu-20
  27-01-07T12:45:00-08:00@local-events
 DESCRIPTION:How should we regulate frontier AI companies such as Anthropic
@@ -1181,7 +1204,7 @@ DESCRIPTION:How should we regulate frontier AI companies such as Anthropic
  s such as tort liability\, ex ante judicial enforcement\, regulatory marke
  ts\, regulation by insurance\, or industry self-regulation. Only a well-de
  si\n\nAges: All ages\nSource: https://law.stanford.edu/event/regulating-fr
- ontier-ai/\nLast synced: 2026-12-19 09:29 PST
+ ontier-ai/\nLast synced: 2026-12-20 09:37 PST
 LOCATION:@ SLS: Room 270\, Crown Quadrangle\, 559 Nathan Abbott Way\, Stan
  ford\, CA\, 94305-8610\, United States
 URL:https://law.stanford.edu/event/regulating-frontier-ai/
@@ -1190,7 +1213,7 @@ BEGIN:VEVENT
 SUMMARY:[Stanford Law] Elements of Policy Analysis Bootcamp
 DTSTART;TZID=America/Los_Angeles:20270109T090000
 DTEND;TZID=America/Los_Angeles:20270109T160000
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-law-10003654-1799485200-1799510400@law.stanford.edu-20
  27-01-09T09:00:00-08:00@local-events
 DESCRIPTION:If you are interested in exploring public policy but lack the 
@@ -1201,7 +1224,7 @@ DESCRIPTION:If you are interested in exploring public policy but lack the
  hops. The series supports students engaged in Policy Lab projects but is o
  pen to all Stanford community members interested in building a toolkit o\n
  \nAges: All ages\nSource: https://law.stanford.edu/event/elements-of-polic
- y-analysis-bootcamp/\nLast synced: 2026-12-19 09:29 PST
+ y-analysis-bootcamp/\nLast synced: 2026-12-20 09:37 PST
 LOCATION:@ SLS: Room 280A\, Crown Quadrangle\, 559 Nathan Abbott Way\, Sta
  nford\, CA\, 94305-8610\, United States
 URL:https://law.stanford.edu/event/elements-of-policy-analysis-bootcamp/
@@ -1210,14 +1233,14 @@ BEGIN:VEVENT
 SUMMARY:[Stanford Law] #SLSSocial Monday Breakfast
 DTSTART;TZID=America/Los_Angeles:20270111T080000
 DTEND;TZID=America/Los_Angeles:20270111T100000
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-law-10003625-1799654400-1799661600@law.stanford.edu-20
  27-01-11T08:00:00-08:00@local-events
 DESCRIPTION:Join the SLS community for coffee\, breakfast\, and conversati
  on. Students\, staff\, and faculty are all welcome!\n\nhttps://law.stanfor
  d.edu/event/slssocial-monday-breakfast-2/\n\nThis is a Stanford Law School
   community event.\n\nAges: All ages\nSource: https://law.stanford.edu/even
- t/slssocial-monday-breakfast-2/\nLast synced: 2026-12-19 09:29 PST
+ t/slssocial-monday-breakfast-2/\nLast synced: 2026-12-20 09:37 PST
 LOCATION:@ SLS: Russo Commons – Student Law Lounge\, 559 Nathan Abbott W
  ay\, Stanford\, CA\, 94305-8610\, United States
 URL:https://law.stanford.edu/event/slssocial-monday-breakfast-2/
@@ -1226,7 +1249,7 @@ BEGIN:VEVENT
 SUMMARY:[Stanford Law] Makar Sankranti (Hindu)
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-law-10003181-1799884800-1799971199@law.stanford.edu-20
  27-01-14T00:00:00-08:00@local-events
 DESCRIPTION:Stanford has long supported faculty\, students\, and staff in 
@@ -1237,7 +1260,7 @@ DESCRIPTION:Stanford has long supported faculty\, students\, and staff in
  eginning of each academic year. For any questions or concerns\, please con
  tact the Office for Religious Life. \n\nYou can find a comprehensive listi
  n\n\nAges: All ages\nSource: https://law.stanford.edu/event/makar-sankrant
- i/\nLast synced: 2026-12-19 09:29 PST
+ i/\nLast synced: 2026-12-20 09:37 PST
 LOCATION:CA
 URL:https://law.stanford.edu/event/makar-sankranti/
 END:VEVENT
@@ -1246,7 +1269,7 @@ SUMMARY:[Stanford Law] How to Win Trials for Plaintiffs: A Conversation wi
  th Jason Itkin
 DTSTART;TZID=America/Los_Angeles:20270114T124500
 DTEND;TZID=America/Los_Angeles:20270114T140000
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-law-10003567-1799930700-1799935200@law.stanford.edu-20
  27-01-14T12:45:00-08:00@local-events
 DESCRIPTION:Join the Rhode Center and Plaintiffs’ Law Association for a 
@@ -1255,7 +1278,7 @@ DESCRIPTION:Join the Rhode Center and Plaintiffs’ Law Association for a
  nversation-with-jason-itkin/\n\nThis event is open to the Stanford communi
  ty.\n\nRSVP Here: https://forms.gle/SiB1nrxjZG1poCzJ9\n\nAges: All ages\nS
  ource: https://law.stanford.edu/event/how-to-win-trials-for-plaintiffs-a-c
- onversation-with-jason-itkin/\nLast synced: 2026-12-19 09:29 PST
+ onversation-with-jason-itkin/\nLast synced: 2026-12-20 09:37 PST
 LOCATION:@ SLS: Room 180\, Crown Quadrangle 559 Nathan Abbott Way\, Stanfo
  rd\, CA\, 94305-8610\, United States
 URL:https://law.stanford.edu/event/how-to-win-trials-for-plaintiffs-a-conv
@@ -1266,7 +1289,7 @@ SUMMARY:[Stanford Law] AI Initiative Speaker Series – Lawyers and Machin
  es: Trust at the Frontier with Jon Palmer\, Microsoft
 DTSTART;TZID=America/Los_Angeles:20270114T124500
 DTEND;TZID=America/Los_Angeles:20270114T140000
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-law-10003619-1799930700-1799935200@law.stanford.edu-20
  27-01-14T12:45:00-08:00@local-events
 DESCRIPTION:As artificial intelligence transforms the world\, how can lawy
@@ -1277,7 +1300,7 @@ DESCRIPTION:As artificial intelligence transforms the world\, how can lawy
  hnology companies\, Jon will explore two sides of the AI revolution: how l
  awyers are helping shape the legal frameworks that foster trust in technol
  ogy\,\n\nAges: All ages\nSource: https://law.stanford.edu/event/ai-initiat
- ive-speaker-series/\nLast synced: 2026-12-19 09:29 PST
+ ive-speaker-series/\nLast synced: 2026-12-20 09:37 PST
 LOCATION:@ SLS: Room 270\, Crown Quadrangle\, 559 Nathan Abbott Way\, Stan
  ford\, CA\, 94305-8610\, United States
 URL:https://law.stanford.edu/event/ai-initiative-speaker-series/
@@ -1286,7 +1309,7 @@ BEGIN:VEVENT
 SUMMARY:[Stanford Law] Reviewing Exams to Improve Performance
 DTSTART;TZID=America/Los_Angeles:20270114T125000
 DTEND;TZID=America/Los_Angeles:20270114T140000
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-law-10003646-1799931000-1799935200@law.stanford.edu-20
  27-01-14T12:50:00-08:00@local-events
 DESCRIPTION:Fall exams may be a distant memory\, but taking time to analyz
@@ -1297,7 +1320,7 @@ DESCRIPTION:Fall exams may be a distant memory\, but taking time to analyz
  ic Success Sarah Brim to provide tips on what to look for when reviewing y
  our exams or model answers\, how to make adjustments to your study and\n\n
  Ages: All ages\nSource: https://law.stanford.edu/event/reviewing-exams-to-
- improve-performance/\nLast synced: 2026-12-19 09:29 PST
+ improve-performance/\nLast synced: 2026-12-20 09:37 PST
 LOCATION:@ SLS: Room 190\, Crown Quadrangle 559 Nathan Abbott Way\, Stanfo
  rd\, CA\, 94305-8610\, United States
 URL:https://law.stanford.edu/event/reviewing-exams-to-improve-performance/
@@ -1306,7 +1329,7 @@ BEGIN:VEVENT
 SUMMARY:[Stanford Law] Reimagining American Institutions
 DTSTART;TZID=America/Los_Angeles:20270115T080000
 DTEND;TZID=America/Los_Angeles:20270115T170000
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-law-10003612-1800000000-1800032400@law.stanford.edu-20
  27-01-15T08:00:00-08:00@local-events
 DESCRIPTION:Register using the buttons below. \nIn the cacophony of discou
@@ -1317,7 +1340,7 @@ DESCRIPTION:Register using the buttons below. \nIn the cacophony of discou
  le of law\, the environment\, and artificial intelligence — by reimagini
  ng the structure and function of institutions dedicated to achieving pragm
  at\n\nAges: All ages\nSource: https://law.stanford.edu/event/reimagining-a
- merican-institutions/\nLast synced: 2026-12-19 09:29 PST
+ merican-institutions/\nLast synced: 2026-12-20 09:37 PST
 LOCATION:@ Stanford: Paul Brest Hall\, 555 Salvatierra Walk\, Stanford\, C
  A\, 94305\, United States
 URL:https://law.stanford.edu/event/reimagining-american-institutions/
@@ -1326,7 +1349,7 @@ BEGIN:VEVENT
 SUMMARY:[Stanford Law] SLA Board Game Night
 DTSTART;TZID=America/Los_Angeles:20270115T180000
 DTEND;TZID=America/Los_Angeles:20270115T200000
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-law-10003597-1800036000-1800043200@law.stanford.edu-20
  27-01-15T18:00:00-08:00@local-events
 DESCRIPTION:Need a break from OCI interviews? Want to kick off winter quar
@@ -1334,7 +1357,7 @@ DESCRIPTION:Need a break from OCI interviews? Want to kick off winter quar
  ut board games? Join SLA for a chill board game night!\n\nhttps://law.stan
  ford.edu/event/sla-board-game-night/\n\nThis is a Stanford Law School comm
  unity event.\n\nAges: All ages\nSource: https://law.stanford.edu/event/sla
- -board-game-night/\nLast synced: 2026-12-19 09:29 PST
+ -board-game-night/\nLast synced: 2026-12-20 09:37 PST
 LOCATION:@ SLS: Room 272\, Crown Quadrangle\, 559 Nathan Abbott Way\, Stan
  ford\, CA\, 94305-8610\, United States
 URL:https://law.stanford.edu/event/sla-board-game-night/
@@ -1343,12 +1366,12 @@ BEGIN:VEVENT
 SUMMARY:[Stanford Law] MLK Holiday
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270119
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-law-10002813-1800230400-1800316799@law.stanford.edu-20
  27-01-18T00:00:00-08:00@local-events
 DESCRIPTION:https://law.stanford.edu/event/mlk-holiday/\n\nAges: All ages
  \nSource: https://law.stanford.edu/event/mlk-holiday/\nLast synced: 2026-1
- 2-19 09:29 PST
+ 2-20 09:37 PST
 LOCATION:CA
 URL:https://law.stanford.edu/event/mlk-holiday/
 END:VEVENT
@@ -1356,7 +1379,7 @@ BEGIN:VEVENT
 SUMMARY:[Stanford Law] Law & History Workshop | Professor Matthew Steilen
 DTSTART;TZID=America/Los_Angeles:20270119T124500
 DTEND;TZID=America/Los_Angeles:20270119T134500
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-law-10003635-1800362700-1800366300@law.stanford.edu-20
  27-01-19T12:45:00-08:00@local-events
 DESCRIPTION:Please join the Stanford Center for Law and History for a book
@@ -1367,7 +1390,7 @@ DESCRIPTION:Please join the Stanford Center for Law and History for a book
  lease sign up for our email list here.\n\nhttps://law.stanford.edu/event/l
  aw-history-workshop-professor-matthew-steilen/\n\nThis is a Stanford Law S
  ch\n\nAges: All ages\nSource: https://law.stanford.edu/event/law-history-w
- orkshop-professor-matthew-steilen/\nLast synced: 2026-12-19 09:29 PST
+ orkshop-professor-matthew-steilen/\nLast synced: 2026-12-20 09:37 PST
 LOCATION:@ SLS: Room 320D\, Crown Quadrangle 559 Nathan Abbott Way\, Stanf
  ord\, CA\, 94305-8610\, United States
 URL:https://law.stanford.edu/event/law-history-workshop-professor-matthew-
@@ -1378,7 +1401,7 @@ SUMMARY:[Stanford Law] From Holy Land to Prairieland: Contesting “Terror
  ism” Through Two Trials in Texas
 DTSTART;TZID=America/Los_Angeles:20270120T124500
 DTEND;TZID=America/Los_Angeles:20270120T140000
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-law-10003645-1800449100-1800453600@law.stanford.edu-20
  27-01-20T12:45:00-08:00@local-events
 DESCRIPTION:This panel addresses how two criminal trials in Texas\, a gene
@@ -1390,7 +1413,7 @@ DESCRIPTION:This panel addresses how two criminal trials in Texas\, a gene
  attorney representing defendants convicted of material support to terroris
  m after a\n\nAges: All ages\nSource: https://law.stanford.edu/event/from-h
  oly-land-to-prairieland-contesting-terrorism-through-two-trials-in-texas/
- \nLast synced: 2026-12-19 09:29 PST
+ \nLast synced: 2026-12-20 09:37 PST
 LOCATION:@ SLS: Room 180\, Crown Quadrangle 559 Nathan Abbott Way\, Stanfo
  rd\, CA\, 94305-8610\, United States
 URL:https://law.stanford.edu/event/from-holy-land-to-prairieland-contestin
@@ -1402,7 +1425,7 @@ SUMMARY:[Stanford Law] AI Initiative Speaker Series – AI\, Work Redesign
  ty
 DTSTART;TZID=America/Los_Angeles:20270121T124500
 DTEND;TZID=America/Los_Angeles:20270121T140000
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-law-10003620-1800535500-1800540000@law.stanford.edu-20
  27-01-21T12:45:00-08:00@local-events
 DESCRIPTION:How are law firms redesigning work and job roles with the adve
@@ -1413,7 +1436,7 @@ DESCRIPTION:How are law firms redesigning work and job roles with the adve
  \, uses his field research at law firms to look at how AI is changing lega
  l work\, and with what implications for firm structure\, strategy\, and op
  e\n\nAges: All ages\nSource: https://law.stanford.edu/event/ai-initiative-
- speaker-series-2/\nLast synced: 2026-12-19 09:29 PST
+ speaker-series-2/\nLast synced: 2026-12-20 09:37 PST
 LOCATION:@ SLS: Room 270\, Crown Quadrangle\, 559 Nathan Abbott Way\, Stan
  ford\, CA\, 94305-8610\, United States
 URL:https://law.stanford.edu/event/ai-initiative-speaker-series-2/
@@ -1423,7 +1446,7 @@ SUMMARY:[Stanford Law] Policy Lab Workshop | Introduction to Administrativ
  e Law Research
 DTSTART;TZID=America/Los_Angeles:20270121T124500
 DTEND;TZID=America/Los_Angeles:20270121T140000
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-law-10003651-1800535500-1800540000@law.stanford.edu-20
  27-01-21T12:45:00-08:00@local-events
 DESCRIPTION:Effective public policy requires synthesizing information from
@@ -1435,7 +1458,7 @@ DESCRIPTION:Effective public policy requires synthesizing information from
  s in unfamiliar disciplines. This is part of Elements of Policy Analysis (
  L\n\nAges: All ages\nSource: https://law.stanford.edu/event/policy-lab-wor
  kshop-introduction-to-administrative-law-research-2/\nLast synced: 2026-12
- -19 09:29 PST
+ -20 09:37 PST
 LOCATION:Zoom (virtual location)
 URL:https://law.stanford.edu/event/policy-lab-workshop-introduction-to-adm
  inistrative-law-research-2/
@@ -1444,7 +1467,7 @@ BEGIN:VEVENT
 SUMMARY:[Stanford Law] #SLSSocial Afternoon Social
 DTSTART;TZID=America/Los_Angeles:20270121T153000
 DTEND;TZID=America/Los_Angeles:20270121T170000
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-law-10003630-1800545400-1800550800@law.stanford.edu-20
  27-01-21T15:30:00-08:00@local-events
 DESCRIPTION:Good food. Guest hosts. Great company. \nJoin the SLS communit
@@ -1452,7 +1475,7 @@ DESCRIPTION:Good food. Guest hosts. Great company. \nJoin the SLS communit
   with students\, faculty\, and staff.\n\nhttps://law.stanford.edu/event/sl
  ssocial-afternoon-social-7/\n\nThis is a Stanford Law School community eve
  nt.\n\nAges: All ages\nSource: https://law.stanford.edu/event/slssocial-af
- ternoon-social-7/\nLast synced: 2026-12-19 09:29 PST
+ ternoon-social-7/\nLast synced: 2026-12-20 09:37 PST
 LOCATION:@ SLS: Crocker Garden\, Crown Quadrangle\, 559 Nathan Abbott Way
  \, Stanford\, CA\, 94305-8610\, United States
 URL:https://law.stanford.edu/event/slssocial-afternoon-social-7/
@@ -1461,7 +1484,7 @@ BEGIN:VEVENT
 SUMMARY:[Stanford Law] OutLaw Lavender Ball Afterparty
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270124
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-law-10003543-1800576000-1800748799@law.stanford.edu-20
  27-01-22T00:00:00-08:00@local-events
 DESCRIPTION:Please join OutLaw for the Lavender Ball afterparty! Whether o
@@ -1469,7 +1492,7 @@ DESCRIPTION:Please join OutLaw for the Lavender Ball afterparty! Whether o
  there. Come for snacks\, drinks\, and a good time. 21+.\n\nhttps://law.sta
  nford.edu/event/outlaw-lavender-ball-afterparty/\n\nThis is a Stanford Law
   School community event.\n\nAges: All ages\nSource: https://law.stanford.e
- du/event/outlaw-lavender-ball-afterparty/\nLast synced: 2026-12-19 09:29 P
+ du/event/outlaw-lavender-ball-afterparty/\nLast synced: 2026-12-20 09:37 P
  ST
 LOCATION:@ SLS: Russo Commons – Student Law Lounge\, 559 Nathan Abbott W
  ay\, Stanford\, CA\, 94305-8610\, United States
@@ -1479,7 +1502,7 @@ BEGIN:VEVENT
 SUMMARY:[Stanford Law] Vasanta Panchami (Hindu)
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-law-10003182-1800662400-1800748799@law.stanford.edu-20
  27-01-23T00:00:00-08:00@local-events
 DESCRIPTION:Stanford has long supported faculty\, students\, and staff in 
@@ -1490,7 +1513,7 @@ DESCRIPTION:Stanford has long supported faculty\, students\, and staff in
  eginning of each academic year. For any questions or concerns\, please con
  tact the Office for Religious Life. \n\nYou can find a comprehensive listi
  n\n\nAges: All ages\nSource: https://law.stanford.edu/event/vasanta-pancha
- mi/\nLast synced: 2026-12-19 09:29 PST
+ mi/\nLast synced: 2026-12-20 09:37 PST
 LOCATION:CA
 URL:https://law.stanford.edu/event/vasanta-panchami/
 END:VEVENT
@@ -1498,14 +1521,14 @@ BEGIN:VEVENT
 SUMMARY:[Stanford Law] #SLSSocial Monday Breakfast
 DTSTART;TZID=America/Los_Angeles:20270125T080000
 DTEND;TZID=America/Los_Angeles:20270125T100000
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-law-10003626-1800864000-1800871200@law.stanford.edu-20
  27-01-25T08:00:00-08:00@local-events
 DESCRIPTION:Join the SLS community for coffee\, breakfast\, and conversati
  on. Students\, staff\, and faculty are all welcome!\n\nhttps://law.stanfor
  d.edu/event/slssocial-monday-breakfast-3/\n\nThis is a Stanford Law School
   community event.\n\nAges: All ages\nSource: https://law.stanford.edu/even
- t/slssocial-monday-breakfast-3/\nLast synced: 2026-12-19 09:29 PST
+ t/slssocial-monday-breakfast-3/\nLast synced: 2026-12-20 09:37 PST
 LOCATION:@ SLS: Russo Commons – Student Law Lounge\, 559 Nathan Abbott W
  ay\, Stanford\, CA\, 94305-8610\, United States
 URL:https://law.stanford.edu/event/slssocial-monday-breakfast-3/
@@ -1515,7 +1538,7 @@ SUMMARY:[Stanford Law] Corporate Ordering: How Corporations Navigate Socia
  l Conflict – A  Conversation with  Stavros Gadinis
 DTSTART;TZID=America/Los_Angeles:20270125T124500
 DTEND;TZID=America/Los_Angeles:20270125T140000
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-law-10003508-1800881100-1800885600@law.stanford.edu-20
  27-01-25T12:45:00-08:00@local-events
 DESCRIPTION:The Rock Center is hosting a lunch talk with Stavros Gadinis\,
@@ -1527,7 +1550,7 @@ DESCRIPTION:The Rock Center is hosting a lunch talk with Stavros Gadinis\,
  and Professor Bobby Bartlett will moderate a conversation with Stavros for
   a\n\nAges: All ages\nSource: https://law.stanford.edu/event/corporate-ord
  ering-how-corporations-navigate-social-conflict-a-conversation-with-stavro
- s-gadinis/\nLast synced: 2026-12-19 09:29 PST
+ s-gadinis/\nLast synced: 2026-12-20 09:37 PST
 LOCATION:@ SLS: Room 190\, Crown Quadrangle 559 Nathan Abbott Way\, Stanfo
  rd\, CA\, 94305-8610\, United States
 URL:https://law.stanford.edu/event/corporate-ordering-how-corporations-nav
@@ -1538,7 +1561,7 @@ SUMMARY:[Stanford Law] Rights of Antarctica: Meeting Planetary Challenges
  with Law that Includes the Planet
 DTSTART;TZID=America/Los_Angeles:20270125T124500
 DTEND;TZID=America/Los_Angeles:20270125T140000
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-law-10003639-1800881100-1800885600@law.stanford.edu-20
  27-01-25T12:45:00-08:00@local-events
 DESCRIPTION:The Antarctic Treaty System has modeled the peaceful use of An
@@ -1550,7 +1573,7 @@ DESCRIPTION:The Antarctic Treaty System has modeled the peaceful use of An
   Antarctica’s lack of direct representation in decision-making processes
   af\n\nAges: All ages\nSource: https://law.stanford.edu/event/rights-of-an
  tarctica-meeting-planetary-challenges-with-law-that-includes-the-planet/\n
- Last synced: 2026-12-19 09:29 PST
+ Last synced: 2026-12-20 09:37 PST
 LOCATION:@ SLS: Room 180\, Crown Quadrangle 559 Nathan Abbott Way\, Stanfo
  rd\, CA\, 94305-8610\, United States
 URL:https://law.stanford.edu/event/rights-of-antarctica-meeting-planetary-
@@ -1561,7 +1584,7 @@ SUMMARY:[Stanford Law] Policy Lab Workshop | Designing Effective Research
  Surveys
 DTSTART;TZID=America/Los_Angeles:20270126T124500
 DTEND;TZID=America/Los_Angeles:20270126T140000
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-law-10003652-1800967500-1800972000@law.stanford.edu-20
  27-01-26T12:45:00-08:00@local-events
 DESCRIPTION:Successful policy analysis often includes surveys of decision-
@@ -1572,8 +1595,8 @@ DESCRIPTION:Successful policy analysis often includes surveys of decision-
  view. To prepare\, please read “Question and Questionnaire Design” by 
  Jon Krosnick and Stanley Presser (2009) (see Canvas page for Law 7846). Tu
  es\n\nAges: All ages\nSource: https://law.stanford.edu/event/policy-lab-wo
- rkshop-designing-effective-research-surveys/\nLast synced: 2026-12-19 09:2
- 9 PST
+ rkshop-designing-effective-research-surveys/\nLast synced: 2026-12-20 09:3
+ 7 PST
 LOCATION:Zoom (virtual location)
 URL:https://law.stanford.edu/event/policy-lab-workshop-designing-effective
  -research-surveys/
@@ -1583,7 +1606,7 @@ SUMMARY:[Stanford Law] Rock Center 50 Minutes: The Rise of GLP-1s and What
   Boards Should Watch
 DTSTART;TZID=America/Los_Angeles:20270127T090000
 DTEND;TZID=America/Los_Angeles:20270127T100000
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-law-10003649-1801040400-1801044000@law.stanford.edu-20
  27-01-27T09:00:00-08:00@local-events
 DESCRIPTION:1 MCLE credit available. \nJoin the Stanford Rock Center for C
@@ -1595,7 +1618,7 @@ DESCRIPTION:1 MCLE credit available. \nJoin the Stanford Rock Center for C
  or employees with the cost to their health plans. Wider adoption could als
  o\n\nAges: All ages\nSource: https://law.stanford.edu/event/rock-center-50
  -minutes-the-rise-of-glp-1s-and-what-boards-should-watch/\nLast synced: 20
- 26-12-19 09:29 PST
+ 26-12-20 09:37 PST
 LOCATION:Online
 URL:https://law.stanford.edu/event/rock-center-50-minutes-the-rise-of-glp-
  1s-and-what-boards-should-watch/
@@ -1605,7 +1628,7 @@ SUMMARY:[Stanford Law] AI Initiative Speaker Series – Inside Meta:  Law
  and Policy at the AI Frontier with C.J. Mahoney\, Meta
 DTSTART;TZID=America/Los_Angeles:20270128T124500
 DTEND;TZID=America/Los_Angeles:20270128T140000
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-law-10003622-1801140300-1801144800@law.stanford.edu-20
  27-01-28T12:45:00-08:00@local-events
 DESCRIPTION:Join C.J. Mahoney\, Chief Legal Officer at Meta\, for a candid
@@ -1616,7 +1639,7 @@ DESCRIPTION:Join C.J. Mahoney\, Chief Legal Officer at Meta\, for a candid
  w before registering.\n\nhttps://law.stanford.edu/event/ai-initiative-spea
  ker-series-3/\n\nThis is a Stanford Law School community event.\n\nAges: A
  ll ages\nSource: https://law.stanford.edu/event/ai-initiative-speaker-seri
- es-3/\nLast synced: 2026-12-19 09:29 PST
+ es-3/\nLast synced: 2026-12-20 09:37 PST
 LOCATION:@ SLS: Room 270\, Crown Quadrangle\, 559 Nathan Abbott Way\, Stan
  ford\, CA\, 94305-8610\, United States
 URL:https://law.stanford.edu/event/ai-initiative-speaker-series-3/
@@ -1626,7 +1649,7 @@ SUMMARY:[Stanford Law] Policy Lab Workshop | Using AI in Law and Policy Re
  search
 DTSTART;TZID=America/Los_Angeles:20270128T124500
 DTEND;TZID=America/Los_Angeles:20270128T140000
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-law-10003653-1801140300-1801144800@law.stanford.edu-20
  27-01-28T12:45:00-08:00@local-events
 DESCRIPTION:The Crown reference team advises on how to develop a methodolo
@@ -1637,8 +1660,8 @@ DESCRIPTION:The Crown reference team advises on how to develop a methodolo
  om link.\n\nhttps://law.stanford.edu/event/policy-lab-workshop-using-ai-in
  -law-and-policy-research-2/\n\nThis is a Stanford Law School community eve
  nt.\n\nAges: All ages\nSource: https://law.stanford.edu/event/policy-lab-w
- orkshop-using-ai-in-law-and-policy-research-2/\nLast synced: 2026-12-19 09
- :29 PST
+ orkshop-using-ai-in-law-and-policy-research-2/\nLast synced: 2026-12-20 09
+ :37 PST
 LOCATION:Zoom (virtual location)
 URL:https://law.stanford.edu/event/policy-lab-workshop-using-ai-in-law-and
  -policy-research-2/
@@ -1648,7 +1671,7 @@ SUMMARY:[Stanford Law] Policy Lab Workshop | Introduction to Systems Think
  ing
 DTSTART;TZID=America/Los_Angeles:20270129T124500
 DTEND;TZID=America/Los_Angeles:20270129T143000
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-law-10003656-1801226700-1801233000@law.stanford.edu-20
  27-01-29T12:45:00-08:00@local-events
 DESCRIPTION:Virtually every public policy has causes and consequences beyo
@@ -1659,7 +1682,7 @@ DESCRIPTION:Virtually every public policy has causes and consequences beyo
  stitutional racism\, and the distribution of vaccines\, to name a few exam
  ples. The causes of the problems that these policies seek to address are\n
  \nAges: All ages\nSource: https://law.stanford.edu/event/policy-lab-worksh
- op-introduction-to-systems-thinking-2/\nLast synced: 2026-12-19 09:29 PST
+ op-introduction-to-systems-thinking-2/\nLast synced: 2026-12-20 09:37 PST
 LOCATION:@ SLS: Room 14\, Crown Quadrangle\, 559 Nathan Abbott Way\, Stanf
  ord\, 94305-8610
 URL:https://law.stanford.edu/event/policy-lab-workshop-introduction-to-sys
@@ -1669,13 +1692,13 @@ BEGIN:VEVENT
 SUMMARY:[Stanford Law] SLLSA Panel
 DTSTART;TZID=America/Los_Angeles:20270129T130000
 DTEND;TZID=America/Los_Angeles:20270129T140000
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-law-10003566-1801227600-1801231200@law.stanford.edu-20
  27-01-29T13:00:00-08:00@local-events
 DESCRIPTION:Panel for UCSC La Sociedad of Latiné Pre Law students\n\nhttp
  s://law.stanford.edu/event/sllsa-panel/\n\nThis is a Stanford Law School p
  rivate/or invitation only event.\n\nAges: All ages\nSource: https://law.st
- anford.edu/event/sllsa-panel/\nLast synced: 2026-12-19 09:29 PST
+ anford.edu/event/sllsa-panel/\nLast synced: 2026-12-20 09:37 PST
 LOCATION:@ SLS: Room 85\, Crown Quadrangle\, 559 Nathan Abbott Way\, Stanf
  ord\, CA\, 94305-8610\, United States
 URL:https://law.stanford.edu/event/sllsa-panel/
@@ -1685,7 +1708,7 @@ SUMMARY:[Stanford Law] Marion Rice Kirkwood Moot Court Competition – Sem
  ifinal Rounds
 DTSTART;TZID=America/Los_Angeles:20270129T160000
 DTEND;TZID=America/Los_Angeles:20270129T180000
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-law-10003560-1801238400-1801245600@law.stanford.edu-20
  27-01-29T16:00:00-08:00@local-events
 DESCRIPTION:The Marion Rice Kirkwood Moot Court Competition Semifinals wil
@@ -1696,8 +1719,8 @@ DESCRIPTION:The Marion Rice Kirkwood Moot Court Competition Semifinals wil
  estern District of Washington\, as well as Judge Brian Morris of the U.S. 
  District Court for the District of Montana. \nThis year’s case is Vicki 
  Ba\n\nAges: All ages\nSource: https://law.stanford.edu/event/marion-rice-k
- irkwood-moot-court-competition-semifinal-rounds/\nLast synced: 2026-12-19 
- 09:29 PST
+ irkwood-moot-court-competition-semifinal-rounds/\nLast synced: 2026-12-20 
+ 09:37 PST
 LOCATION:@ SLS: Room 80 Moot Courtroom\, Crown Quadrangle 559 Nathan Abbot
  t Way\, Stanford\, CA\, 94305-8610\, United States
 URL:https://law.stanford.edu/event/marion-rice-kirkwood-moot-court-competi
@@ -1707,7 +1730,7 @@ BEGIN:VEVENT
 SUMMARY:[Stanford Law] Stanford Day at the Warriors vs. the Spurs
 DTSTART;TZID=America/Los_Angeles:20270130T143000
 DTEND;TZID=America/Los_Angeles:20270130T163000
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-law-10003574-1801319400-1801326600@law.stanford.edu-20
  27-01-30T14:30:00-08:00@local-events
 DESCRIPTION:Join fellow alumni and fans for Stanford Day at the Warriors w
@@ -1718,7 +1741,7 @@ DESCRIPTION:Join fellow alumni and fans for Stanford Day at the Warriors w
  the opportunity to shoot a post-game free throw on the Chase Center court!
   \nDon’t miss this opportunity to catch the NBA’s brightest stars at t
  he Chase\n\nAges: All ages\nSource: https://law.stanford.edu/event/stanfor
- d-day-at-the-warriors-vs-the-spurs/\nLast synced: 2026-12-19 09:29 PST
+ d-day-at-the-warriors-vs-the-spurs/\nLast synced: 2026-12-20 09:37 PST
 LOCATION:Offsite/Private Location
 URL:https://law.stanford.edu/event/stanford-day-at-the-warriors-vs-the-spu
  rs/
@@ -1728,7 +1751,7 @@ SUMMARY:[Stanford Law] Can We Reverse Bleaching? Coral Restoration at the
  Intersection of Science\, Law\, and Ethics
 DTSTART;TZID=America/Los_Angeles:20270202T124500
 DTEND;TZID=America/Los_Angeles:20270202T140000
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-law-10003644-1801572300-1801576800@law.stanford.edu-20
  27-02-02T12:45:00-08:00@local-events
 DESCRIPTION:Coral reefs provide habitat for one-third of all known marine 
@@ -1740,7 +1763,7 @@ DESCRIPTION:Coral reefs provide habitat for one-third of all known marine
  ave figured out a way to reverse coral bleaching at record speed\, using b
  \n\nAges: All ages\nSource: https://law.stanford.edu/event/can-we-reverse-
  bleaching-coral-restoration-at-the-intersection-of-science-law-and-ethics/
- \nLast synced: 2026-12-19 09:29 PST
+ \nLast synced: 2026-12-20 09:37 PST
 LOCATION:@ SLS: Room 180\, Crown Quadrangle 559 Nathan Abbott Way\, Stanfo
  rd\, CA\, 94305-8610\, United States
 URL:https://law.stanford.edu/event/can-we-reverse-bleaching-coral-restorat
@@ -1751,7 +1774,7 @@ SUMMARY:[Stanford Law] AI Initiative Speaker Series – The Past and Futur
  e of Legal AI Benchmarking with Neel Guha\, Columbia Law School
 DTSTART;TZID=America/Los_Angeles:20270204T124500
 DTEND;TZID=America/Los_Angeles:20270204T140000
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-law-10003621-1801745100-1801749600@law.stanford.edu-20
  27-02-04T12:45:00-08:00@local-events
 DESCRIPTION:Neel Guha (B.S. ’18\, JD and PhD ’26)\, Associate Professo
@@ -1763,7 +1786,7 @@ DESCRIPTION:Neel Guha (B.S. ’18\, JD and PhD ’26)\, Associate Professo
  mental advances in artificial intelligence. Professor Julian Nyarko will m
  oder\n\nAges: All ages\nSource: https://law.stanford.edu/event/ai-initiati
  ve-speaker-series-the-past-and-future-of-legal-ai-benchmarking/\nLast sync
- ed: 2026-12-19 09:29 PST
+ ed: 2026-12-20 09:37 PST
 LOCATION:@ SLS: Room 270\, Crown Quadrangle\, 559 Nathan Abbott Way\, Stan
  ford\, CA\, 94305-8610\, United States
 URL:https://law.stanford.edu/event/ai-initiative-speaker-series-the-past-a
@@ -1773,7 +1796,7 @@ BEGIN:VEVENT
 SUMMARY:[Stanford Law] #SLSSocial Afternoon Social
 DTSTART;TZID=America/Los_Angeles:20270204T153000
 DTEND;TZID=America/Los_Angeles:20270204T170000
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-law-10003631-1801755000-1801760400@law.stanford.edu-20
  27-02-04T15:30:00-08:00@local-events
 DESCRIPTION:Good food. Guest hosts. Great company. \nJoin the SLS communit
@@ -1781,7 +1804,7 @@ DESCRIPTION:Good food. Guest hosts. Great company. \nJoin the SLS communit
   with students\, faculty\, and staff.\n\nhttps://law.stanford.edu/event/sl
  ssocial-afternoon-social-8/\n\nThis is a Stanford Law School community eve
  nt.\n\nAges: All ages\nSource: https://law.stanford.edu/event/slssocial-af
- ternoon-social-8/\nLast synced: 2026-12-19 09:29 PST
+ ternoon-social-8/\nLast synced: 2026-12-20 09:37 PST
 LOCATION:@ SLS: Crocker Garden\, Crown Quadrangle\, 559 Nathan Abbott Way
  \, Stanford\, CA\, 94305-8610\, United States
 URL:https://law.stanford.edu/event/slssocial-afternoon-social-8/
@@ -1790,7 +1813,7 @@ BEGIN:VEVENT
 SUMMARY:[Stanford Law] APILSA Lunar New Year Afterparty
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270207
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-law-10003553-1801785600-1801958399@law.stanford.edu-20
  27-02-05T00:00:00-08:00@local-events
 DESCRIPTION:Come join APILSA for our afterparty and dance the night away f
@@ -1798,7 +1821,7 @@ DESCRIPTION:Come join APILSA for our afterparty and dance the night away f
  ’s Gala on February\, February 5th.\n\nhttps://law.stanford.edu/event/ap
  ilsa-lunar-new-year-afterparty/\n\nThis event is open to the Stanford comm
  unity.\n\nAges: All ages\nSource: https://law.stanford.edu/event/apilsa-lu
- nar-new-year-afterparty/\nLast synced: 2026-12-19 09:29 PST
+ nar-new-year-afterparty/\nLast synced: 2026-12-20 09:37 PST
 LOCATION:@ SLS: Crocker Garden\, Crown Quadrangle\, 559 Nathan Abbott Way
  \, Stanford\, CA\, 94305-8610\, United States
 URL:https://law.stanford.edu/event/apilsa-lunar-new-year-afterparty/
@@ -1808,7 +1831,7 @@ SUMMARY:[Stanford Law] Practice Area Spotlight: Trial Law\, Appellate Law
  \, and Supreme Courts
 DTSTART;TZID=America/Los_Angeles:20270205T124500
 DTEND;TZID=America/Los_Angeles:20270205T140000
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-law-10003595-1801831500-1801836000@law.stanford.edu-20
  27-02-05T12:45:00-08:00@local-events
 DESCRIPTION:Please join PLA\, BLSA\, SLLSA\, and ACS in welcoming 3 outsta
@@ -1820,7 +1843,7 @@ DESCRIPTION:Please join PLA\, BLSA\, SLLSA\, and ACS in welcoming 3 outsta
   of Texas\, having tried 144 cases to jury verdict as lead counsel on bot
  \n\nAges: All ages\nSource: https://law.stanford.edu/event/practice-area-s
  potlight-trial-law-appellate-law-and-supreme-courts/\nLast synced: 2026-12
- -19 09:29 PST
+ -20 09:37 PST
 LOCATION:@ SLS: Room 190\, Crown Quadrangle 559 Nathan Abbott Way\, Stanfo
  rd\, CA\, 94305-8610\, United States
 URL:https://law.stanford.edu/event/practice-area-spotlight-trial-law-appel
@@ -1831,7 +1854,7 @@ SUMMARY:[Stanford Law] Marion Rice Kirkwood Moot Court Competition – Fin
  al Rounds
 DTSTART;TZID=America/Los_Angeles:20270205T160000
 DTEND;TZID=America/Los_Angeles:20270205T170000
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-law-10003561-1801843200-1801846800@law.stanford.edu-20
  27-02-05T16:00:00-08:00@local-events
 DESCRIPTION:The Marion Rice Kirkwood Moot Court Competition Finals will be
@@ -1842,8 +1865,8 @@ DESCRIPTION:The Marion Rice Kirkwood Moot Court Competition Finals will be
  als for the Third Circuit\, and Judge Britt Grant of the U.S. Court of App
  eals for the Eleventh Circuit. \nThis year’s case is Vicki Baker v. The 
  City o\n\nAges: All ages\nSource: https://law.stanford.edu/event/marion-ri
- ce-kirkwood-moot-court-competition-final-rounds/\nLast synced: 2026-12-19 
- 09:29 PST
+ ce-kirkwood-moot-court-competition-final-rounds/\nLast synced: 2026-12-20 
+ 09:37 PST
 LOCATION:@ SLS: Room 80 Moot Courtroom\, Crown Quadrangle 559 Nathan Abbot
  t Way\, Stanford\, CA\, 94305-8610\, United States
 URL:https://law.stanford.edu/event/marion-rice-kirkwood-moot-court-competi
@@ -1853,14 +1876,14 @@ BEGIN:VEVENT
 SUMMARY:[Stanford Law] BLSA Gala After Party
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270208
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-law-10003496-1801872000-1802044799@law.stanford.edu-20
  27-02-06T00:00:00-08:00@local-events
 DESCRIPTION:Join BLSA for our Annual Gala After Party! All students are we
  lcome.\n\nhttps://law.stanford.edu/event/blsa-gala-after-party/\n\nThis ev
  ent is open to the Stanford community.\n\nAges: All ages\nSource: https://
- law.stanford.edu/event/blsa-gala-after-party/\nLast synced: 2026-12-19 09:
- 29 PST
+ law.stanford.edu/event/blsa-gala-after-party/\nLast synced: 2026-12-20 09:
+ 37 PST
 LOCATION:@ SLS: Russo Commons – Student Law Lounge\, 559 Nathan Abbott W
  ay\, Stanford\, CA\, 94305-8610\, United States
 URL:https://law.stanford.edu/event/blsa-gala-after-party/
@@ -1869,7 +1892,7 @@ BEGIN:VEVENT
 SUMMARY:[Stanford Law] Ramadan (Muslim)
 DTSTART;VALUE=DATE:20270208
 DTEND;VALUE=DATE:20270310
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-law-10003183-1802044800-1804636799@law.stanford.edu-20
  27-02-08T00:00:00-08:00@local-events
 DESCRIPTION:Stanford has long supported faculty\, students\, and staff in 
@@ -1880,7 +1903,7 @@ DESCRIPTION:Stanford has long supported faculty\, students\, and staff in
  eginning of each academic year. For any questions or concerns\, please con
  tact the Office for Religious Life. \n\nYou can find a comprehensive listi
  n\n\nAges: All ages\nSource: https://law.stanford.edu/event/ramadan/\nLast
-  synced: 2026-12-19 09:29 PST
+  synced: 2026-12-20 09:37 PST
 LOCATION:CA
 URL:https://law.stanford.edu/event/ramadan/
 END:VEVENT
@@ -1888,14 +1911,14 @@ BEGIN:VEVENT
 SUMMARY:[Stanford Law] #SLSSocial Monday Breakfast
 DTSTART;TZID=America/Los_Angeles:20270208T080000
 DTEND;TZID=America/Los_Angeles:20270208T100000
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-law-10003627-1802073600-1802080800@law.stanford.edu-20
  27-02-08T08:00:00-08:00@local-events
 DESCRIPTION:Join the SLS community for coffee\, breakfast\, and conversati
  on. Students\, staff\, and faculty are all welcome!\n\nhttps://law.stanfor
  d.edu/event/slssocial-monday-breakfast-4/\n\nThis is a Stanford Law School
   community event.\n\nAges: All ages\nSource: https://law.stanford.edu/even
- t/slssocial-monday-breakfast-4/\nLast synced: 2026-12-19 09:29 PST
+ t/slssocial-monday-breakfast-4/\nLast synced: 2026-12-20 09:37 PST
 LOCATION:@ SLS: Russo Commons – Student Law Lounge\, 559 Nathan Abbott W
  ay\, Stanford\, CA\, 94305-8610\, United States
 URL:https://law.stanford.edu/event/slssocial-monday-breakfast-4/
@@ -1904,13 +1927,13 @@ BEGIN:VEVENT
 SUMMARY:[Stanford Law] Constitutional Converstion with Haley Proctor
 DTSTART;TZID=America/Los_Angeles:20270208T170000
 DTEND;TZID=America/Los_Angeles:20270208T180000
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-law-10003647-1802106000-1802109600@law.stanford.edu-20
  27-02-08T17:00:00-08:00@local-events
 DESCRIPTION:tbd\n\nhttps://law.stanford.edu/event/constitutional-conversti
  on-with-haley-proctor/\n\nThis event is open to the public.\n\nAges: All a
  ges\nSource: https://law.stanford.edu/event/constitutional-converstion-wit
- h-haley-proctor/\nLast synced: 2026-12-19 09:29 PST
+ h-haley-proctor/\nLast synced: 2026-12-20 09:37 PST
 LOCATION:@ SLS: Room 290\, 559 Nathan Abbott Way\, Stanford\, CA\, 94305-8
  610\, United States
 URL:https://law.stanford.edu/event/constitutional-converstion-with-haley-p
@@ -1920,7 +1943,7 @@ BEGIN:VEVENT
 SUMMARY:[Stanford Law] Law & History Workshop | Shaun Ossei-Owusu
 DTSTART;TZID=America/Los_Angeles:20270209T124500
 DTEND;TZID=America/Los_Angeles:20270209T140000
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-law-10003636-1802177100-1802181600@law.stanford.edu-20
  27-02-09T12:45:00-08:00@local-events
 DESCRIPTION:Please join the Stanford Center for Law and History for a book
@@ -1931,7 +1954,7 @@ DESCRIPTION:Please join the Stanford Center for Law and History for a book
   sign up for our email list here.\n\nhttps://law.stanford.edu/event/law-hi
  story-workshop-shaun-ossei-owusu/\n\nThis is a Stanford Law School communi
  \n\nAges: All ages\nSource: https://law.stanford.edu/event/law-history-wor
- kshop-shaun-ossei-owusu/\nLast synced: 2026-12-19 09:29 PST
+ kshop-shaun-ossei-owusu/\nLast synced: 2026-12-20 09:37 PST
 LOCATION:@ SLS: Room 320D\, Crown Quadrangle 559 Nathan Abbott Way\, Stanf
  ord\, CA\, 94305-8610\, United States
 URL:https://law.stanford.edu/event/law-history-workshop-shaun-ossei-owusu/
@@ -1940,13 +1963,13 @@ BEGIN:VEVENT
 SUMMARY:[Stanford Law] SLA Valentines Day
 DTSTART;TZID=America/Los_Angeles:20270210T130000
 DTEND;TZID=America/Los_Angeles:20270210T140000
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-law-10003640-1802264400-1802268000@law.stanford.edu-20
  27-02-10T13:00:00-08:00@local-events
 DESCRIPTION:Come celebrate Valentines Day with SLA.\n\nhttps://law.stanfor
  d.edu/event/sla-valentines-day/\n\nThis is a Stanford Law School community
   event.\n\nAges: All ages\nSource: https://law.stanford.edu/event/sla-vale
- ntines-day/\nLast synced: 2026-12-19 09:29 PST
+ ntines-day/\nLast synced: 2026-12-20 09:37 PST
 LOCATION:@ SLS: Crocker Garden\, Crown Quadrangle\, 559 Nathan Abbott Way
  \, Stanford\, CA\, 94305-8610\, United States
 URL:https://law.stanford.edu/event/sla-valentines-day/
@@ -1955,13 +1978,13 @@ BEGIN:VEVENT
 SUMMARY:[Stanford Law] SLA Valentines Day
 DTSTART;TZID=America/Los_Angeles:20270211T130000
 DTEND;TZID=America/Los_Angeles:20270211T140000
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-law-10003641-1802350800-1802354400@law.stanford.edu-20
  27-02-11T13:00:00-08:00@local-events
 DESCRIPTION:Come celebrate Valentines Day with SLA.\n\nhttps://law.stanfor
  d.edu/event/sla-valentines-day-2/\n\nThis is a Stanford Law School communi
  ty event.\n\nAges: All ages\nSource: https://law.stanford.edu/event/sla-va
- lentines-day-2/\nLast synced: 2026-12-19 09:29 PST
+ lentines-day-2/\nLast synced: 2026-12-20 09:37 PST
 LOCATION:@ SLS: Crocker Garden\, Crown Quadrangle\, 559 Nathan Abbott Way
  \, Stanford\, CA\, 94305-8610\, United States
 URL:https://law.stanford.edu/event/sla-valentines-day-2/
@@ -1970,7 +1993,7 @@ BEGIN:VEVENT
 SUMMARY:[Stanford Law] Trial Lawyer Skills Workshop
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270214
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-law-10003446-1802390400-1802563199@law.stanford.edu-20
  27-02-12T00:00:00-08:00@local-events
 DESCRIPTION:This 2-day workshop offers law students the opportunity to pra
@@ -1981,7 +2004,7 @@ DESCRIPTION:This 2-day workshop offers law students the opportunity to pra
  oncrete feedback to students. Stanford Law alums will also provide demonst
  rations of openings and closings\, and students will have the opportunity 
  t\n\nAges: All ages\nSource: https://law.stanford.edu/event/trial-lawyer-s
- kills-workshop/\nLast synced: 2026-12-19 09:29 PST
+ kills-workshop/\nLast synced: 2026-12-20 09:37 PST
 LOCATION:@ SLS: Room 180\, Crown Quadrangle 559 Nathan Abbott Way\, Stanfo
  rd\, CA\, 94305-8610\, United States
 URL:https://law.stanford.edu/event/trial-lawyer-skills-workshop/
@@ -1990,13 +2013,13 @@ BEGIN:VEVENT
 SUMMARY:[Stanford Law] SLA Valentines Day
 DTSTART;TZID=America/Los_Angeles:20270212T130000
 DTEND;TZID=America/Los_Angeles:20270212T140000
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-law-10003642-1802437200-1802440800@law.stanford.edu-20
  27-02-12T13:00:00-08:00@local-events
 DESCRIPTION:Come celebrate Valentines Day with SLA.\n\nhttps://law.stanfor
  d.edu/event/sla-valentines-day-3/\n\nThis is a Stanford Law School communi
  ty event.\n\nAges: All ages\nSource: https://law.stanford.edu/event/sla-va
- lentines-day-3/\nLast synced: 2026-12-19 09:29 PST
+ lentines-day-3/\nLast synced: 2026-12-20 09:37 PST
 LOCATION:@ SLS: Crocker Garden\, Crown Quadrangle\, 559 Nathan Abbott Way
  \, Stanford\, CA\, 94305-8610\, United States
 URL:https://law.stanford.edu/event/sla-valentines-day-3/
@@ -2005,7 +2028,7 @@ BEGIN:VEVENT
 SUMMARY:[Stanford Law] Stanford Law Start Up Club Demo Day
 DTSTART;TZID=America/Los_Angeles:20270212T140000
 DTEND;TZID=America/Los_Angeles:20270212T170000
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-law-10003370-1802440800-1802451600@law.stanford.edu-20
  27-02-12T14:00:00-08:00@local-events
 DESCRIPTION:The Stanford Law Start Up Club is hosting a Demo Day where we 
@@ -2016,7 +2039,7 @@ DESCRIPTION:The Stanford Law Start Up Club is hosting a Demo Day where we
  d Law students. This will be an open event so anyone is allowed to come an
  d view the pitches. Following this event we will have a moderated panel wi
  \n\nAges: All ages\nSource: https://law.stanford.edu/event/stanford-law-st
- art-up-club-demo-day/\nLast synced: 2026-12-19 09:29 PST
+ art-up-club-demo-day/\nLast synced: 2026-12-20 09:37 PST
 LOCATION:@ SLS: Room 290\, 559 Nathan Abbott Way\, Stanford\, CA\, 94305-8
  610\, United States
 URL:https://law.stanford.edu/event/stanford-law-start-up-club-demo-day/
@@ -2025,13 +2048,13 @@ BEGIN:VEVENT
 SUMMARY:[Stanford Law] Presidents’ Day But Monday Classes Meet
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270216
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-law-10002814-1802649600-1802735999@law.stanford.edu-20
  27-02-15T00:00:00-08:00@local-events
 DESCRIPTION:https://law.stanford.edu/event/march-presidents-day-but-monday
  -classes-meet/\n\nAges: All ages\nSource: https://law.stanford.edu/event/m
- arch-presidents-day-but-monday-classes-meet/\nLast synced: 2026-12-19 09:2
- 9 PST
+ arch-presidents-day-but-monday-classes-meet/\nLast synced: 2026-12-20 09:3
+ 7 PST
 LOCATION:CA
 URL:https://law.stanford.edu/event/march-presidents-day-but-monday-classes
  -meet/
@@ -2040,7 +2063,7 @@ BEGIN:VEVENT
 SUMMARY:[Stanford Law] Nehan-e (Nirvana Day) (Buddhism)
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270216
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-law-10003184-1802649600-1802735999@law.stanford.edu-20
  27-02-15T00:00:00-08:00@local-events
 DESCRIPTION:Stanford has long supported faculty\, students\, and staff in 
@@ -2051,7 +2074,7 @@ DESCRIPTION:Stanford has long supported faculty\, students\, and staff in
  eginning of each academic year. For any questions or concerns\, please con
  tact the Office for Religious Life. \n\nYou can find a comprehensive listi
  n\n\nAges: All ages\nSource: https://law.stanford.edu/event/nehan-e-nirvan
- a-day/\nLast synced: 2026-12-19 09:29 PST
+ a-day/\nLast synced: 2026-12-20 09:37 PST
 LOCATION:CA
 URL:https://law.stanford.edu/event/nehan-e-nirvana-day/
 END:VEVENT
@@ -2059,7 +2082,7 @@ BEGIN:VEVENT
 SUMMARY:[Stanford Law] Great Lent (Christian)
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270502
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-law-10003185-1802649600-1809215999@law.stanford.edu-20
  27-02-15T00:00:00-08:00@local-events
 DESCRIPTION:Stanford has long supported faculty\, students\, and staff in 
@@ -2070,7 +2093,7 @@ DESCRIPTION:Stanford has long supported faculty\, students\, and staff in
  eginning of each academic year. For any questions or concerns\, please con
  tact the Office for Religious Life. \n\nYou can find a comprehensive listi
  n\n\nAges: All ages\nSource: https://law.stanford.edu/event/great-lent/\nL
- ast synced: 2026-12-19 09:29 PST
+ ast synced: 2026-12-20 09:37 PST
 LOCATION:CA
 URL:https://law.stanford.edu/event/great-lent/
 END:VEVENT
@@ -2078,7 +2101,7 @@ BEGIN:VEVENT
 SUMMARY:[Stanford Law] Clerking in the Capitol
 DTSTART;TZID=America/Los_Angeles:20270217T124500
 DTEND;TZID=America/Los_Angeles:20270217T140000
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-law-10003657-1802868300-1802872800@law.stanford.edu-20
  27-02-17T12:45:00-08:00@local-events
 DESCRIPTION:APILSA and BLSA will be hosting a lunch conversation with Judg
@@ -2088,7 +2111,7 @@ DESCRIPTION:APILSA and BLSA will be hosting a lunch conversation with Judg
  king looks like at both the appellate and trial levels in D.C.!\n\nhttps:/
  /law.stanford.edu/event/clerking-in-the-capitol/\n\nThis is a Stanford Law
   School community event.\n\nAges: All ages\nSource: https://law.stanford.e
- du/event/clerking-in-the-capitol/\nLast synced: 2026-12-19 09:29 PST
+ du/event/clerking-in-the-capitol/\nLast synced: 2026-12-20 09:37 PST
 LOCATION:@ SLS: Room 180\, Crown Quadrangle 559 Nathan Abbott Way\, Stanfo
  rd\, CA\, 94305-8610\, United States
 URL:https://law.stanford.edu/event/clerking-in-the-capitol/
@@ -2097,7 +2120,7 @@ BEGIN:VEVENT
 SUMMARY:[Stanford Law] #SLSSocial Afternoon Social
 DTSTART;TZID=America/Los_Angeles:20270217T153000
 DTEND;TZID=America/Los_Angeles:20270217T170000
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-law-10003632-1802878200-1802883600@law.stanford.edu-20
  27-02-17T15:30:00-08:00@local-events
 DESCRIPTION:Good food. Guest hosts. Great company. \nJoin the SLS communit
@@ -2105,7 +2128,7 @@ DESCRIPTION:Good food. Guest hosts. Great company. \nJoin the SLS communit
   with students\, faculty\, and staff.\n\nhttps://law.stanford.edu/event/sl
  ssocial-afternoon-social-9/\n\nThis is a Stanford Law School community eve
  nt.\n\nAges: All ages\nSource: https://law.stanford.edu/event/slssocial-af
- ternoon-social-9/\nLast synced: 2026-12-19 09:29 PST
+ ternoon-social-9/\nLast synced: 2026-12-20 09:37 PST
 LOCATION:@ SLS: Crocker Garden\, Crown Quadrangle\, 559 Nathan Abbott Way
  \, Stanford\, CA\, 94305-8610\, United States
 URL:https://law.stanford.edu/event/slssocial-afternoon-social-9/
@@ -2114,7 +2137,7 @@ BEGIN:VEVENT
 SUMMARY:[Stanford Law] Publius Symposium with Professor Justin Driver
 DTSTART;TZID=America/Los_Angeles:20270217T170000
 DTEND;TZID=America/Los_Angeles:20270217T183000
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-law-10003589-1802883600-1802889000@law.stanford.edu-20
  27-02-17T17:00:00-08:00@local-events
 DESCRIPTION:Please join us for the 2027 Publius Symposium honoring Yale La
@@ -2125,7 +2148,7 @@ DESCRIPTION:Please join us for the 2027 Publius Symposium honoring Yale La
  sions v. Harvard\, arguing that the ruling does not mark the end of racial
   diversity in higher education—but rather\, the beginning of a new chapt
  er in\n\nAges: All ages\nSource: https://law.stanford.edu/event/publius-sy
- mposium-with-professor-justin-driver/\nLast synced: 2026-12-19 09:29 PST
+ mposium-with-professor-justin-driver/\nLast synced: 2026-12-20 09:37 PST
 LOCATION:@ SLS: Room 290\, 559 Nathan Abbott Way\, Stanford\, CA\, 94305-8
  610\, United States
 URL:https://law.stanford.edu/event/publius-symposium-with-professor-justin
@@ -2136,7 +2159,7 @@ SUMMARY:[Stanford Law] AI Initiative Speaker Series – Liability and the
  Use of AI in War with Beth George\, Freshfields
 DTSTART;TZID=America/Los_Angeles:20270218T124500
 DTEND;TZID=America/Los_Angeles:20270218T140000
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-law-10003623-1802954700-1802959200@law.stanford.edu-20
  27-02-18T12:45:00-08:00@local-events
 DESCRIPTION:As AI becomes increasingly integrated into military operations
@@ -2147,7 +2170,7 @@ DESCRIPTION:As AI becomes increasingly integrated into military operations
  lds\, who previously served as Acting General Counsel for the DOD under Pr
  esident Biden\, will explore how DOD approaches the use of force\, what th
  e\n\nAges: All ages\nSource: https://law.stanford.edu/event/ai-initiative-
- speaker-series-9/\nLast synced: 2026-12-19 09:29 PST
+ speaker-series-9/\nLast synced: 2026-12-20 09:37 PST
 LOCATION:@ SLS: Room 270\, Crown Quadrangle\, 559 Nathan Abbott Way\, Stan
  ford\, CA\, 94305-8610\, United States
 URL:https://law.stanford.edu/event/ai-initiative-speaker-series-9/
@@ -2157,7 +2180,7 @@ SUMMARY:[Stanford Law] Historians in Robes: History and Tradition in Moder
  n Constitutional Law
 DTSTART;TZID=America/Los_Angeles:20270219T113000
 DTEND;TZID=America/Los_Angeles:20270219T234500
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-law-10002651-1803036600-1803080700@law.stanford.edu-20
  27-02-19T11:30:00-08:00@local-events
 DESCRIPTION:Every year\, the Stanford Law Review (SLR) organizes an annual
@@ -2165,8 +2188,8 @@ DESCRIPTION:Every year\, the Stanford Law Review (SLR) organizes an annual
  judges-as-historians-history-and-tradition-in-modern-constitutional-law/\n
  \nThis is a Stanford Law School private/or invitation only event.\n\nAges:
   All ages\nSource: https://law.stanford.edu/event/judges-as-historians-his
- tory-and-tradition-in-modern-constitutional-law/\nLast synced: 2026-12-19 
- 09:29 PST
+ tory-and-tradition-in-modern-constitutional-law/\nLast synced: 2026-12-20 
+ 09:37 PST
 LOCATION:@ SLS: Multiple Rooms\, Crown Quadrangle\, 559 Nathan Abbott Way
  \, Stanford\, CA\, 94305-8610\, United States
 URL:https://law.stanford.edu/event/judges-as-historians-history-and-tradit
@@ -2177,7 +2200,7 @@ SUMMARY:[Stanford Law] Judges as Historians?: History and Tradition in Mod
  ern Constitutional Law
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270220
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-law-10002652-1803081600-1803135600@law.stanford.edu-20
  27-02-20T00:00:00-08:00@local-events
 DESCRIPTION:Every year\, the Stanford Law Review (SLR) organizes an annual
@@ -2186,7 +2209,7 @@ DESCRIPTION:Every year\, the Stanford Law Review (SLR) organizes an annual
  \n\nThis is a Stanford Law School private/or invitation only event.\n\nAge
  s: All ages\nSource: https://law.stanford.edu/event/judges-as-historians-h
  istory-and-tradition-in-modern-constitutional-law-2/\nLast synced: 2026-12
- -19 09:29 PST
+ -20 09:37 PST
 LOCATION:@ SLS: Room 290\, 559 Nathan Abbott Way\, Stanford\, CA\, 94305-8
  610\, United States
 URL:https://law.stanford.edu/event/judges-as-historians-history-and-tradit
@@ -2196,14 +2219,14 @@ BEGIN:VEVENT
 SUMMARY:[Stanford Law] #SLSSocial Monday Breakfast
 DTSTART;TZID=America/Los_Angeles:20270222T080000
 DTEND;TZID=America/Los_Angeles:20270222T100000
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-law-10003634-1803283200-1803290400@law.stanford.edu-20
  27-02-22T08:00:00-08:00@local-events
 DESCRIPTION:Join the SLS community for coffee\, breakfast\, and conversati
  on. Students\, faculty\, and staff are all welcome!\n\nhttps://law.stanfor
  d.edu/event/slssocial-monday-breakfast-6/\n\nThis is a Stanford Law School
   community event.\n\nAges: All ages\nSource: https://law.stanford.edu/even
- t/slssocial-monday-breakfast-6/\nLast synced: 2026-12-19 09:29 PST
+ t/slssocial-monday-breakfast-6/\nLast synced: 2026-12-20 09:37 PST
 LOCATION:@ SLS: Russo Commons – Student Law Lounge\, 559 Nathan Abbott W
  ay\, Stanford\, CA\, 94305-8610\, United States
 URL:https://law.stanford.edu/event/slssocial-monday-breakfast-6/
@@ -2212,7 +2235,7 @@ BEGIN:VEVENT
 SUMMARY:[Stanford Law] Law & History Workshop | Tom McSweeney
 DTSTART;TZID=America/Los_Angeles:20270223T124500
 DTEND;TZID=America/Los_Angeles:20270223T134500
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-law-10003637-1803386700-1803390300@law.stanford.edu-20
  27-02-23T12:45:00-08:00@local-events
 DESCRIPTION:Please join the Stanford Center for Law and History for a work
@@ -2223,7 +2246,7 @@ DESCRIPTION:Please join the Stanford Center for Law and History for a work
   will be provided. To RSVP\, please sign up for our email list here.\n\nht
  tps://law.stanford.edu/event/law-history-workshop-tom-mcsweeney/\n\nThis i
  s a Stanfo\n\nAges: All ages\nSource: https://law.stanford.edu/event/law-h
- istory-workshop-tom-mcsweeney/\nLast synced: 2026-12-19 09:29 PST
+ istory-workshop-tom-mcsweeney/\nLast synced: 2026-12-20 09:37 PST
 LOCATION:@ SLS: Room 320D\, Crown Quadrangle 559 Nathan Abbott Way\, Stanf
  ord\, CA\, 94305-8610\, United States
 URL:https://law.stanford.edu/event/law-history-workshop-tom-mcsweeney/
@@ -2232,7 +2255,7 @@ BEGIN:VEVENT
 SUMMARY:[Stanford Law] #SLSSocial Afternoon Social
 DTSTART;TZID=America/Los_Angeles:20270224T153000
 DTEND;TZID=America/Los_Angeles:20270224T170000
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-law-10003633-1803483000-1803488400@law.stanford.edu-20
  27-02-24T15:30:00-08:00@local-events
 DESCRIPTION:Good food. Guest hosts. Great company. \nJoin the SLS communit
@@ -2240,7 +2263,7 @@ DESCRIPTION:Good food. Guest hosts. Great company. \nJoin the SLS communit
   with students\, faculty\, and staff.\n\nhttps://law.stanford.edu/event/sl
  ssocial-afternoon-social-10/\n\nThis is a Stanford Law School community ev
  ent.\n\nAges: All ages\nSource: https://law.stanford.edu/event/slssocial-a
- fternoon-social-10/\nLast synced: 2026-12-19 09:29 PST
+ fternoon-social-10/\nLast synced: 2026-12-20 09:37 PST
 LOCATION:@ SLS: Crocker Garden\, Crown Quadrangle\, 559 Nathan Abbott Way
  \, Stanford\, CA\, 94305-8610\, United States
 URL:https://law.stanford.edu/event/slssocial-afternoon-social-10/
@@ -2250,7 +2273,7 @@ SUMMARY:[Stanford Law] Policy Lab Workshop | Writing Policy Reports & Usin
  g AI for Drafts & Decks
 DTSTART;TZID=America/Los_Angeles:20270226T124500
 DTEND;TZID=America/Los_Angeles:20270226T140000
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-law-10003655-1803645900-1803650400@law.stanford.edu-20
  27-02-26T12:45:00-08:00@local-events
 DESCRIPTION:Learn how to organize research and data for compelling policy 
@@ -2262,7 +2285,7 @@ DESCRIPTION:Learn how to organize research and data for compelling policy
  s on process over outcome\, build a strong contextual frame for the cent\n
  \nAges: All ages\nSource: https://law.stanford.edu/event/policy-lab-worksh
  op-writing-policy-reports-using-ai-for-drafts-decks/\nLast synced: 2026-12
- -19 09:29 PST
+ -20 09:37 PST
 LOCATION:Zoom (virtual location)
 URL:https://law.stanford.edu/event/policy-lab-workshop-writing-policy-repo
  rts-using-ai-for-drafts-decks/
@@ -2271,7 +2294,7 @@ BEGIN:VEVENT
 SUMMARY:[Stanford Law] SLA Talent Show
 DTSTART;TZID=America/Los_Angeles:20270226T180000
 DTEND;TZID=America/Los_Angeles:20270226T203000
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-law-10003608-1803664800-1803673800@law.stanford.edu-20
  27-02-26T18:00:00-08:00@local-events
 DESCRIPTION:Got jokes? Make music? Hiding a secret talent? Take the stage 
@@ -2281,7 +2304,7 @@ DESCRIPTION:Got jokes? Make music? Hiding a secret talent? Take the stage
  p to perform here (SSO required). \nIs your section winning? Check here (S
  SO required).\n\nhttps://law.stanford.edu/event/sla-talent-show/\n\nThis i
  s a Stanford Law School community event.\n\nAges: All ages\nSource: https:
- //law.stanford.edu/event/sla-talent-show/\nLast synced: 2026-12-19 09:29 P
+ //law.stanford.edu/event/sla-talent-show/\nLast synced: 2026-12-20 09:37 P
  ST
 LOCATION:@ SLS: Russo Commons – Student Law Lounge\, 559 Nathan Abbott W
  ay\, Stanford\, CA\, 94305-8610\, United States
@@ -2291,14 +2314,14 @@ BEGIN:VEVENT
 SUMMARY:[Stanford Law] #SLSSocial Monday Breakfast
 DTSTART;TZID=America/Los_Angeles:20270301T080000
 DTEND;TZID=America/Los_Angeles:20270301T100000
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-law-10003628-1803888000-1803895200@law.stanford.edu-20
  27-03-01T08:00:00-08:00@local-events
 DESCRIPTION:Join the SLS community for coffee\, breakfast\, and conversati
  on. Students\, staff\, and faculty are all welcome!\n\nhttps://law.stanfor
  d.edu/event/slssocial-monday-breakfast-5/\n\nThis is a Stanford Law School
   community event.\n\nAges: All ages\nSource: https://law.stanford.edu/even
- t/slssocial-monday-breakfast-5/\nLast synced: 2026-12-19 09:29 PST
+ t/slssocial-monday-breakfast-5/\nLast synced: 2026-12-20 09:37 PST
 LOCATION:@ SLS: Russo Commons – Student Law Lounge\, 559 Nathan Abbott W
  ay\, Stanford\, CA\, 94305-8610\, United States
 URL:https://law.stanford.edu/event/slssocial-monday-breakfast-5/
@@ -2307,7 +2330,7 @@ BEGIN:VEVENT
 SUMMARY:[Stanford Law] Nineteen-Day Fast (Bahá’í)
 DTSTART;VALUE=DATE:20270302
 DTEND;VALUE=DATE:20270321
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-law-10003186-1803945600-1805587199@law.stanford.edu-20
  27-03-02T00:00:00-08:00@local-events
 DESCRIPTION:Stanford has long supported faculty\, students\, and staff in 
@@ -2318,7 +2341,7 @@ DESCRIPTION:Stanford has long supported faculty\, students\, and staff in
  eginning of each academic year. For any questions or concerns\, please con
  tact the Office for Religious Life. \n\nYou can find a comprehensive listi
  n\n\nAges: All ages\nSource: https://law.stanford.edu/event/nineteen-day-f
- ast/\nLast synced: 2026-12-19 09:29 PST
+ ast/\nLast synced: 2026-12-20 09:37 PST
 LOCATION:CA
 URL:https://law.stanford.edu/event/nineteen-day-fast/
 END:VEVENT
@@ -2326,13 +2349,13 @@ BEGIN:VEVENT
 SUMMARY:[Stanford Law] Axess opens for spring quarter course enrollment
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270304
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-law-10003208-1804032000-1804118399@law.stanford.edu-20
  27-03-03T00:00:00-08:00@local-events
 DESCRIPTION:https://law.stanford.edu/event/axess-opens-for-spring-quarter-
  course-enrollment/\n\nAges: All ages\nSource: https://law.stanford.edu/eve
  nt/axess-opens-for-spring-quarter-course-enrollment/\nLast synced: 2026-12
- -19 09:29 PST
+ -20 09:37 PST
 LOCATION:CA
 URL:https://law.stanford.edu/event/axess-opens-for-spring-quarter-course-e
  nrollment/
@@ -2341,7 +2364,7 @@ BEGIN:VEVENT
 SUMMARY:[Stanford Law] Maha Shivaratri (Hindu)
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-law-10003188-1804291200-1804377599@law.stanford.edu-20
  27-03-06T00:00:00-08:00@local-events
 DESCRIPTION:Stanford has long supported faculty\, students\, and staff in 
@@ -2352,7 +2375,7 @@ DESCRIPTION:Stanford has long supported faculty\, students\, and staff in
  eginning of each academic year. For any questions or concerns\, please con
  tact the Office for Religious Life. \n\nYou can find a comprehensive listi
  n\n\nAges: All ages\nSource: https://law.stanford.edu/event/maha-shivaratr
- i-hindu/\nLast synced: 2026-12-19 09:29 PST
+ i-hindu/\nLast synced: 2026-12-20 09:37 PST
 LOCATION:CA
 URL:https://law.stanford.edu/event/maha-shivaratri-hindu/
 END:VEVENT
@@ -2360,12 +2383,12 @@ BEGIN:VEVENT
 SUMMARY:[Stanford Law] Last Day of Classes
 DTSTART;VALUE=DATE:20270308
 DTEND;VALUE=DATE:20270309
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-law-10002815-1804464000-1804550399@law.stanford.edu-20
  27-03-08T00:00:00-08:00@local-events
 DESCRIPTION:https://law.stanford.edu/event/last-day-of-classes-5/\n\nAges:
   All ages\nSource: https://law.stanford.edu/event/last-day-of-classes-5/\n
- Last synced: 2026-12-19 09:29 PST
+ Last synced: 2026-12-20 09:37 PST
 LOCATION:CA
 URL:https://law.stanford.edu/event/last-day-of-classes-5/
 END:VEVENT
@@ -2373,12 +2396,12 @@ BEGIN:VEVENT
 SUMMARY:[Stanford Law] Reading Period Begins
 DTSTART;VALUE=DATE:20270309
 DTEND;VALUE=DATE:20270310
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-law-10002816-1804550400-1804636799@law.stanford.edu-20
  27-03-09T00:00:00-08:00@local-events
 DESCRIPTION:https://law.stanford.edu/event/reading-period-begins-2/\n\nAge
  s: All ages\nSource: https://law.stanford.edu/event/reading-period-begins-
- 2/\nLast synced: 2026-12-19 09:29 PST
+ 2/\nLast synced: 2026-12-20 09:37 PST
 LOCATION:CA
 URL:https://law.stanford.edu/event/reading-period-begins-2/
 END:VEVENT
@@ -2386,7 +2409,7 @@ BEGIN:VEVENT
 SUMMARY:[Stanford Law] Eid al-Fitr (Muslim
 DTSTART;VALUE=DATE:20270309
 DTEND;VALUE=DATE:20270311
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-law-10003189-1804550400-1804723199@law.stanford.edu-20
  27-03-09T00:00:00-08:00@local-events
 DESCRIPTION:Stanford has long supported faculty\, students\, and staff in 
@@ -2397,7 +2420,7 @@ DESCRIPTION:Stanford has long supported faculty\, students\, and staff in
  eginning of each academic year. For any questions or concerns\, please con
  tact the Office for Religious Life. \n\nYou can find a comprehensive listi
  n\n\nAges: All ages\nSource: https://law.stanford.edu/event/eid-al-fitr-mu
- slim/\nLast synced: 2026-12-19 09:29 PST
+ slim/\nLast synced: 2026-12-20 09:37 PST
 LOCATION:CA
 URL:https://law.stanford.edu/event/eid-al-fitr-muslim/
 END:VEVENT
@@ -2405,12 +2428,12 @@ BEGIN:VEVENT
 SUMMARY:[Stanford Law] Reading Period Ends
 DTSTART;VALUE=DATE:20270311
 DTEND;VALUE=DATE:20270312
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-law-10002817-1804723200-1804809599@law.stanford.edu-20
  27-03-11T00:00:00-08:00@local-events
 DESCRIPTION:https://law.stanford.edu/event/reading-period-ends-2/\n\nAges:
   All ages\nSource: https://law.stanford.edu/event/reading-period-ends-2/\n
- Last synced: 2026-12-19 09:29 PST
+ Last synced: 2026-12-20 09:37 PST
 LOCATION:CA
 URL:https://law.stanford.edu/event/reading-period-ends-2/
 END:VEVENT
@@ -2418,12 +2441,12 @@ BEGIN:VEVENT
 SUMMARY:[Stanford Law] Exams Begin
 DTSTART;VALUE=DATE:20270312
 DTEND;VALUE=DATE:20270313
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-law-10002818-1804809600-1804895999@law.stanford.edu-20
  27-03-12T00:00:00-08:00@local-events
 DESCRIPTION:https://law.stanford.edu/event/exams-begin-2/\n\nAges: All age
  s\nSource: https://law.stanford.edu/event/exams-begin-2/\nLast synced: 202
- 6-12-19 09:29 PST
+ 6-12-20 09:37 PST
 LOCATION:CA
 URL:https://law.stanford.edu/event/exams-begin-2/
 END:VEVENT
@@ -2431,12 +2454,12 @@ BEGIN:VEVENT
 SUMMARY:[Stanford Law] Exams End
 DTSTART;VALUE=DATE:20270319
 DTEND;VALUE=DATE:20270320
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-law-10002819-1805414400-1805500799@law.stanford.edu-20
  27-03-19T00:00:00-07:00@local-events
 DESCRIPTION:https://law.stanford.edu/event/exams-end-4/\n\nAges: All ages
  \nSource: https://law.stanford.edu/event/exams-end-4/\nLast synced: 2026-1
- 2-19 09:29 PST
+ 2-20 09:37 PST
 LOCATION:CA
 URL:https://law.stanford.edu/event/exams-end-4/
 END:VEVENT
@@ -2444,7 +2467,7 @@ BEGIN:VEVENT
 SUMMARY:[Stanford Law] Holy Week (Christian)
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270329
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-law-10003190-1805587200-1806278399@law.stanford.edu-20
  27-03-21T00:00:00-07:00@local-events
 DESCRIPTION:Stanford has long supported faculty\, students\, and staff in 
@@ -2455,7 +2478,7 @@ DESCRIPTION:Stanford has long supported faculty\, students\, and staff in
  eginning of each academic year. For any questions or concerns\, please con
  tact the Office for Religious Life. \n\nYou can find a comprehensive listi
  n\n\nAges: All ages\nSource: https://law.stanford.edu/event/holy-week-chri
- stian/\nLast synced: 2026-12-19 09:29 PST
+ stian/\nLast synced: 2026-12-20 09:37 PST
 LOCATION:CA
 URL:https://law.stanford.edu/event/holy-week-christian/
 END:VEVENT
@@ -2463,7 +2486,7 @@ BEGIN:VEVENT
 SUMMARY:[Stanford Law] Holi (Hindu)
 DTSTART;VALUE=DATE:20270322
 DTEND;VALUE=DATE:20270324
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-law-10003191-1805673600-1805846399@law.stanford.edu-20
  27-03-22T00:00:00-07:00@local-events
 DESCRIPTION:Stanford has long supported faculty\, students\, and staff in 
@@ -2474,7 +2497,7 @@ DESCRIPTION:Stanford has long supported faculty\, students\, and staff in
  eginning of each academic year. For any questions or concerns\, please con
  tact the Office for Religious Life. \n\nYou can find a comprehensive listi
  n\n\nAges: All ages\nSource: https://law.stanford.edu/event/holi-hindu/\nL
- ast synced: 2026-12-19 09:29 PST
+ ast synced: 2026-12-20 09:37 PST
 LOCATION:CA
 URL:https://law.stanford.edu/event/holi-hindu/
 END:VEVENT
@@ -2482,12 +2505,12 @@ BEGIN:VEVENT
 SUMMARY:[Stanford Law] Spring Recess
 DTSTART;VALUE=DATE:20270322
 DTEND;VALUE=DATE:20270327
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-law-10002820-1805673600-1806105599@law.stanford.edu-20
  27-03-22T00:00:00-07:00@local-events
 DESCRIPTION:https://law.stanford.edu/event/spring-recess/\n\nAges: All age
  s\nSource: https://law.stanford.edu/event/spring-recess/\nLast synced: 202
- 6-12-19 09:29 PST
+ 6-12-20 09:37 PST
 LOCATION:CA
 URL:https://law.stanford.edu/event/spring-recess/
 END:VEVENT
@@ -2496,7 +2519,7 @@ SUMMARY:[Stanford Law] Birth Anniversary of Prophet Zarathustra (Zoroastri
  an)
 DTSTART;VALUE=DATE:20270326
 DTEND;VALUE=DATE:20270327
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-law-10003193-1806019200-1806105599@law.stanford.edu-20
  27-03-26T00:00:00-07:00@local-events
 DESCRIPTION:Stanford has long supported faculty\, students\, and staff in 
@@ -2507,7 +2530,7 @@ DESCRIPTION:Stanford has long supported faculty\, students\, and staff in
  eginning of each academic year. For any questions or concerns\, please con
  tact the Office for Religious Life. \n\nYou can find a comprehensive listi
  n\n\nAges: All ages\nSource: https://law.stanford.edu/event/birth-annivers
- ary-of-prophet-zarathustra-zoroastrian/\nLast synced: 2026-12-19 09:29 PST
+ ary-of-prophet-zarathustra-zoroastrian/\nLast synced: 2026-12-20 09:37 PST
 LOCATION:CA
 URL:https://law.stanford.edu/event/birth-anniversary-of-prophet-zarathustr
  a-zoroastrian/
@@ -2516,7 +2539,7 @@ BEGIN:VEVENT
 SUMMARY:[Stanford Law] Good Friday (Christian)
 DTSTART;VALUE=DATE:20270326
 DTEND;VALUE=DATE:20270327
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-law-10003194-1806019200-1806105599@law.stanford.edu-20
  27-03-26T00:00:00-07:00@local-events
 DESCRIPTION:Stanford has long supported faculty\, students\, and staff in 
@@ -2527,7 +2550,7 @@ DESCRIPTION:Stanford has long supported faculty\, students\, and staff in
  eginning of each academic year. For any questions or concerns\, please con
  tact the Office for Religious Life. \n\nYou can find a comprehensive listi
  n\n\nAges: All ages\nSource: https://law.stanford.edu/event/good-friday-ch
- ristian/\nLast synced: 2026-12-19 09:29 PST
+ ristian/\nLast synced: 2026-12-20 09:37 PST
 LOCATION:CA
 URL:https://law.stanford.edu/event/good-friday-christian/
 END:VEVENT
@@ -2535,7 +2558,7 @@ BEGIN:VEVENT
 SUMMARY:[Stanford Law] Easter (Christian)
 DTSTART;VALUE=DATE:20270328
 DTEND;VALUE=DATE:20270329
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-law-10003195-1806192000-1806278399@law.stanford.edu-20
  27-03-28T00:00:00-07:00@local-events
 DESCRIPTION:Stanford has long supported faculty\, students\, and staff in 
@@ -2546,7 +2569,7 @@ DESCRIPTION:Stanford has long supported faculty\, students\, and staff in
  eginning of each academic year. For any questions or concerns\, please con
  tact the Office for Religious Life. \n\nYou can find a comprehensive listi
  n\n\nAges: All ages\nSource: https://law.stanford.edu/event/easter-christi
- an/\nLast synced: 2026-12-19 09:29 PST
+ an/\nLast synced: 2026-12-20 09:37 PST
 LOCATION:CA
 URL:https://law.stanford.edu/event/easter-christian/
 END:VEVENT
@@ -2554,12 +2577,12 @@ BEGIN:VEVENT
 SUMMARY:[Stanford Law] First Day of Classes
 DTSTART;VALUE=DATE:20270329
 DTEND;VALUE=DATE:20270330
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-law-10002821-1806278400-1806364799@law.stanford.edu-20
  27-03-29T00:00:00-07:00@local-events
 DESCRIPTION:https://law.stanford.edu/event/first-day-of-classes-4/\n\nAges
  : All ages\nSource: https://law.stanford.edu/event/first-day-of-classes-4/
- \nLast synced: 2026-12-19 09:29 PST
+ \nLast synced: 2026-12-20 09:37 PST
 LOCATION:CA
 URL:https://law.stanford.edu/event/first-day-of-classes-4/
 END:VEVENT
@@ -2567,12 +2590,12 @@ BEGIN:VEVENT
 SUMMARY:[Stanford Law] Last day to annul Spring Registration
 DTSTART;VALUE=DATE:20270329
 DTEND;VALUE=DATE:20270330
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-law-10003213-1806278400-1806364799@law.stanford.edu-20
  27-03-29T00:00:00-07:00@local-events
 DESCRIPTION:https://law.stanford.edu/event/last-day-to-annul-spring-regist
  ration/\n\nAges: All ages\nSource: https://law.stanford.edu/event/last-day
- -to-annul-spring-registration/\nLast synced: 2026-12-19 09:29 PST
+ -to-annul-spring-registration/\nLast synced: 2026-12-20 09:37 PST
 LOCATION:CA
 URL:https://law.stanford.edu/event/last-day-to-annul-spring-registration/
 END:VEVENT
@@ -2580,7 +2603,7 @@ BEGIN:VEVENT
 SUMMARY:[Stanford Law] FutureLaw 2027
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270402
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-law-10003593-1806537600-1806623999@law.stanford.edu-20
  27-04-01T00:00:00-07:00@local-events
 DESCRIPTION:From AI in the courtroom to AI-native law firms\, from deducti
@@ -2589,7 +2612,7 @@ DESCRIPTION:From AI in the courtroom to AI-native law firms\, from deducti
  intelligent infrastructure. \nFor information on past conferences\, click 
  here.\n\nhttps://law.stanford.edu/event/futurelaw-2027/\n\nThis event is o
  pen to the public.\n\nAges: All ages\nSource: https://law.stanford.edu/eve
- nt/futurelaw-2027/\nLast synced: 2026-12-19 09:29 PST
+ nt/futurelaw-2027/\nLast synced: 2026-12-20 09:37 PST
 LOCATION:@ Stanford: Paul Brest Hall\, 555 Salvatierra Walk\, Stanford\, C
  A\, 94305\, United States
 URL:https://law.stanford.edu/event/futurelaw-2027/
@@ -2598,7 +2621,7 @@ BEGIN:VEVENT
 SUMMARY:[Stanford Law] Día de Mendez Afterparty
 DTSTART;VALUE=DATE:20270409
 DTEND;VALUE=DATE:20270410
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-law-10003609-1807228800-1807315199@law.stanford.edu-20
  27-04-09T00:00:00-07:00@local-events
 DESCRIPTION:Join SLLSA for an afterparty in Russo Lounge after our annual 
@@ -2606,7 +2629,7 @@ DESCRIPTION:Join SLLSA for an afterparty in Russo Lounge after our annual
  nd snacks. Everyone is welcome! Come celebrate with us!\n\nhttps://law.sta
  nford.edu/event/dia-de-mendez-afterparty/\n\nThis is a Stanford Law School
   community event.\n\nAges: All ages\nSource: https://law.stanford.edu/even
- t/dia-de-mendez-afterparty/\nLast synced: 2026-12-19 09:29 PST
+ t/dia-de-mendez-afterparty/\nLast synced: 2026-12-20 09:37 PST
 LOCATION:@ SLS: Russo Commons – Student Law Lounge\, 559 Nathan Abbott W
  ay\, Stanford\, CA\, 94305-8610\, United States
 URL:https://law.stanford.edu/event/dia-de-mendez-afterparty/
@@ -2616,12 +2639,12 @@ SUMMARY:[Economics] Student Workshop - Industrial Organization  (graduate
  students and faculty only)
 DTSTART;TZID=America/Los_Angeles:20270107T150000
 DTEND;TZID=America/Los_Angeles:20270107T163000
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-econ- e016e013-949f-4a15-85d7-0b895708a5d7-2027-01-07T
  15:00:00-08:00@local-events
 DESCRIPTION:https://economics.stanford.edu/events/carine-you-30-min-stuti-
- saria-30-min-james-han-30-min\n\nAges: All ages\nLast synced: 2026-12-19 0
- 9:29 PST
+ saria-30-min-james-han-30-min\n\nAges: All ages\nLast synced: 2026-12-20 0
+ 9:37 PST
 LOCATION:Landau 351
 END:VEVENT
 BEGIN:VEVENT
@@ -2629,11 +2652,11 @@ SUMMARY:[Economics] Student Workshop - Pat Bajari IO Lunch (graduate stude
  nts and faculty only)
 DTSTART;TZID=America/Los_Angeles:20270108T120000
 DTEND;TZID=America/Los_Angeles:20270108T130000
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-econ- 89f180ce-e8a5-429f-a6ac-516bf85eacf9-2027-01-08T
  12:00:00-08:00@local-events
 DESCRIPTION:https://economics.stanford.edu/events/robert-huang-paper-discu
- ssion-60-min\n\nAges: All ages\nLast synced: 2026-12-19 09:29 PST
+ ssion-60-min\n\nAges: All ages\nLast synced: 2026-12-20 09:37 PST
 LOCATION:GSB-BC332
 END:VEVENT
 BEGIN:VEVENT
@@ -2641,11 +2664,11 @@ SUMMARY:[Economics] Student Workshop - International Trade (graduate stude
  nts and faculty only)
 DTSTART;TZID=America/Los_Angeles:20270114T113000
 DTEND;TZID=America/Los_Angeles:20270114T123000
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-econ- 546509f2-8ed5-44a4-8580-ba6d2bc0de84-2027-01-14T
  11:30:00-08:00@local-events
 DESCRIPTION:https://economics.stanford.edu/events/kyra-frye-4\n\nAges: All
-  ages\nLast synced: 2026-12-19 09:29 PST
+  ages\nLast synced: 2026-12-20 09:37 PST
 LOCATION:Landau - Lucas A
 END:VEVENT
 BEGIN:VEVENT
@@ -2653,11 +2676,11 @@ SUMMARY:[Economics] Student Workshop - Industrial Organization  (graduate
  students and faculty only)
 DTSTART;TZID=America/Los_Angeles:20270114T145500
 DTEND;TZID=America/Los_Angeles:20270114T152500
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-econ- 2739bbae-7de7-4ceb-bb6c-3aa5069ebd69-2027-01-14T
  14:55:00-08:00@local-events
 DESCRIPTION:https://economics.stanford.edu/events/ryan-hastings-30-min\n\n
- Ages: All ages\nLast synced: 2026-12-19 09:29 PST
+ Ages: All ages\nLast synced: 2026-12-20 09:37 PST
 LOCATION:Landau 351
 END:VEVENT
 BEGIN:VEVENT
@@ -2665,11 +2688,11 @@ SUMMARY:[Economics] Student Workshop - Pat Bajari IO Lunch (graduate stude
  nts and faculty only)
 DTSTART;TZID=America/Los_Angeles:20270115T120000
 DTEND;TZID=America/Los_Angeles:20270115T130000
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-econ- f69512cf-6d35-4cce-a1a4-82bccb472727-2027-01-15T
  12:00:00-08:00@local-events
 DESCRIPTION:https://economics.stanford.edu/events/gideon-moore-own-researc
- h-talk-60-min\n\nAges: All ages\nLast synced: 2026-12-19 09:29 PST
+ h-talk-60-min\n\nAges: All ages\nLast synced: 2026-12-20 09:37 PST
 LOCATION:GSB-BC332
 END:VEVENT
 BEGIN:VEVENT
@@ -2677,11 +2700,11 @@ SUMMARY:[Economics] Student Workshop - Macroeconomics (graduate students a
  nd faculty only)
 DTSTART;TZID=America/Los_Angeles:20270119T120000
 DTEND;TZID=America/Los_Angeles:20270119T130000
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-econ- 65058dab-0a86-4691-b24f-b8b54799f2f1-2027-01-19T
  12:00:00-08:00@local-events
 DESCRIPTION:https://economics.stanford.edu/events/weigao-wang\n\nAges: All
-  ages\nLast synced: 2026-12-19 09:29 PST
+  ages\nLast synced: 2026-12-20 09:37 PST
 LOCATION:Landau 351
 END:VEVENT
 BEGIN:VEVENT
@@ -2689,11 +2712,11 @@ SUMMARY:[Economics] Student Workshop - International Trade (graduate stude
  nts and faculty only)
 DTSTART;TZID=America/Los_Angeles:20270121T113000
 DTEND;TZID=America/Los_Angeles:20270121T123000
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-econ- 64b0d0bf-08bd-4923-bd3d-a909cdf8fa12-2027-01-21T
  11:30:00-08:00@local-events
 DESCRIPTION:https://economics.stanford.edu/events/flint-oneil-2\n\nAges: A
- ll ages\nLast synced: 2026-12-19 09:29 PST
+ ll ages\nLast synced: 2026-12-20 09:37 PST
 LOCATION:Landau - Lucas A
 END:VEVENT
 BEGIN:VEVENT
@@ -2701,11 +2724,11 @@ SUMMARY:[Economics] Student Workshop - Industrial Organization  (graduate
  students and faculty only)
 DTSTART;TZID=America/Los_Angeles:20270121T144000
 DTEND;TZID=America/Los_Angeles:20270121T152500
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-econ- 98f094db-9803-4c40-baf4-48fd638c8839-2027-01-21T
  14:40:00-08:00@local-events
 DESCRIPTION:https://economics.stanford.edu/events/samira-gholami-45-min\n
- \nAges: All ages\nLast synced: 2026-12-19 09:29 PST
+ \nAges: All ages\nLast synced: 2026-12-20 09:37 PST
 LOCATION:Landau 351
 END:VEVENT
 BEGIN:VEVENT
@@ -2713,11 +2736,11 @@ SUMMARY:[Economics] Student Workshop - Pat Bajari IO Lunch (graduate stude
  nts and faculty only)
 DTSTART;TZID=America/Los_Angeles:20270122T120000
 DTEND;TZID=America/Los_Angeles:20270122T130000
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-econ- 984e19f5-83db-4589-9ae9-fa6002d7aec0-2027-01-22T
  12:00:00-08:00@local-events
 DESCRIPTION:https://economics.stanford.edu/events/samuel-thau-own-research
- -talk-60-min\n\nAges: All ages\nLast synced: 2026-12-19 09:29 PST
+ -talk-60-min\n\nAges: All ages\nLast synced: 2026-12-20 09:37 PST
 LOCATION:GSB-BC332
 END:VEVENT
 BEGIN:VEVENT
@@ -2725,11 +2748,11 @@ SUMMARY:[Economics] Student Workshop - Macroeconomics (graduate students a
  nd faculty only)
 DTSTART;TZID=America/Los_Angeles:20270126T120000
 DTEND;TZID=America/Los_Angeles:20270126T130000
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-econ- 7912e03e-69c3-46b3-b994-278236b69848-2027-01-26T
  12:00:00-08:00@local-events
 DESCRIPTION:https://economics.stanford.edu/events/milla-tarpola\n\nAges: A
- ll ages\nLast synced: 2026-12-19 09:29 PST
+ ll ages\nLast synced: 2026-12-20 09:37 PST
 LOCATION:Landau 351
 END:VEVENT
 BEGIN:VEVENT
@@ -2737,11 +2760,11 @@ SUMMARY:[Economics] Student Workshop - International Trade (graduate stude
  nts and faculty only)
 DTSTART;TZID=America/Los_Angeles:20270128T113000
 DTEND;TZID=America/Los_Angeles:20270128T123000
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-econ- b12e1511-a3fc-4ead-bbfb-3fff94a1b003-2027-01-28T
  11:30:00-08:00@local-events
 DESCRIPTION:https://economics.stanford.edu/events/jonas-enders-2\n\nAges: 
- All ages\nLast synced: 2026-12-19 09:29 PST
+ All ages\nLast synced: 2026-12-20 09:37 PST
 LOCATION:Landau - Lucas A
 END:VEVENT
 BEGIN:VEVENT
@@ -2749,12 +2772,12 @@ SUMMARY:[Economics] Student Workshop - Industrial Organization  (graduate
  students and faculty only)
 DTSTART;TZID=America/Los_Angeles:20270128T150000
 DTEND;TZID=America/Los_Angeles:20270128T163000
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-econ- 71709598-a51c-4e4d-9101-19e0606a0bc0-2027-01-28T
  15:00:00-08:00@local-events
 DESCRIPTION:https://economics.stanford.edu/events/ben-sampson-30-min-carlo
  s-belchior-30-min-taryn-oconnor-30-min\n\nAges: All ages\nLast synced: 202
- 6-12-19 09:29 PST
+ 6-12-20 09:37 PST
 LOCATION:Landau 351
 END:VEVENT
 BEGIN:VEVENT
@@ -2762,11 +2785,11 @@ SUMMARY:[Economics] Student Workshop - Pat Bajari IO Lunch (graduate stude
  nts and faculty only)
 DTSTART;TZID=America/Los_Angeles:20270129T120000
 DTEND;TZID=America/Los_Angeles:20270129T130000
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-econ- 469bd49f-0147-4c9e-a67e-3d9d3594b96e-2027-01-29T
  12:00:00-08:00@local-events
 DESCRIPTION:https://economics.stanford.edu/events/carine-you-paper-discuss
- ion-60-min\n\nAges: All ages\nLast synced: 2026-12-19 09:29 PST
+ ion-60-min\n\nAges: All ages\nLast synced: 2026-12-20 09:37 PST
 LOCATION:GSB-BC332
 END:VEVENT
 BEGIN:VEVENT
@@ -2774,12 +2797,12 @@ SUMMARY:[Economics] Student Workshop - Macroeconomics (graduate students a
  nd faculty only)
 DTSTART;TZID=America/Los_Angeles:20270202T120000
 DTEND;TZID=America/Los_Angeles:20270202T130000
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-econ- 0f160540-0c2d-4b27-9fa4-452aa76d741e-2027-02-02T
  12:00:00-08:00@local-events
 DESCRIPTION:https://economics.stanford.edu/events/gaston-garcia-zavaleta-3
- 0-min-alexander-hansen-30-min\n\nAges: All ages\nLast synced: 2026-12-19 0
- 9:29 PST
+ 0-min-alexander-hansen-30-min\n\nAges: All ages\nLast synced: 2026-12-20 0
+ 9:37 PST
 LOCATION:Landau 351
 END:VEVENT
 BEGIN:VEVENT
@@ -2787,11 +2810,11 @@ SUMMARY:[Economics] Student Workshop - International Trade (graduate stude
  nts and faculty only)
 DTSTART;TZID=America/Los_Angeles:20270204T113000
 DTEND;TZID=America/Los_Angeles:20270204T123000
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-econ- 64f00c10-505b-4beb-bb48-d77919d0df05-2027-02-04T
  11:30:00-08:00@local-events
 DESCRIPTION:https://economics.stanford.edu/events/sarath-chandra-mudigonda
- \n\nAges: All ages\nLast synced: 2026-12-19 09:29 PST
+ \n\nAges: All ages\nLast synced: 2026-12-20 09:37 PST
 LOCATION:Landau - Lucas A
 END:VEVENT
 BEGIN:VEVENT
@@ -2799,23 +2822,23 @@ SUMMARY:[Economics] Student Workshop - Industrial Organization  (graduate
  students and faculty only)
 DTSTART;TZID=America/Los_Angeles:20270204T150000
 DTEND;TZID=America/Los_Angeles:20270204T163000
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-econ- 17d0dc2a-0207-449b-8e43-cf2919bb7180-2027-02-04T
  15:00:00-08:00@local-events
 DESCRIPTION:https://economics.stanford.edu/events/ben-barrett-30-min-rober
  t-huang-30-min-zahra-thabet-30-min\n\nAges: All ages\nLast synced: 2026-12
- -19 09:29 PST
+ -20 09:37 PST
 LOCATION:Landau 351
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[Economics] Macroeconomics - David Lagakos - Boston University
 DTSTART;TZID=America/Los_Angeles:20270208T154500
 DTEND;TZID=America/Los_Angeles:20270208T170000
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-econ- 891f3dfb-c7f8-484d-b968-c02c21221a94-2027-02-08T
  15:45:00-08:00@local-events
 DESCRIPTION:https://economics.stanford.edu/events/tba-53\n\nAges: All ages
- \nLast synced: 2026-12-19 09:29 PST
+ \nLast synced: 2026-12-20 09:37 PST
 LOCATION:643 Jane Stanford Way\, Stanford\, McClelland Building\, Room M10
  5
 END:VEVENT
@@ -2824,33 +2847,33 @@ SUMMARY:[Economics] Student Workshop - Macroeconomics (graduate students a
  nd faculty only)
 DTSTART;TZID=America/Los_Angeles:20270209T120000
 DTEND;TZID=America/Los_Angeles:20270209T130000
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-econ- 0abaa6cc-cfdd-43b3-b48d-73b6e9bc8714-2027-02-09T
  12:00:00-08:00@local-events
 DESCRIPTION:https://economics.stanford.edu/events/janet-stefanov-6\n\nAges
- : All ages\nLast synced: 2026-12-19 09:29 PST
+ : All ages\nLast synced: 2026-12-20 09:37 PST
 LOCATION:Landau 351
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[Economics] Labor
 DTSTART;TZID=America/Los_Angeles:20270210T133000
 DTEND;TZID=America/Los_Angeles:20270210T144500
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-econ- 9ec24a5d-eb89-4c83-98e1-15536efc8e2d-2027-02-10T
  13:30:00-08:00@local-events
 DESCRIPTION:https://economics.stanford.edu/events/no-seminar-jams-week-33
- \n\nAges: All ages\nLast synced: 2026-12-19 09:29 PST
+ \n\nAges: All ages\nLast synced: 2026-12-20 09:37 PST
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[Economics] Joint Applied Micro Seminar - Leonardo Bursztyn - Univ
  ersity of Chicago
 DTSTART;TZID=America/Los_Angeles:20270210T153000
 DTEND;TZID=America/Los_Angeles:20270210T164500
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-econ- d2b3c90b-5959-4268-84a1-b94a4ee10efc-2027-02-10T
  15:30:00-08:00@local-events
 DESCRIPTION:https://economics.stanford.edu/events/paper-tba-38\n\nAges: Al
- l ages\nLast synced: 2026-12-19 09:29 PST
+ l ages\nLast synced: 2026-12-20 09:37 PST
 LOCATION:GSB Gunn Building\, G102
 END:VEVENT
 BEGIN:VEVENT
@@ -2858,11 +2881,11 @@ SUMMARY:[Economics] Student Workshop - International Trade (graduate stude
  nts and faculty only)
 DTSTART;TZID=America/Los_Angeles:20270211T113000
 DTEND;TZID=America/Los_Angeles:20270211T123000
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-econ- 318188c1-04cc-4393-b418-27f324884f9e-2027-02-11T
  11:30:00-08:00@local-events
 DESCRIPTION:https://economics.stanford.edu/events/hanson-ho\n\nAges: All a
- ges\nLast synced: 2026-12-19 09:29 PST
+ ges\nLast synced: 2026-12-20 09:37 PST
 LOCATION:Landau - Lucas A
 END:VEVENT
 BEGIN:VEVENT
@@ -2870,11 +2893,11 @@ SUMMARY:[Economics] Student Workshop - Industrial Organization  (graduate
  students and faculty only)
 DTSTART;TZID=America/Los_Angeles:20270211T150000
 DTEND;TZID=America/Los_Angeles:20270211T163000
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-econ- 847f86cb-3afc-4ffd-8b06-a2e9546498c9-2027-02-11T
  15:00:00-08:00@local-events
 DESCRIPTION:https://economics.stanford.edu/events/harry-cooperman-60-min-w
- endy-yin-30-min\n\nAges: All ages\nLast synced: 2026-12-19 09:29 PST
+ endy-yin-30-min\n\nAges: All ages\nLast synced: 2026-12-20 09:37 PST
 LOCATION:Landau 351
 END:VEVENT
 BEGIN:VEVENT
@@ -2882,11 +2905,11 @@ SUMMARY:[Economics] Student Workshop - Pat Bajari IO Lunch (graduate stude
  nts and faculty only)
 DTSTART;TZID=America/Los_Angeles:20270212T120000
 DTEND;TZID=America/Los_Angeles:20270212T130000
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-econ- 89fb48cc-5e57-4062-b792-80bb9a09a163-2027-02-12T
  12:00:00-08:00@local-events
 DESCRIPTION:https://economics.stanford.edu/events/howard-smith-oxford-gues
- t-lecture\n\nAges: All ages\nLast synced: 2026-12-19 09:29 PST
+ t-lecture\n\nAges: All ages\nLast synced: 2026-12-20 09:37 PST
 LOCATION:GSB-BC332
 END:VEVENT
 BEGIN:VEVENT
@@ -2894,44 +2917,44 @@ SUMMARY:[Economics] IO\, Public\, Labor\, Urban\, and Sustainability Semin
  ar (IOPLUS) - Leon Musolff - University of Pennsylvania
 DTSTART;TZID=America/Los_Angeles:20270216T120000
 DTEND;TZID=America/Los_Angeles:20270216T131500
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-econ- bc6c9295-88fe-4117-898e-8458430d0e55-2027-02-16T
  12:00:00-08:00@local-events
 DESCRIPTION:https://economics.stanford.edu/events/tba-79\n\nAges: All ages
- \nLast synced: 2026-12-19 09:29 PST
+ \nLast synced: 2026-12-20 09:37 PST
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[Economics] Student Workshop - Macroeconomics (graduate students a
  nd faculty only)
 DTSTART;TZID=America/Los_Angeles:20270216T120000
 DTEND;TZID=America/Los_Angeles:20270216T130000
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-econ- fbbf05cf-0b24-43ee-85bc-74fc60b62679-2027-02-16T
  12:00:00-08:00@local-events
 DESCRIPTION:https://economics.stanford.edu/events/pedro-costa-30-min-marco
- -panunzi-30-min\n\nAges: All ages\nLast synced: 2026-12-19 09:29 PST
+ -panunzi-30-min\n\nAges: All ages\nLast synced: 2026-12-20 09:37 PST
 LOCATION:Landau 351
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[Economics] Labor - Lisa Kahn - University of Rochester
 DTSTART;TZID=America/Los_Angeles:20270217T133000
 DTEND;TZID=America/Los_Angeles:20270217T144500
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-econ- 2f502636-0ca7-4655-bcfc-a3470e4d8b5d-2027-02-17T
  13:30:00-08:00@local-events
 DESCRIPTION:https://economics.stanford.edu/events/tba-21\n\nAges: All ages
- \nLast synced: 2026-12-19 09:29 PST
+ \nLast synced: 2026-12-20 09:37 PST
 LOCATION:Landau 351
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[Economics] Econometrics - Bruno Fava - Stanford Data Science
 DTSTART;TZID=America/Los_Angeles:20270217T160000
 DTEND;TZID=America/Los_Angeles:20270217T170000
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-econ- d5b001ae-4392-4aef-a406-6a29017773f8-2027-02-17T
  16:00:00-08:00@local-events
 DESCRIPTION:https://economics.stanford.edu/events/tba-47\n\nAges: All ages
- \nLast synced: 2026-12-19 09:29 PST
+ \nLast synced: 2026-12-20 09:37 PST
 LOCATION:Landau - Lucas A
 END:VEVENT
 BEGIN:VEVENT
@@ -2939,11 +2962,11 @@ SUMMARY:[Economics] Student Workshop - International Trade (graduate stude
  nts and faculty only)
 DTSTART;TZID=America/Los_Angeles:20270218T113000
 DTEND;TZID=America/Los_Angeles:20270218T123000
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-econ- b51554ba-093d-4d03-b8eb-6a33fd603dd3-2027-02-18T
  11:30:00-08:00@local-events
 DESCRIPTION:https://economics.stanford.edu/events/yuyang-jiang\n\nAges: Al
- l ages\nLast synced: 2026-12-19 09:29 PST
+ l ages\nLast synced: 2026-12-20 09:37 PST
 LOCATION:Landau - Lucas A
 END:VEVENT
 BEGIN:VEVENT
@@ -2951,11 +2974,11 @@ SUMMARY:[Economics] Student Workshop - Industrial Organization  (graduate
  students and faculty only)
 DTSTART;TZID=America/Los_Angeles:20270218T150000
 DTEND;TZID=America/Los_Angeles:20270218T163000
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-econ- 4f5f2f97-8aef-4fbd-8f3e-20f84b9f19f7-2027-02-18T
  15:00:00-08:00@local-events
 DESCRIPTION:https://economics.stanford.edu/events/josh-gross-45-min-miguel
- -borrero-45-min\n\nAges: All ages\nLast synced: 2026-12-19 09:29 PST
+ -borrero-45-min\n\nAges: All ages\nLast synced: 2026-12-20 09:37 PST
 LOCATION:Landau 351
 END:VEVENT
 BEGIN:VEVENT
@@ -2963,11 +2986,11 @@ SUMMARY:[Economics] Student Workshop - Pat Bajari IO Lunch (graduate stude
  nts and faculty only)
 DTSTART;TZID=America/Los_Angeles:20270219T120000
 DTEND;TZID=America/Los_Angeles:20270219T130000
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-econ- 159b693c-13ce-48eb-80ed-964cb01c396e-2027-02-19T
  12:00:00-08:00@local-events
 DESCRIPTION:https://economics.stanford.edu/events/zahra-thabet-paper-discu
- ssion-60-min\n\nAges: All ages\nLast synced: 2026-12-19 09:29 PST
+ ssion-60-min\n\nAges: All ages\nLast synced: 2026-12-20 09:37 PST
 LOCATION:GSB-BC332
 END:VEVENT
 BEGIN:VEVENT
@@ -2975,11 +2998,11 @@ SUMMARY:[Economics] Macroeconomics - Erik Hurst - The University of Chicag
  o Booth
 DTSTART;TZID=America/Los_Angeles:20270222T154500
 DTEND;TZID=America/Los_Angeles:20270222T170000
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-econ- 6ed3b18f-113e-4718-b9e7-b022750a42cc-2027-02-22T
  15:45:00-08:00@local-events
 DESCRIPTION:https://economics.stanford.edu/events/tba-54\n\nAges: All ages
- \nLast synced: 2026-12-19 09:29 PST
+ \nLast synced: 2026-12-20 09:37 PST
 LOCATION:643 Jane Stanford Way\, Stanford\, McClelland Building\, Room M10
  1D
 END:VEVENT
@@ -2988,22 +3011,22 @@ SUMMARY:[Economics] IO\, Public\, Labor\, Urban\, and Sustainability Semin
  ar (IOPLUS) - Amy Finkelstein - Massachusetts Institute of Technology
 DTSTART;TZID=America/Los_Angeles:20270223T120000
 DTEND;TZID=America/Los_Angeles:20270223T131500
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-econ- 9fd02bd2-3171-41db-ba0e-2943dd85e4db-2027-02-23T
  12:00:00-08:00@local-events
 DESCRIPTION:https://economics.stanford.edu/events/tba-80\n\nAges: All ages
- \nLast synced: 2026-12-19 09:29 PST
+ \nLast synced: 2026-12-20 09:37 PST
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[Economics] Student Workshop - Macroeconomics (graduate students a
  nd faculty only)
 DTSTART;TZID=America/Los_Angeles:20270223T120000
 DTEND;TZID=America/Los_Angeles:20270223T130000
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-econ- cda05ba7-2843-4156-87d4-d698632258c6-2027-02-23T
  12:00:00-08:00@local-events
 DESCRIPTION:https://economics.stanford.edu/events/flint-oneil-1\n\nAges: A
- ll ages\nLast synced: 2026-12-19 09:29 PST
+ ll ages\nLast synced: 2026-12-20 09:37 PST
 LOCATION:Landau 351
 END:VEVENT
 BEGIN:VEVENT
@@ -3011,11 +3034,11 @@ SUMMARY:[Economics] Labor - Anna Stansbury -  Massachusetts Institute of T
  echnology
 DTSTART;TZID=America/Los_Angeles:20270224T133000
 DTEND;TZID=America/Los_Angeles:20270224T144500
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-econ- 6aaf0cab-fe30-42b0-b4b1-0993463183c4-2027-02-24T
  13:30:00-08:00@local-events
 DESCRIPTION:https://economics.stanford.edu/events/tba-27\n\nAges: All ages
- \nLast synced: 2026-12-19 09:29 PST
+ \nLast synced: 2026-12-20 09:37 PST
 LOCATION:Landau 351
 END:VEVENT
 BEGIN:VEVENT
@@ -3023,11 +3046,11 @@ SUMMARY:[Economics] Student Workshop - International Trade (graduate stude
  nts and faculty only)
 DTSTART;TZID=America/Los_Angeles:20270225T113000
 DTEND;TZID=America/Los_Angeles:20270225T123000
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-econ- 60744a4e-c4bd-4f0a-8328-9a4c2e115808-2027-02-25T
  11:30:00-08:00@local-events
 DESCRIPTION:https://economics.stanford.edu/events/zahra-thabet\n\nAges: Al
- l ages\nLast synced: 2026-12-19 09:29 PST
+ l ages\nLast synced: 2026-12-20 09:37 PST
 LOCATION:Landau - Lucas A
 END:VEVENT
 BEGIN:VEVENT
@@ -3035,12 +3058,12 @@ SUMMARY:[Economics] Environmental Policy - Mushfiq Mobarak - Yale Universi
  ty
 DTSTART;TZID=America/Los_Angeles:20270225T131500
 DTEND;TZID=America/Los_Angeles:20270225T143000
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-econ- 48aa14de-fab2-426a-ba3a-c3d718f8a157-2027-02-25T
  13:15:00-08:00@local-events
 DESCRIPTION:https://economics.stanford.edu/events/how-climate-shocks-produ
  ce-armed-rebellion-1970-bhola-cyclone-and-birth-bangladesh\n\nAges: All ag
- es\nLast synced: 2026-12-19 09:29 PST
+ es\nLast synced: 2026-12-20 09:37 PST
 LOCATION:Y2E2 Building\, 299
 END:VEVENT
 BEGIN:VEVENT
@@ -3048,11 +3071,11 @@ SUMMARY:[Economics] Student Workshop - Industrial Organization  (graduate
  students and faculty only)
 DTSTART;TZID=America/Los_Angeles:20270225T150000
 DTEND;TZID=America/Los_Angeles:20270225T163000
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-econ- 433efa04-8b65-4bd2-86c4-f9091fba2634-2027-02-25T
  15:00:00-08:00@local-events
 DESCRIPTION:https://economics.stanford.edu/events/nicholas-scott-hearn-45-
- min-chris-xue-45-min-0\n\nAges: All ages\nLast synced: 2026-12-19 09:29 PS
+ min-chris-xue-45-min-0\n\nAges: All ages\nLast synced: 2026-12-20 09:37 PS
  T
 LOCATION:Landau 351
 END:VEVENT
@@ -3061,11 +3084,11 @@ SUMMARY:[Economics] Student Workshop - Pat Bajari IO Lunch (graduate stude
  nts and faculty only)
 DTSTART;TZID=America/Los_Angeles:20270226T120000
 DTEND;TZID=America/Los_Angeles:20270226T130000
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-econ- a6163b92-fc3d-44b9-b336-349bc2abc761-2027-02-26T
  12:00:00-08:00@local-events
 DESCRIPTION:https://economics.stanford.edu/events/janet-stefanov-own-resea
- rch-talk-60-min\n\nAges: All ages\nLast synced: 2026-12-19 09:29 PST
+ rch-talk-60-min\n\nAges: All ages\nLast synced: 2026-12-20 09:37 PST
 LOCATION:GSB-BC332
 END:VEVENT
 BEGIN:VEVENT
@@ -3073,11 +3096,11 @@ SUMMARY:[Economics] Macroeconomics - Jane Olmstead-Rumsey - London School
  of Economics
 DTSTART;TZID=America/Los_Angeles:20270301T154500
 DTEND;TZID=America/Los_Angeles:20270301T170000
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-econ- 5576ae21-b035-4c45-af95-99f8f5074f4a-2027-03-01T
  15:45:00-08:00@local-events
 DESCRIPTION:https://economics.stanford.edu/events/tba-56\n\nAges: All ages
- \nLast synced: 2026-12-19 09:29 PST
+ \nLast synced: 2026-12-20 09:37 PST
 LOCATION:643 Jane Stanford Way\, Stanford\, McClelland Building\, Room M10
  1D
 END:VEVENT
@@ -3086,22 +3109,22 @@ SUMMARY:[Economics] IO\, Public\, Labor\, Urban\, and Sustainability Semin
  ar (IOPLUS) - Gaston Illanes - Northwestern University
 DTSTART;TZID=America/Los_Angeles:20270302T120000
 DTEND;TZID=America/Los_Angeles:20270302T131500
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-econ- 2a2c45d9-46fc-4a45-b377-b3267a967e2c-2027-03-02T
  12:00:00-08:00@local-events
 DESCRIPTION:https://economics.stanford.edu/events/tba-81\n\nAges: All ages
- \nLast synced: 2026-12-19 09:29 PST
+ \nLast synced: 2026-12-20 09:37 PST
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[Economics] Student Workshop - Macroeconomics (graduate students a
  nd faculty only)
 DTSTART;TZID=America/Los_Angeles:20270302T120000
 DTEND;TZID=America/Los_Angeles:20270302T130000
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-econ- 241652d6-3986-4aa7-a1e6-433e71d2e091-2027-03-02T
  12:00:00-08:00@local-events
 DESCRIPTION:https://economics.stanford.edu/events/tamar-yerushalmi-0\n\nAg
- es: All ages\nLast synced: 2026-12-19 09:29 PST
+ es: All ages\nLast synced: 2026-12-20 09:37 PST
 LOCATION:Landau 351
 END:VEVENT
 BEGIN:VEVENT
@@ -3109,22 +3132,22 @@ SUMMARY:[Economics] Labor - Jiwon Lee - University of North Carolina at Ch
  apel Hill / RF Berlin
 DTSTART;TZID=America/Los_Angeles:20270303T133000
 DTEND;TZID=America/Los_Angeles:20270303T144500
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-econ- 6f20a2ce-fd79-43a1-a144-19f88b40ca68-2027-03-03T
  13:30:00-08:00@local-events
 DESCRIPTION:https://economics.stanford.edu/events/tba-33\n\nAges: All ages
- \nLast synced: 2026-12-19 09:29 PST
+ \nLast synced: 2026-12-20 09:37 PST
 LOCATION:Landau 351
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[Economics] Econometrics - Yagan Hazard - Collegio Carlo Alberto
 DTSTART;TZID=America/Los_Angeles:20270303T160000
 DTEND;TZID=America/Los_Angeles:20270303T170000
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-econ- c7edeaac-ad1f-4641-9967-daf0781cbc0e-2027-03-03T
  16:00:00-08:00@local-events
 DESCRIPTION:https://economics.stanford.edu/events/tba-51\n\nAges: All ages
- \nLast synced: 2026-12-19 09:29 PST
+ \nLast synced: 2026-12-20 09:37 PST
 LOCATION:Landau - Lucas A
 END:VEVENT
 BEGIN:VEVENT
@@ -3132,12 +3155,12 @@ SUMMARY:[Economics] Student Workshop - Industrial Organization  (graduate
  students and faculty only)
 DTSTART;TZID=America/Los_Angeles:20270304T150000
 DTEND;TZID=America/Los_Angeles:20270304T163000
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-econ- a20776be-0a6a-4c30-b608-461b73b255da-2027-03-04T
  15:00:00-08:00@local-events
 DESCRIPTION:https://economics.stanford.edu/events/mary-reader-45-min-mudig
- onda-sarath-chandra-45-min\n\nAges: All ages\nLast synced: 2026-12-19 09:2
- 9 PST
+ onda-sarath-chandra-45-min\n\nAges: All ages\nLast synced: 2026-12-20 09:3
+ 7 PST
 LOCATION:Landau 351
 END:VEVENT
 BEGIN:VEVENT
@@ -3145,11 +3168,11 @@ SUMMARY:[Economics] Student Workshop - Pat Bajari IO Lunch (graduate stude
  nts and faculty only)
 DTSTART;TZID=America/Los_Angeles:20270305T120000
 DTEND;TZID=America/Los_Angeles:20270305T130000
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-econ- 6ec624c8-1ed1-4e8f-a786-5a5eb3538495-2027-03-05T
  12:00:00-08:00@local-events
 DESCRIPTION:https://economics.stanford.edu/events/federico-llarena-own-res
- earch-talk-60-min-0\n\nAges: All ages\nLast synced: 2026-12-19 09:29 PST
+ earch-talk-60-min-0\n\nAges: All ages\nLast synced: 2026-12-20 09:37 PST
 LOCATION:GSB-BC332
 END:VEVENT
 BEGIN:VEVENT
@@ -3157,11 +3180,11 @@ SUMMARY:[Economics] Macroeconomics - Mike Golosov - The University of Chic
  ago
 DTSTART;TZID=America/Los_Angeles:20270308T154500
 DTEND;TZID=America/Los_Angeles:20270308T170000
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-econ- da7a6b9e-fa4e-40c6-b419-df6aad8c18be-2027-03-08T
  15:45:00-08:00@local-events
 DESCRIPTION:https://economics.stanford.edu/events/tba-57\n\nAges: All ages
- \nLast synced: 2026-12-19 09:29 PST
+ \nLast synced: 2026-12-20 09:37 PST
 LOCATION:643 Jane Stanford Way\, Stanford\, McClelland Building\, Room M10
  1D
 END:VEVENT
@@ -3170,33 +3193,33 @@ SUMMARY:[Economics] Student Workshop - Macroeconomics (graduate students a
  nd faculty only)
 DTSTART;TZID=America/Los_Angeles:20270309T120000
 DTEND;TZID=America/Los_Angeles:20270309T130000
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-econ- 50a94ada-eb82-4b51-a50b-73c3d6039000-2027-03-09T
  12:00:00-08:00@local-events
 DESCRIPTION:https://economics.stanford.edu/events/jonas-enders-1\n\nAges: 
- All ages\nLast synced: 2026-12-19 09:29 PST
+ All ages\nLast synced: 2026-12-20 09:37 PST
 LOCATION:Landau 351
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[Economics] Labor
 DTSTART;TZID=America/Los_Angeles:20270310T133000
 DTEND;TZID=America/Los_Angeles:20270310T144500
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-econ- 207e2b13-b1d3-4012-8b6c-6b5043d1c3f2-2027-03-10T
  13:30:00-08:00@local-events
 DESCRIPTION:https://economics.stanford.edu/events/no-seminar-jams-week-34
- \n\nAges: All ages\nLast synced: 2026-12-19 09:29 PST
+ \n\nAges: All ages\nLast synced: 2026-12-20 09:37 PST
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[Economics] Joint Applied Micro Seminar - Pat Kline - University o
  f California\, Berkeley
 DTSTART;TZID=America/Los_Angeles:20270310T153000
 DTEND;TZID=America/Los_Angeles:20270310T164500
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-econ- 9bbe6ed4-9158-4e57-a320-b4dc0a88f82f-2027-03-10T
  15:30:00-08:00@local-events
 DESCRIPTION:https://economics.stanford.edu/events/paper-tba-39\n\nAges: Al
- l ages\nLast synced: 2026-12-19 09:29 PST
+ l ages\nLast synced: 2026-12-20 09:37 PST
 LOCATION:GSB Gunn Building\, G102
 END:VEVENT
 BEGIN:VEVENT
@@ -3204,11 +3227,11 @@ SUMMARY:[Economics] Student Workshop - International Trade (graduate stude
  nts and faculty only)
 DTSTART;TZID=America/Los_Angeles:20270311T113000
 DTEND;TZID=America/Los_Angeles:20270311T123000
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-econ- 4b4be90a-2146-4c5b-8e02-340fd3ca76d7-2027-03-11T
  11:30:00-08:00@local-events
 DESCRIPTION:https://economics.stanford.edu/events/laure-arcizet\n\nAges: A
- ll ages\nLast synced: 2026-12-19 09:29 PST
+ ll ages\nLast synced: 2026-12-20 09:37 PST
 LOCATION:Landau - Lucas A
 END:VEVENT
 BEGIN:VEVENT
@@ -3216,11 +3239,11 @@ SUMMARY:[Economics] Environmental Policy - Seema Jayachandran - Princeton
  University
 DTSTART;TZID=America/Los_Angeles:20270311T131500
 DTEND;TZID=America/Los_Angeles:20270311T143000
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-econ- 2156d661-e27a-47f1-8cc9-3fec4cdf4556-2027-03-11T
  13:15:00-08:00@local-events
 DESCRIPTION:https://economics.stanford.edu/events/paper-tba-23\n\nAges: Al
- l ages\nLast synced: 2026-12-19 09:29 PST
+ l ages\nLast synced: 2026-12-20 09:37 PST
 LOCATION:Y2E2 Building\, 299
 END:VEVENT
 BEGIN:VEVENT
@@ -3228,11 +3251,11 @@ SUMMARY:[Economics] Student Workshop - Industrial Organization  (graduate
  students and faculty only)
 DTSTART;TZID=America/Los_Angeles:20270311T150000
 DTEND;TZID=America/Los_Angeles:20270311T163000
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-econ- bb91650b-2d8c-4e26-ae41-994052ae88a6-2027-03-11T
  15:00:00-08:00@local-events
 DESCRIPTION:https://economics.stanford.edu/events/samuel-thau-45-min-julia
- -park-45-min\n\nAges: All ages\nLast synced: 2026-12-19 09:29 PST
+ -park-45-min\n\nAges: All ages\nLast synced: 2026-12-20 09:37 PST
 LOCATION:Landau 351
 END:VEVENT
 BEGIN:VEVENT
@@ -3240,11 +3263,11 @@ SUMMARY:[Economics] Student Workshop - Pat Bajari IO Lunch (graduate stude
  nts and faculty only)
 DTSTART;TZID=America/Los_Angeles:20270312T120000
 DTEND;TZID=America/Los_Angeles:20270312T130000
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-econ- 71d582d0-ae94-422f-bac3-9346f96029ba-2027-03-12T
  12:00:00-08:00@local-events
 DESCRIPTION:https://economics.stanford.edu/events/ben-sampson-paper-discus
- sion-60-min\n\nAges: All ages\nLast synced: 2026-12-19 09:29 PST
+ sion-60-min\n\nAges: All ages\nLast synced: 2026-12-20 09:37 PST
 LOCATION:GSB-BC332
 END:VEVENT
 BEGIN:VEVENT
@@ -3252,43 +3275,43 @@ SUMMARY:[Economics] IO\, Public\, Labor\, Urban\, and Sustainability Semin
  ar (IOPLUS) - Aviv Nevo - University of Pennsylvania
 DTSTART;TZID=America/Los_Angeles:20270316T120000
 DTEND;TZID=America/Los_Angeles:20270316T131500
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-econ- 82d7230c-b092-4715-bba7-10be134e2aa8-2027-03-16T
  12:00:00-07:00@local-events
 DESCRIPTION:https://economics.stanford.edu/events/tba-82\n\nAges: All ages
- \nLast synced: 2026-12-19 09:29 PST
+ \nLast synced: 2026-12-20 09:37 PST
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[Economics] Student Workshop - Macroeconomics (graduate students a
  nd faculty only)
 DTSTART;TZID=America/Los_Angeles:20270316T120000
 DTEND;TZID=America/Los_Angeles:20270316T130000
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-econ- 4e0c8e3b-4951-4705-bf82-f264308b45cb-2027-03-16T
  12:00:00-07:00@local-events
 DESCRIPTION:https://economics.stanford.edu/events/tina-aubrun-30-min-david
- -xu-30-min\n\nAges: All ages\nLast synced: 2026-12-19 09:29 PST
+ -xu-30-min\n\nAges: All ages\nLast synced: 2026-12-20 09:37 PST
 LOCATION:Landau 351
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[Economics] Labor
 DTSTART;TZID=America/Los_Angeles:20270317T133000
 DTEND;TZID=America/Los_Angeles:20270317T144500
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-econ- da1529f3-603b-46ce-9451-312704baab40-2027-03-17T
  13:30:00-07:00@local-events
 DESCRIPTION:https://economics.stanford.edu/events/no-seminar-finals-week-2
- \n\nAges: All ages\nLast synced: 2026-12-19 09:29 PST
+ \n\nAges: All ages\nLast synced: 2026-12-20 09:37 PST
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[Economics] Econometrics - Aditya Ramdas - Stanford Stats
 DTSTART;TZID=America/Los_Angeles:20270317T154500
 DTEND;TZID=America/Los_Angeles:20270317T170000
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-econ- e1784817-da23-49ba-ad9a-4af7d5b08e88-2027-03-17T
  15:45:00-07:00@local-events
 DESCRIPTION:https://economics.stanford.edu/events/tba-52\n\nAges: All ages
- \nLast synced: 2026-12-19 09:29 PST
+ \nLast synced: 2026-12-20 09:37 PST
 LOCATION:GSB - C105
 END:VEVENT
 BEGIN:VEVENT
@@ -3297,21 +3320,21 @@ SUMMARY:[Economics] IO\, Public\, Labor\, Urban\, and Sustainability Semin
  itical Science
 DTSTART;TZID=America/Los_Angeles:20270330T120000
 DTEND;TZID=America/Los_Angeles:20270330T131500
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-econ- 115ab5a7-6f2a-4d2b-8de3-18a3d96203d1-2027-03-30T
  12:00:00-07:00@local-events
 DESCRIPTION:https://economics.stanford.edu/events/tba-83\n\nAges: All ages
- \nLast synced: 2026-12-19 09:29 PST
+ \nLast synced: 2026-12-20 09:37 PST
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[Economics] Labor - Oren Danieli -  Tel Aviv University
 DTSTART;TZID=America/Los_Angeles:20270331T133000
 DTEND;TZID=America/Los_Angeles:20270331T144500
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-econ- b1c74285-d77d-48d0-b356-e0ab998b97c4-2027-03-31T
  13:30:00-07:00@local-events
 DESCRIPTION:https://economics.stanford.edu/events/tba-35\n\nAges: All ages
- \nLast synced: 2026-12-19 09:29 PST
+ \nLast synced: 2026-12-20 09:37 PST
 LOCATION:Landau 351
 END:VEVENT
 BEGIN:VEVENT
@@ -3319,21 +3342,21 @@ SUMMARY:[Economics] IO\, Public\, Labor\, Urban\, and Sustainability Semin
  ar (IOPLUS) - Eric Yde - The Pennsylvania State University
 DTSTART;TZID=America/Los_Angeles:20270406T120000
 DTEND;TZID=America/Los_Angeles:20270406T131500
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-econ- d6a2dfb7-97bb-492f-a10a-57263b047f4b-2027-04-06T
  12:00:00-07:00@local-events
 DESCRIPTION:https://economics.stanford.edu/events/tba-84\n\nAges: All ages
- \nLast synced: 2026-12-19 09:29 PST
+ \nLast synced: 2026-12-20 09:37 PST
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[Economics] Labor - Michael Keane - Johns Hopkins University
 DTSTART;TZID=America/Los_Angeles:20270407T133000
 DTEND;TZID=America/Los_Angeles:20270407T144500
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-econ- 78ee7eb7-abe7-4e28-89cb-ad989d6f1a9a-2027-04-07T
  13:30:00-07:00@local-events
 DESCRIPTION:https://economics.stanford.edu/events/tba-36\n\nAges: All ages
- \nLast synced: 2026-12-19 09:29 PST
+ \nLast synced: 2026-12-20 09:37 PST
 LOCATION:Landau 351
 END:VEVENT
 BEGIN:VEVENT
@@ -3341,33 +3364,33 @@ SUMMARY:[Economics] Environmental Policy - Johannes Stroebel - New York Un
  iversity
 DTSTART;TZID=America/Los_Angeles:20270408T131500
 DTEND;TZID=America/Los_Angeles:20270408T143000
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-econ- d366a834-6736-47b9-af82-265de2063ca6-2027-04-08T
  13:15:00-07:00@local-events
 DESCRIPTION:https://economics.stanford.edu/events/paper-tba-26\n\nAges: Al
- l ages\nLast synced: 2026-12-19 09:29 PST
+ l ages\nLast synced: 2026-12-20 09:37 PST
 LOCATION:Y2E2 Building\, 299
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[Economics] Labor
 DTSTART;TZID=America/Los_Angeles:20270414T133000
 DTEND;TZID=America/Los_Angeles:20270414T144500
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-econ- a0895a3f-917e-4758-b425-27d667a19b87-2027-04-14T
  13:30:00-07:00@local-events
 DESCRIPTION:https://economics.stanford.edu/events/no-seminar-jams-week-35
- \n\nAges: All ages\nLast synced: 2026-12-19 09:29 PST
+ \n\nAges: All ages\nLast synced: 2026-12-20 09:37 PST
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[Economics] Joint Applied Micro Seminar - Mica Sviatschi - Princet
  on University
 DTSTART;TZID=America/Los_Angeles:20270414T153000
 DTEND;TZID=America/Los_Angeles:20270414T164500
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-econ- 235997d4-49a9-47b0-97c0-e05fdb9ee60e-2027-04-14T
  15:30:00-07:00@local-events
 DESCRIPTION:https://economics.stanford.edu/events/paper-tba-18\n\nAges: Al
- l ages\nLast synced: 2026-12-19 09:29 PST
+ l ages\nLast synced: 2026-12-20 09:37 PST
 LOCATION:GSB Gunn Building\, G102
 END:VEVENT
 BEGIN:VEVENT
@@ -3376,21 +3399,21 @@ SUMMARY:[Economics] IO\, Public\, Labor\, Urban\, and Sustainability Semin
  usiness
 DTSTART;TZID=America/Los_Angeles:20270420T120000
 DTEND;TZID=America/Los_Angeles:20270420T131500
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-econ- 3184b504-86a0-42e9-9c4c-9292b7cf6a08-2027-04-20T
  12:00:00-07:00@local-events
 DESCRIPTION:https://economics.stanford.edu/events/tba-85\n\nAges: All ages
- \nLast synced: 2026-12-19 09:29 PST
+ \nLast synced: 2026-12-20 09:37 PST
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[Economics] Labor - Alice Wu - University of Wisconsin-Madison
 DTSTART;TZID=America/Los_Angeles:20270421T133000
 DTEND;TZID=America/Los_Angeles:20270421T144500
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-econ- 8540366d-7b2c-405c-adfb-adc26f783fd0-2027-04-21T
  13:30:00-07:00@local-events
 DESCRIPTION:https://economics.stanford.edu/events/tba-39\n\nAges: All ages
- \nLast synced: 2026-12-19 09:29 PST
+ \nLast synced: 2026-12-20 09:37 PST
 LOCATION:Landau 351
 END:VEVENT
 BEGIN:VEVENT
@@ -3398,32 +3421,32 @@ SUMMARY:[Economics] Environmental Policy - Catherine Wolfram - Massachuset
  ts Institute of Technology
 DTSTART;TZID=America/Los_Angeles:20270422T131500
 DTEND;TZID=America/Los_Angeles:20270422T143000
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-econ- 161d0d82-c638-4d29-ae0a-d03869efca52-2027-04-22T
  13:15:00-07:00@local-events
 DESCRIPTION:https://economics.stanford.edu/events/paper-tba-28\n\nAges: Al
- l ages\nLast synced: 2026-12-19 09:29 PST
+ l ages\nLast synced: 2026-12-20 09:37 PST
 LOCATION:Y2E2 Building\, 299
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[Economics] Labor
 DTSTART;TZID=America/Los_Angeles:20270428T133000
 DTEND;TZID=America/Los_Angeles:20270428T144500
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-econ- a349d6ce-c9d6-4e5a-8017-0ec24d512a0a-2027-04-28T
  13:30:00-07:00@local-events
 DESCRIPTION:https://economics.stanford.edu/events/no-seminar-arrow-lecture
- -0\n\nAges: All ages\nLast synced: 2026-12-19 09:29 PST
+ -0\n\nAges: All ages\nLast synced: 2026-12-20 09:37 PST
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[Economics] Arrow Lectures - Jesse Shapiro - Harvard University
 DTSTART;TZID=America/Los_Angeles:20270428T153000
 DTEND;TZID=America/Los_Angeles:20270428T170000
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-econ- 8c1342b2-f08d-4bda-b81d-7d3015d50f0a-2027-04-28T
  15:30:00-07:00@local-events
 DESCRIPTION:https://economics.stanford.edu/events/be-confirmed\n\nAges: Al
- l ages\nLast synced: 2026-12-19 09:29 PST
+ l ages\nLast synced: 2026-12-20 09:37 PST
 LOCATION:GSB BC130
 END:VEVENT
 BEGIN:VEVENT
@@ -3431,21 +3454,21 @@ SUMMARY:[Economics] IO\, Public\, Labor\, Urban\, and Sustainability Semin
  ar (IOPLUS) - Myrto Kalouptsidi - Harvard University
 DTSTART;TZID=America/Los_Angeles:20270504T120000
 DTEND;TZID=America/Los_Angeles:20270504T131500
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-econ- 9e3bccdd-f74f-4bb4-be6c-94a3420d2a87-2027-05-04T
  12:00:00-07:00@local-events
 DESCRIPTION:https://economics.stanford.edu/events/tba-86\n\nAges: All ages
- \nLast synced: 2026-12-19 09:29 PST
+ \nLast synced: 2026-12-20 09:37 PST
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[Economics] Labor - Sammy Young - Arizona State University
 DTSTART;TZID=America/Los_Angeles:20270505T133000
 DTEND;TZID=America/Los_Angeles:20270505T144500
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-econ- f48f14f9-bf0f-4989-8240-3cd11e3be04c-2027-05-05T
  13:30:00-07:00@local-events
 DESCRIPTION:https://economics.stanford.edu/events/tba-42\n\nAges: All ages
- \nLast synced: 2026-12-19 09:29 PST
+ \nLast synced: 2026-12-20 09:37 PST
 LOCATION:Landau 351
 END:VEVENT
 BEGIN:VEVENT
@@ -3453,33 +3476,33 @@ SUMMARY:[Economics] Environmental Policy - Wolfram Schlenker - Harvard Ken
  nedy School
 DTSTART;TZID=America/Los_Angeles:20270506T131500
 DTEND;TZID=America/Los_Angeles:20270506T143000
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-econ- 747e350a-31d4-4241-8c9a-500a921d5201-2027-05-06T
  13:15:00-07:00@local-events
 DESCRIPTION:https://economics.stanford.edu/events/paper-tba-31\n\nAges: Al
- l ages\nLast synced: 2026-12-19 09:29 PST
+ l ages\nLast synced: 2026-12-20 09:37 PST
 LOCATION:Y2E2 Building\, 299
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[Economics] Labor
 DTSTART;TZID=America/Los_Angeles:20270512T133000
 DTEND;TZID=America/Los_Angeles:20270512T144500
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-econ- 7529af47-7bc9-4db2-9740-d4ec187a7317-2027-05-12T
  13:30:00-07:00@local-events
 DESCRIPTION:https://economics.stanford.edu/events/no-seminar-jams-week-36
- \n\nAges: All ages\nLast synced: 2026-12-19 09:29 PST
+ \n\nAges: All ages\nLast synced: 2026-12-20 09:37 PST
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[Economics] Joint Applied Micro Seminar - Gordon Hanson - Harvard 
  Kennedy School
 DTSTART;TZID=America/Los_Angeles:20270512T153000
 DTEND;TZID=America/Los_Angeles:20270512T164500
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-econ- 19384489-3fbc-4021-8bb2-00175b2ea214-2027-05-12T
  15:30:00-07:00@local-events
 DESCRIPTION:https://economics.stanford.edu/events/paper-tba-11\n\nAges: Al
- l ages\nLast synced: 2026-12-19 09:29 PST
+ l ages\nLast synced: 2026-12-20 09:37 PST
 LOCATION:GSB Gunn Building\, G102
 END:VEVENT
 BEGIN:VEVENT
@@ -3488,21 +3511,21 @@ SUMMARY:[Economics] IO\, Public\, Labor\, Urban\, and Sustainability Semin
  e
 DTSTART;TZID=America/Los_Angeles:20270518T120000
 DTEND;TZID=America/Los_Angeles:20270518T131500
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-econ- f337bf93-bb87-4d7e-92b5-d3c9ae4cecd2-2027-05-18T
  12:00:00-07:00@local-events
 DESCRIPTION:https://economics.stanford.edu/events/tba-87\n\nAges: All ages
- \nLast synced: 2026-12-19 09:29 PST
+ \nLast synced: 2026-12-20 09:37 PST
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[Economics] Labor - Cormac O&#039\;Dea - Yale University
 DTSTART;TZID=America/Los_Angeles:20270519T133000
 DTEND;TZID=America/Los_Angeles:20270519T144500
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-econ- 99a1ebe5-8757-45db-8ffc-3e9d50c10964-2027-05-19T
  13:30:00-07:00@local-events
 DESCRIPTION:https://economics.stanford.edu/events/tba-43\n\nAges: All ages
- \nLast synced: 2026-12-19 09:29 PST
+ \nLast synced: 2026-12-20 09:37 PST
 LOCATION:Landau 351
 END:VEVENT
 BEGIN:VEVENT
@@ -3510,11 +3533,11 @@ SUMMARY:[Economics] Environmental Policy - Namrata Kala - Massachusetts In
  stitute of Technology
 DTSTART;TZID=America/Los_Angeles:20270520T131500
 DTEND;TZID=America/Los_Angeles:20270520T143000
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-econ- 05938c58-ecf7-4c61-ab14-32754363cd4d-2027-05-20T
  13:15:00-07:00@local-events
 DESCRIPTION:https://economics.stanford.edu/events/paper-tba-32\n\nAges: Al
- l ages\nLast synced: 2026-12-19 09:29 PST
+ l ages\nLast synced: 2026-12-20 09:37 PST
 LOCATION:Y2E2 Building\, 299
 END:VEVENT
 BEGIN:VEVENT
@@ -3522,22 +3545,22 @@ SUMMARY:[Economics] IO\, Public\, Labor\, Urban\, and Sustainability Semin
  ar (IOPLUS) - Charles Murry - University of Michigan
 DTSTART;TZID=America/Los_Angeles:20270525T120000
 DTEND;TZID=America/Los_Angeles:20270525T131500
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-econ- ea2ef359-7fef-4e42-b274-cffd3d49f4ca-2027-05-25T
  12:00:00-07:00@local-events
 DESCRIPTION:https://economics.stanford.edu/events/tba-88\n\nAges: All ages
- \nLast synced: 2026-12-19 09:29 PST
+ \nLast synced: 2026-12-20 09:37 PST
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[Economics] Labor - Francesco Agostinelli - University of Pennsylv
  ania
 DTSTART;TZID=America/Los_Angeles:20270526T133000
 DTEND;TZID=America/Los_Angeles:20270526T144500
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-econ- 1adcc2cd-f7c5-4d28-942b-e41734c0384e-2027-05-26T
  13:30:00-07:00@local-events
 DESCRIPTION:https://economics.stanford.edu/events/tba-44\n\nAges: All ages
- \nLast synced: 2026-12-19 09:29 PST
+ \nLast synced: 2026-12-20 09:37 PST
 LOCATION:Landau 351
 END:VEVENT
 BEGIN:VEVENT
@@ -3545,21 +3568,21 @@ SUMMARY:[Economics] IO\, Public\, Labor\, Urban\, and Sustainability Semin
  ar (IOPLUS) - Nikhil Agarwal - Massachusetts Institute of Technology
 DTSTART;TZID=America/Los_Angeles:20270601T120000
 DTEND;TZID=America/Los_Angeles:20270601T131500
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-econ- d62f375b-3ce1-4ca0-a606-27524b222699-2027-06-01T
  12:00:00-07:00@local-events
 DESCRIPTION:https://economics.stanford.edu/events/tba-89\n\nAges: All ages
- \nLast synced: 2026-12-19 09:29 PST
+ \nLast synced: 2026-12-20 09:37 PST
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[Economics] Labor - Mayara Felix - Yale University
 DTSTART;TZID=America/Los_Angeles:20270602T133000
 DTEND;TZID=America/Los_Angeles:20270602T144500
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-econ- f7c836c5-ef75-4011-b860-304848a575cd-2027-06-02T
  13:30:00-07:00@local-events
 DESCRIPTION:https://economics.stanford.edu/events/tba-45\n\nAges: All ages
- \nLast synced: 2026-12-19 09:29 PST
+ \nLast synced: 2026-12-20 09:37 PST
 LOCATION:Landau 351
 END:VEVENT
 BEGIN:VEVENT
@@ -3567,23 +3590,23 @@ SUMMARY:[Economics] Environmental Policy - Jessica Green - University of T
  oronto
 DTSTART;TZID=America/Los_Angeles:20270603T131500
 DTEND;TZID=America/Los_Angeles:20270603T143000
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:stanford_campus-econ- 43a0cdf8-1cc3-40db-860c-b23cdab5235e-2027-06-03T
  13:15:00-07:00@local-events
 DESCRIPTION:https://economics.stanford.edu/events/paper-tba-34\n\nAges: Al
- l ages\nLast synced: 2026-12-19 09:29 PST
+ l ages\nLast synced: 2026-12-20 09:37 PST
 LOCATION:Y2E2 Building\, 299
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[d.school] Design for Social Impact
 DTSTART;TZID=America/Los_Angeles:20270413T000000
 DTEND;TZID=America/Los_Angeles:20270413T010000
-DTSTAMP:20261219T172940Z
+DTSTAMP:20261220T173741Z
 UID:dschool-dschool-Design for Social Impact-2027-04-13T00:00:00@local-eve
  nts
 DESCRIPTION:Design for Social ImpactApril 13 - May 13\, 20275 sessions (pl
  us 5 optional studio sessions)WorkshopOnline\n\nAges: All ages\nLast synce
- d: 2026-12-19 09:29 PST
+ d: 2026-12-20 09:37 PST
 LOCATION:Online
 END:VEVENT
 END:VCALENDAR
